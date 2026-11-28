@@ -682,7 +682,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: famílias começam a receber e-mails para obter 1.599 euros. Há novos prazos e condições",
-   "ultima": "2026-11-28T22:15:43.066540+00:00"
+   "ultima": "2026-11-28T23:15:45.588256+00:00"
   },
   "dn.pt": {
    "nome": "Diário de Notícias",
@@ -1990,36 +1990,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-26T23:30:45.668079+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 579,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-11-27T00:30:46.692443+00:00",
    "pesquisas": [
@@ -3757,10 +3727,40 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-28T23:15:45.588256+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 589,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 533,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-28T22:15:43.066540+00:00",
+  "cm-serta.pt": "2026-11-28T23:15:45.588256+00:00",
   "contaspoupanca.pt": "2026-11-28T22:15:43.066540+00:00"
  },
  "lentos": {},
@@ -3769,8 +3769,8 @@
   "contaspoupanca.pt": "2026-11-27T23:15:51.316330+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-28T22:15:43.066540+00:00",
-  "Apoio fundo ambiental": "2026-11-28T22:15:43.066540+00:00"
+  "Sertã": "2026-11-28T23:15:45.588256+00:00",
+  "Apoio fundo ambiental": "2026-11-28T23:15:45.588256+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
