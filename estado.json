@@ -1078,15 +1078,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-11-26T12:30:47.990886+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-11-26T13:30:49.502361+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1975,47 +1966,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-11-29T19:15:54.134911+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-27T19:15:49.406409+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 610,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 536,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-27T20:15:49.787475+00:00",
    "pesquisas": [
@@ -3740,11 +3702,51 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-29T19:15:54.134911+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 533,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 578,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-29T18:15:47.716206+00:00",
-  "contaspoupanca.pt": "2026-11-29T18:15:47.716206+00:00"
+  "cm-serta.pt": "2026-11-29T19:15:54.134911+00:00",
+  "contaspoupanca.pt": "2026-11-29T19:15:54.134911+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3752,8 +3754,8 @@
   "contaspoupanca.pt": "2026-11-29T00:15:43.853398+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-29T18:15:47.716206+00:00",
-  "Apoio fundo ambiental": "2026-11-29T18:15:47.716206+00:00"
+  "Sertã": "2026-11-29T19:15:54.134911+00:00",
+  "Apoio fundo ambiental": "2026-11-29T19:15:54.134911+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4416,7 +4418,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-29T18:15:47.716206+00:00",
+   "verificado": "2026-11-29T19:15:54.134911+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4730,7 +4732,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-29T18:15:47.716206+00:00",
+   "verificado": "2026-11-29T19:15:54.134911+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5063,28 +5065,25 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
+    "Simulador de Juros compostos",
+    "Simulador de Orçamento Familiar",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
-    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
-    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
-    "Simulador de Juros compostos",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
-    "Simulador de Orçamento Familiar",
+    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
+    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
+    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
+    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
+    "Famílias tiram dinheiro da conta à ordem e põem a prazo: depósitos batem recorde, mas crescem cada vez menos",
+    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Bolsa esta semana: Wall Street sobe 5,6%, mas 10.000 euros ainda valem menos",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-    "ATUALIZAÇÃO: Eletricidade da EDP vai ficar mais cara em 2027. Veja quanto vai pagar a mais",
-    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Podcast",
     "Gasolina e gasóleo: diferença de preços entre concelhos chega a 648 euros por ano",
     "Carro",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
-    "Simulador de apoio para os carros elétricos",
-    "Contas-Poupança | Dê um aumento a si próprio",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
     "Simuladores",
     "Simulador de amortização crédito à habitação",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
@@ -5162,40 +5161,27 @@
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em dezembro de 2025",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
-    "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)"
+    "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
+    "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)"
    ],
-   "verificado": "2026-11-29T18:15:47.716206+00:00",
+   "verificado": "2026-11-29T19:15:54.134911+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-11-29T18:15:47.716206+00:00",
+   "mudou": "2026-11-29T19:15:54.134911+00:00",
    "mudanca": {
     "mais": [
-     "Simulador de Juros compostos",
-     "Simulador de Orçamento Familiar",
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
-     "Podcast",
-     "Gasolina e gasóleo: diferença de preços entre concelhos chega a 648 euros por ano",
-     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
-     "IMI: pode estar a pagar imposto a mais (e como saber hoje)",
-     "Pedro Andersson",
-     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-     "PODCAST | #127 – Eletricidade e gás – Qual é a diferença entre Mercado Liberalizado ou Regulado?",
-     "ERSE lançou hoje novo simulador de eletricidade e gás",
-     "E-Lar fecha candidaturas após esgotar verba em 6 dias",
-     "GPL em 2026: Ainda compensa converter o carro para gás?",
-     "PODCAST | #110 – O meu PPR está negativo. É normal?",
-     "PODCAST | #168 – Comprar casa pode ser uma armadilha financeira?",
-     "PODCAST | #149 – Os Combustíveis São Todos Iguais? Vale a pena comprar aditivados? (Parte II)",
-     "PODCAST | #171 – Certificados de Aforro – Há alternativas nos bancos que rendem mais?",
-     "Aproveite o confinamento para pôr as contas em ordem",
-     "PODCAST | #78 – (Para recibos verdes) Como posso rentabilizar o IVA trimestral?"
+     "Famílias tiram dinheiro da conta à ordem e põem a prazo: depósitos batem recorde, mas crescem cada vez menos",
+     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
+     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)"
     ],
     "menos": [],
-    "n_mais": 64,
+    "n_mais": 4,
     "n_menos": 0
    }
   }
