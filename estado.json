@@ -21,33 +21,9 @@
   "80e3e6fb111106f5": "2026-11-27T21:15:44.126957+00:00",
   "49c1a626639d9560": "2026-11-28T14:15:45.206047+00:00"
  },
- "resumo": [
-  {
-   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVZiQmVKR29CalU5OUdsdGwzMm5KZmJGdmYzVmFXYUY0RWdWeGhaSXdHZlFaSDA0RDQxR3JzNW9lb1A5dGFZWlpYdGdkN29GLTBLQmk1WHFuYjdYUUJrdGlqbkRpX01ZV2R5MkdJWHJHMTQtWWJMTXE2RWZMSElrSUFuQVRPTnRhYTM0MV9ZOFFFbVZ0X0pkTFJnUGpMUlhNOTZiSXdKcWxvR3VUbGc?oc=5",
-   "dominio": "avozdoalgarve.pt",
-   "fonte": "A voz do Algarve",
-   "confiavel": false,
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Vale Eficiência"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-11-26T16:35:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "49c1a626639d9560"
-   ],
-   "ts": "2026-11-28T14:15:45.206047+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-11-28",
+ "ultimo_resumo": "2026-11-29",
  "sugeridas": {
   "radionovaantena.com": {
    "dominio": "radionovaantena.com",
@@ -1090,15 +1066,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-11-25T18:30:49.492674+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-11-25T19:30:47.091370+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1987,49 +1954,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-11-29T08:15:43.038993+00:00",
+   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVZiQmVKR29CalU5OUdsdGwzMm5KZmJGdmYzVmFXYUY0RWdWeGhaSXdHZlFaSDA0RDQxR3JzNW9lb1A5dGFZWlpYdGdkN29GLTBLQmk1WHFuYjdYUUJrdGlqbkRpX01ZV2R5MkdJWHJHMTQtWWJMTXE2RWZMSElrSUFuQVRPTnRhYTM0MV9ZOFFFbVZ0X0pkTFJnUGpMUlhNOTZiSXdKcWxvR3VUbGc?oc=5",
+   "fonte": "A voz do Algarve",
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-27T08:30:52.651218+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 795,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 795,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 4,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-27T09:10:01.566700+00:00",
    "pesquisas": [
@@ -3760,11 +3696,49 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-29T08:15:43.038993+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 1,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-29T07:15:45.760107+00:00",
-  "contaspoupanca.pt": "2026-11-29T07:15:45.760107+00:00"
+  "cm-serta.pt": "2026-11-29T08:15:43.038993+00:00",
+  "contaspoupanca.pt": "2026-11-29T08:15:43.038993+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3772,8 +3746,8 @@
   "contaspoupanca.pt": "2026-11-29T00:15:43.853398+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-29T07:15:45.760107+00:00",
-  "Apoio fundo ambiental": "2026-11-29T07:15:45.760107+00:00"
+  "Sertã": "2026-11-29T08:15:43.038993+00:00",
+  "Apoio fundo ambiental": "2026-11-29T08:15:43.038993+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4436,7 +4410,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-29T07:15:45.760107+00:00",
+   "verificado": "2026-11-29T08:15:43.038993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4749,7 +4723,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-29T07:15:45.760107+00:00",
+   "verificado": "2026-11-29T08:15:43.038993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5176,14 +5150,14 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
-    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em dezembro de 2025",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026"
    ],
-   "verificado": "2026-11-29T07:15:45.760107+00:00",
+   "verificado": "2026-11-29T08:15:43.038993+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
