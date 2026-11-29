@@ -1078,15 +1078,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-11-25T19:30:47.091370+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-11-25T20:30:48.632708+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1975,47 +1966,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-11-29T10:15:45.177283+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-27T10:15:47.211920+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 625,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-27T11:15:59.933397+00:00",
    "pesquisas": [
@@ -3746,11 +3708,49 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-29T10:15:45.177283+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 579,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-29T09:15:55.963016+00:00",
-  "contaspoupanca.pt": "2026-11-29T09:15:55.963016+00:00"
+  "cm-serta.pt": "2026-11-29T10:15:45.177283+00:00",
+  "contaspoupanca.pt": "2026-11-29T10:15:45.177283+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3758,8 +3758,8 @@
   "contaspoupanca.pt": "2026-11-29T00:15:43.853398+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-29T09:15:55.963016+00:00",
-  "Apoio fundo ambiental": "2026-11-29T09:15:55.963016+00:00"
+  "Sertã": "2026-11-29T10:15:45.177283+00:00",
+  "Apoio fundo ambiental": "2026-11-29T10:15:45.177283+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4422,21 +4422,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-29T09:15:55.963016+00:00",
+   "verificado": "2026-11-29T10:15:45.177283+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-11-29T07:15:45.760107+00:00",
+   "mudou": "2026-11-29T10:15:45.177283+00:00",
    "mudanca": {
     "mais": [
-     "Login"
+     "Quintais nas Praças do Pinhal-Festas e Feiras",
+     "Visita guiada à Vila de Pedrógão Pequeno"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4453,7 +4455,9 @@
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
     "Untitled",
+    "Untitled",
     "Procedimentos Concursais",
+    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4489,7 +4493,6 @@
     "Informação Geográfica Urbanismo",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Editais / Avisos",
-    "Login",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
@@ -4525,6 +4528,7 @@
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "EDITAL N",
+    "Visita guiada à Vila de Pedrógão Pequeno",
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
@@ -4533,10 +4537,7 @@
     "Festas e Feiras",
     "clds 5g",
     "Junta de Freguesia do Troviscal",
-    "ASA (Área de Serviço para Autocaravanas)",
-    "Untitled",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "ASA (Área de Serviço para Autocaravanas)"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4735,7 +4736,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-29T09:15:55.963016+00:00",
+   "verificado": "2026-11-29T10:15:45.177283+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5163,7 +5164,7 @@
     "Governo aprova criação da Prestação Social Única: o que se sabe sobre o novo apoio?",
     "SOS Finanças: O seu seguro multirriscos habitação e do automóvel pagam mesmo os estragos de fenómenos da natureza?"
    ],
-   "verificado": "2026-11-29T09:15:55.963016+00:00",
+   "verificado": "2026-11-29T10:15:45.177283+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
