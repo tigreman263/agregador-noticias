@@ -1081,15 +1081,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-11-26T21:30:46.374329+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-26T21:30:46.374329+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1977,47 +1968,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-11-30T14:15:45.620740+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-28T14:15:45.206047+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 587,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 533,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-28T15:15:52.684761+00:00",
    "pesquisas": [
@@ -3727,11 +3689,49 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-30T14:15:45.620740+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 576,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-30T13:15:53.638121+00:00",
-  "contaspoupanca.pt": "2026-11-30T13:15:53.638121+00:00"
+  "cm-serta.pt": "2026-11-30T14:15:45.620740+00:00",
+  "contaspoupanca.pt": "2026-11-30T14:15:45.620740+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3739,8 +3739,8 @@
   "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-30T13:15:53.638121+00:00",
-  "Apoio fundo ambiental": "2026-11-30T13:15:53.638121+00:00"
+  "Sertã": "2026-11-30T14:15:45.620740+00:00",
+  "Apoio fundo ambiental": "2026-11-30T14:15:45.620740+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4403,7 +4403,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-30T13:15:53.638121+00:00",
+   "verificado": "2026-11-30T14:15:45.620740+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4733,7 +4733,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-30T13:15:53.638121+00:00",
+   "verificado": "2026-11-30T14:15:45.620740+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5073,107 +5073,106 @@
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
-    "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
     "Famílias tiram dinheiro da conta à ordem e põem a prazo: depósitos batem recorde, mas crescem cada vez menos",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
-    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
+    "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
+    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
     "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
-    "Simulador de apoio para os carros elétricos",
     "Contas-Poupança | Dê um aumento a si próprio",
-    "Simuladores",
-    "Simulador de amortização crédito à habitação",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
-    "PPR",
+    "Simulador de apoio para os carros elétricos",
+    "Simulador de amortização crédito à habitação",
+    "Carro",
+    "Simuladores",
     "Subscrever Newsletter “Contas-poupança”",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
-    "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
-    "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
+    "PPR",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
-    "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
-    "IRS",
+    "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
+    "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Subscrever Newsletter",
-    "Carro",
+    "IRS",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
+    "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
+    "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
-    "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
+    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
-    "Investimentos",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
-    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
-    "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
+    "PodTEXT | Como investir para os filhos e pagar menos impostos",
+    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
+    "Investimentos",
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "Investimento em ouro: quanto estou a ganhar em agosto?",
+    "Reforma antecipada: Corte nas pensões sobe para 18% em 2027. Veja quanto pode perder",
+    "AT esclarece: arrendar a casa antes de a vender pode bloquear isenção de mais-valias",
     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\"",
     "Entrevista: O seu PPR dá-lhe lucro ou prejuízo? Emília Vieira, da Casa de Investimentos, explica como pode confirmar",
     "A corrida dos 1.000 euros: Quanto valem hoje 1.000 € investidos em Certificados de Aforro, Certificados do Tesouro, SP500, ouro e PPR?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
-    "Reforma antecipada: Corte nas pensões sobe para 18% em 2027. Veja quanto pode perder",
-    "Esta semana no Podcast: Duas decisões que podem mudar as suas finanças em 2026",
-    "AT esclarece: arrendar a casa antes de a vender pode bloquear isenção de mais-valias",
-    "Os pais que investem para os filhos e poupam milhares de euros em impostos",
-    "PodTEXT | Se tiver 4 mil euros onde é que invisto?",
-    "Ganhos nos investimentos sem imposto ao fim de três anos? Conheça a nova conta proposta pela CMVM",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
-    "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (27 de julho a 2 de agosto)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
+    "Os pais que investem para os filhos e poupam milhares de euros em impostos",
+    "Ganhos nos investimentos sem imposto ao fim de três anos? Conheça a nova conta proposta pela CMVM",
+    "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
+    "PodTEXT | Se tiver 4 mil euros onde é que invisto?",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (9 a 15 de novembro)",
-    "Combustíveis",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
+    "Vai vender uma casa? Pode não pagar IRS sobre as mais-valias se reinvestir em imóveis para arrendar",
+    "Esta semana no Podcast: Duas decisões que podem mudar as suas finanças em 2026",
     "Complemento solidário para idosos sobe para 720 euros em 2027: saiba quanto pode receber",
-    "Investimentos em queda, poupanças à mão e reforma aos 55 anos: ouça os três episódios da semana",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (9 a 15 de novembro)",
     "Novos Certificados do Tesouro vão pagar até 3,35%. Será que compensam mais do que os Certificados de Aforro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de setembro a 4 de outubro)",
     "Lei do Esquecimento: Como pode reduzir até 1.440€ no seu seguro de vida",
+    "Combustíveis",
+    "Investimentos em queda, poupanças à mão e reforma aos 55 anos: ouça os três episódios da semana",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (12 a 18 de outubro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (16 a 22 de novembro)",
     "Bolsa esta semana: Wall Street sobe 5,6%, mas 10.000 euros ainda valem menos",
     "Propinas não vão aumentar em 2027: veja quanto vai pagar e o que passa a ser gratuito",
     "Revista de imprensa de 24 de novembro: Pensões, combustíveis e endividamento das famílias",
-    "Avaliação bancária das casas bate novo recorde: 2.282 euros por m2 em outubro",
     "Idade da reforma sobe para 67 anos em 2028. Veja quando pode pedir a sua pensão",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Vamos a contas: \"Onde devo guardar o meu fundo de maneio: em Certificados de Aforro ou numa conta remunerada?\"",
     "IVA zero nos alimentos volta em janeiro: o que muda no supermercado e quem vai pagar mais",
-    "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Revista de imprensa de 30 de novembro: Combustíveis, reforma aos 67 anos e renda acessível",
     "Revista de imprensa de 25 de novembro: OE2027, rendas em Lisboa e rating da banca",
-    "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas"
+    "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas",
+    "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas"
    ],
-   "verificado": "2026-11-30T13:15:53.638121+00:00",
+   "verificado": "2026-11-30T14:15:45.620740+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-11-30T13:15:53.638121+00:00",
+   "mudou": "2026-11-30T14:15:45.620740+00:00",
    "mudanca": {
     "mais": [
-     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso"
+     "Vai vender uma casa? Pode não pagar IRS sobre as mais-valias se reinvestir em imóveis para arrendar"
     ],
     "menos": [],
     "n_mais": 1,
