@@ -1981,44 +1981,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-11-28T12:15:43.288007+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 631,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-11-28T13:15:44.804237+00:00",
    "pesquisas": [
     {
@@ -3725,11 +3687,49 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-30T12:15:49.529242+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 619,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-30T11:15:50.886503+00:00",
-  "contaspoupanca.pt": "2026-11-30T11:15:50.886503+00:00"
+  "cm-serta.pt": "2026-11-30T12:15:49.529242+00:00",
+  "contaspoupanca.pt": "2026-11-30T12:15:49.529242+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3737,8 +3737,8 @@
   "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-30T11:15:50.886503+00:00",
-  "Apoio fundo ambiental": "2026-11-30T11:15:50.886503+00:00"
+  "Sertã": "2026-11-30T12:15:49.529242+00:00",
+  "Apoio fundo ambiental": "2026-11-30T12:15:49.529242+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4401,7 +4401,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-30T11:15:50.886503+00:00",
+   "verificado": "2026-11-30T12:15:49.529242+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4731,7 +4731,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-30T11:15:50.886503+00:00",
+   "verificado": "2026-11-30T12:15:49.529242+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5070,12 +5070,14 @@
    "linhas_google": [
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-    "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
+    "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
+    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
+    "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
     "Famílias tiram dinheiro da conta à ordem e põem a prazo: depósitos batem recorde, mas crescem cada vez menos",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
+    "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
@@ -5129,18 +5131,17 @@
     "Esta semana no Podcast: Duas decisões que podem mudar as suas finanças em 2026",
     "AT esclarece: arrendar a casa antes de a vender pode bloquear isenção de mais-valias",
     "Os pais que investem para os filhos e poupam milhares de euros em impostos",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
     "PodTEXT | Se tiver 4 mil euros onde é que invisto?",
     "Ganhos nos investimentos sem imposto ao fim de três anos? Conheça a nova conta proposta pela CMVM",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (27 de julho a 2 de agosto)",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (9 a 15 de novembro)",
     "Combustíveis",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Complemento solidário para idosos sobe para 720 euros em 2027: saiba quanto pode receber",
-    "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
     "Investimentos em queda, poupanças à mão e reforma aos 55 anos: ouça os três episódios da semana",
     "Novos Certificados do Tesouro vão pagar até 3,35%. Será que compensam mais do que os Certificados de Aforro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de setembro a 4 de outubro)",
@@ -5148,7 +5149,6 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (12 a 18 de outubro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (16 a 22 de novembro)",
     "Bolsa esta semana: Wall Street sobe 5,6%, mas 10.000 euros ainda valem menos",
-    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Revista de imprensa de 24 de novembro: Pensões, combustíveis e endividamento das famílias",
     "Avaliação bancária das casas bate novo recorde: 2.282 euros por m2 em outubro",
     "Idade da reforma sobe para 67 anos em 2028. Veja quando pode pedir a sua pensão",
@@ -5161,7 +5161,7 @@
     "Revista de imprensa de 25 de novembro: OE2027, rendas em Lisboa e rating da banca",
     "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas"
    ],
-   "verificado": "2026-11-30T11:15:50.886503+00:00",
+   "verificado": "2026-11-30T12:15:49.529242+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
