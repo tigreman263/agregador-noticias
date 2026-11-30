@@ -1080,15 +1080,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-11-26T21:30:46.374329+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-11-26T22:30:50.070560+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1977,54 +1968,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-11-30T15:15:53.473081+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-28T15:15:52.684761+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 436,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 436,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertagin",
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efi",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 2
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-28T16:15:45.051956+00:00",
    "pesquisas": [
@@ -3727,11 +3682,50 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-30T15:15:53.473081+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-30T14:15:45.620740+00:00",
-  "contaspoupanca.pt": "2026-11-30T14:15:45.620740+00:00"
+  "cm-serta.pt": "2026-11-30T15:15:53.473081+00:00",
+  "contaspoupanca.pt": "2026-11-30T15:15:53.473081+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3739,8 +3733,8 @@
   "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-30T14:15:45.620740+00:00",
-  "Apoio fundo ambiental": "2026-11-30T14:15:45.620740+00:00"
+  "Sertã": "2026-11-30T15:15:53.473081+00:00",
+  "Apoio fundo ambiental": "2026-11-30T15:15:53.473081+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4403,7 +4397,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-30T14:15:45.620740+00:00",
+   "verificado": "2026-11-30T15:15:53.473081+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4640,23 +4634,30 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
+    "Última hora",
+    "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
+    "Última hora",
     "SERTÃ: CPCJ homenageou antigos presidentes",
     "Última hora",
     "SERTÃ/Natação: CCD garante manutenção na 3.ª Divisão",
-    "Última hora",
-    "REGIÃO/Futebol: Condestável acompanha sete partidas de futebol",
-    "Última hora",
-    "SERTÃ: Família relata caso de bullying no AES",
-    "Última hora",
-    "PEDRÓGÃO GRANDE: Município descentraliza serviços e inaugura novo espaço",
     "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
+    "Sertã",
+    "Beira Baixa",
+    "30-11-2026",
+    "Última hora",
+    "Está oficialmente aberta a programação de Natal no concelho",
+    "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
+    "Pedrógão Grande",
+    "30-11-2026",
+    "Última hora",
     "GÓIS: Cadafaz e Colmeal têm Balcão SNS 24",
     "30-11-2026",
-    "Foi inaugurado na sede daquela união das freguesias dia 27 de novembro",
     "SERTÃ: Daniela Duarte segue para a final nacional de concurso de beleza",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4683,7 +4684,6 @@
     "Desporto",
     "Oleiros",
     "28-11-2026",
-    "Última hora",
     "OLEIROS: Campanha volta a promover o comércio local este Natal",
     "Oleiros",
     "Beira Baixa",
@@ -4702,7 +4702,6 @@
     "Beira Baixa",
     "Educação",
     "27-11-2026",
-    "Última hora",
     "REFORMA: Idade sobe para os 67 anos em 2028",
     "Beira Baixa",
     "Médio Tejo",
@@ -4711,14 +4710,6 @@
     "MAÇÃO: Dia do Azeite assinalado com programação diversificada",
     "Mação",
     "Médio Tejo",
-    "27-11-2026",
-    "VILA DE REI: Motas passeiam no Natal",
-    "Vila de Rei",
-    "Beira Baixa",
-    "27-11-2026",
-    "SERTÃ: Dia da Restauração da Independência volta a ser assinalado",
-    "Sertã",
-    "Beira Baixa",
     "27-11-2026",
     "1",
     "2",
@@ -4733,25 +4724,32 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-30T14:15:45.620740+00:00",
+   "verificado": "2026-11-30T15:15:53.473081+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-11-30T10:15:49.653438+00:00",
+   "mudou": "2026-11-30T15:15:53.473081+00:00",
    "mudanca": {
     "mais": [
-     "GÓIS: Cadafaz e Colmeal têm Balcão SNS 24",
-     "Foi inaugurado na sede daquela união das freguesias dia 27 de novembro"
+     "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
+     "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
+     "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
+     "Está oficialmente aberta a programação de Natal no concelho",
+     "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
+     "Pedrógão Grande"
     ],
     "menos": [
-     "Após o título de 1.ª Dama Teen Beira Interior 2026",
-     "PROENÇA-A-NOVA: AM aprova ARU para 40 localidades",
-     "Proença-a-Nova",
-     "Beira Baixa"
+     "REGIÃO/Futebol: Condestável acompanha sete partidas de futebol",
+     "SERTÃ: Família relata caso de bullying no AES",
+     "PEDRÓGÃO GRANDE: Município descentraliza serviços e inaugura novo espaço",
+     "Foi inaugurado na sede daquela união das freguesias dia 27 de novembro",
+     "VILA DE REI: Motas passeiam no Natal",
+     "Vila de Rei",
+     "SERTÃ: Dia da Restauração da Independência volta a ser assinalado"
     ],
-    "n_mais": 2,
-    "n_menos": 4
+    "n_mais": 6,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -5163,9 +5161,9 @@
     "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas",
     "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas"
    ],
-   "verificado": "2026-11-30T14:15:45.620740+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-11-30T15:15:53.473081+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
