@@ -1979,36 +1979,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-11-28T01:15:51.213790+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 598,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 614,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt"
-   ]
-  },
-  {
    "ts": "2026-11-28T02:15:52.971052+00:00",
    "pesquisas": [
     {
@@ -3735,10 +3705,40 @@
    "bloqueados": [
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-11-30T01:15:45.675008+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 584,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 532,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-30T00:15:49.615070+00:00",
+  "cm-serta.pt": "2026-11-30T01:15:45.675008+00:00",
   "contaspoupanca.pt": "2026-11-29T22:15:45.856663+00:00"
  },
  "lentos": {},
@@ -3747,8 +3747,8 @@
   "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-30T00:15:49.615070+00:00",
-  "Apoio fundo ambiental": "2026-11-30T00:15:49.615070+00:00"
+  "Sertã": "2026-11-30T01:15:45.675008+00:00",
+  "Apoio fundo ambiental": "2026-11-30T01:15:45.675008+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
