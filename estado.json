@@ -1081,15 +1081,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-11-27T07:30:42.593114+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-27T07:30:42.593114+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1977,49 +1968,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-11-30T17:15:59.812891+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-28T17:15:50.223067+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 796,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 796,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-28T18:15:54.861505+00:00",
    "pesquisas": [
@@ -3723,21 +3683,61 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-11-30T17:15:59.812891+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 582,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 505,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-11-30T16:15:47.953285+00:00",
-  "contaspoupanca.pt": "2026-11-30T16:15:47.953285+00:00",
-  "centralpress.pt": "2026-11-30T16:15:47.953285+00:00"
+  "cm-serta.pt": "2026-11-30T17:15:59.812891+00:00",
+  "contaspoupanca.pt": "2026-11-30T17:15:59.812891+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-11-30T00:15:49.432173+00:00",
-  "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00"
+  "contaspoupanca.pt": "2026-11-30T00:15:49.432173+00:00",
+  "centralpress.pt": "2026-11-30T17:15:59.608285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-11-30T16:15:47.953285+00:00",
-  "Apoio fundo ambiental": "2026-11-30T16:15:47.953285+00:00"
+  "Sertã": "2026-11-30T17:15:59.812891+00:00",
+  "Apoio fundo ambiental": "2026-11-30T17:15:59.812891+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4400,61 +4400,41 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-11-30T16:15:47.953285+00:00",
+   "verificado": "2026-11-30T17:15:59.812891+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-11-30T11:15:50.886503+00:00",
+   "mudou": "2026-11-30T17:15:59.812891+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled",
-     "Untitled",
-     "XIV Rali Histórico Vila da Sertã",
-     "Untitled",
-     "Untitled",
-     "Untitled",
-     "Quintais nas Praças do Pinhal-Festas e Feiras",
-     "Resíduos Sólidos Urbanos",
-     "Contactos",
-     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-     "Os aromas do amor",
-     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-     "EDITAL N.º 15 / 2026",
-     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-     "EDITAL N.º84/2026",
-     "Conselho Municipal de Educação",
-     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-     "Equipamentos Desportivos"
+     "clds 5g",
+     "Freguesias",
+     "Gabinete Florestal",
+     "Faixas de Gestão de Combustível",
+     "Município da Sertã sensibiliza para a reciclagem e correta separação de resíduos",
+     "Festas e Romarias",
+     "Mel em destaque no mercado Produtos da Terra de agosto",
+     "Comemoração do Dia Internacional do Idoso juntou mil pessoas na Alameda da Carvalha"
     ],
     "menos": [],
-    "n_mais": 54,
+    "n_mais": 8,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
-    "Untitled",
-    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
     "Login",
-    "XIV Rali Histórico Vila da Sertã",
-    "Untitled",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
-    "Untitled",
-    "Untitled",
     "Procedimentos Concursais",
-    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4462,78 +4442,40 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
-    "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Requerimentos",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-    "Os aromas do amor",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Abastecimento de água",
     "Contactos Úteis",
-    "EDITAL N.º 15 / 2026",
-    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "EDITAL N.º84/2026",
     "Regulamentos",
-    "BUPi",
-    "Conselho Municipal de Educação",
     "Estrutura Orgânica",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-    "Equipamentos Desportivos",
     "Planos",
     "Casa de Espetáculos e Cultura da Sertã",
-    "A alma aos pés de Baco",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "CADERNO DE ENCARGOS",
-    "Formação / Atelier / Oficinas",
-    "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
     "Editais / Avisos",
     "Login",
-    "Serviço de Atendimento e Acompanhamento Social (SAAS)",
-    "Sugestões e Reclamações",
     "Projetos Cofinanciados",
-    "Untitled",
-    "Untitled",
-    "Untitled",
-    "Ação Social e Transporte Escolar Pedidos Online",
-    "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
-    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-    "BiblioAndante",
-    "RESERVA DO PAVILHÃO DESPORTIVO",
     "Farmácia Morgado Duarte conquista o Torneio de Futsal Luís Gouveia",
     "Ficha técnica",
-    "Projeto “Territórios 5 Sentidos” apresentado no FOLIO",
     "Calendário de Reuniões",
-    "Eventos Literários",
-    "Desporto",
     "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
     "Mercados e Feiras",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
     "Mapa de Pessoal",
-    "Modalidades Ginásio Municipal",
-    "EDITAL N.º 81/2026",
     "História e Caracterização",
-    "Tarifas",
-    "Notícias",
-    "Ficha técnica",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã",
-    "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
-    "EDITAL N",
-    "Visita guiada à Vila de Pedrógão Pequeno",
     "Academia Sénior",
-    "Caderno de Encargos.odt",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "Untitled",
-    "Ginástica Sénior chega a todas as freguesias do concelho da Sertã"
+    "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
+    "clds 5g",
+    "Desporto",
+    "Freguesias",
+    "Gabinete Florestal",
+    "Faixas de Gestão de Combustível",
+    "Município da Sertã sensibiliza para a reciclagem e correta separação de resíduos",
+    "Festas e Romarias",
+    "Mel em destaque no mercado Produtos da Terra de agosto",
+    "Comemoração do Dia Internacional do Idoso juntou mil pessoas na Alameda da Carvalha"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4724,7 +4666,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-11-30T16:15:47.953285+00:00",
+   "verificado": "2026-11-30T17:15:59.812891+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5153,7 +5095,6 @@
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Vamos a contas: \"Onde devo guardar o meu fundo de maneio: em Certificados de Aforro ou numa conta remunerada?\"",
     "IVA zero nos alimentos volta em janeiro: o que muda no supermercado e quem vai pagar mais",
-    "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
@@ -5161,7 +5102,7 @@
     "Revista de imprensa de 25 de novembro: OE2027, rendas em Lisboa e rating da banca",
     "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas"
    ],
-   "verificado": "2026-11-30T16:15:47.953285+00:00",
+   "verificado": "2026-11-30T17:15:59.812891+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
