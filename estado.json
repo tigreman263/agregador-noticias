@@ -120,7 +120,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T08:31:08.696584+00:00"
+   "ultima": "2026-12-02T09:31:35.095543+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -145,7 +145,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-11-30T09:15:45.005943+00:00"
+   "ultima": "2026-12-02T09:31:35.095543+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -519,7 +519,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência: famílias elegíveis já estão a ser contactadas",
-   "ultima": "2026-12-01T09:16:14.121053+00:00"
+   "ultima": "2026-12-02T09:31:35.095543+00:00"
   },
   "rondoniaovivo.com": {
    "nome": "Rondoniaovivo.com",
@@ -727,17 +727,8 @@
    "ultima": "2026-11-27T09:10:01.566700+00:00"
   }
  },
- "ultima_descoberta": "2026-12-01",
+ "ultima_descoberta": "2026-12-02",
  "enviados": [
-  {
-   "tipo": "alerta",
-   "ts": "2026-11-27T21:15:44.126957+00:00",
-   "titulo": "\"Sertã, Espírito de Natal\" com Aldeia Natal, espetáculos e incentivos ao comércio local",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYldnbV9LZlVZLW03SW9WYzNJbG9uQVFKREhPQ010WVU5SEV5M0JFRVRXT0pMZFV6QTJXTGZqNzlYcGV2VlJDQzZoT2ZpVDlhRmx5V2tTemxsTUxrMkotUTRub1h5N0ZJMUN4d0UtWEpKV2lkUlRCMVNVYkxsaGVlQXMzY2VndTU0V1h2M0RrUTN6YkdKSmxZd0s4bXBRQmdYNFd1YXJlUXJBQQ?oc=5",
-   "fonte": "Médio Tejo",
-   "nota": 30.0,
-   "pesquisa": "Sertã"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-27T22:15:46.706209+00:00",
@@ -1628,47 +1619,18 @@
    "fonte": "SAPO",
    "nota": 30.0,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T09:31:35.095543+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T09:15:45.005943+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 626,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 574,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 1,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T10:15:49.653438+00:00",
    "pesquisas": [
@@ -3459,12 +3421,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T09:31:35.095543+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 544,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 487,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T08:31:08.696584+00:00",
-  "contaspoupanca.pt": "2026-12-02T08:31:08.696584+00:00",
-  "centralpress.pt": "2026-12-02T08:31:08.696584+00:00"
+  "cm-serta.pt": "2026-12-02T09:31:35.095543+00:00",
+  "contaspoupanca.pt": "2026-12-02T09:31:35.095543+00:00",
+  "centralpress.pt": "2026-12-02T09:31:35.095543+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3473,8 +3476,8 @@
   "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T08:31:08.696584+00:00",
-  "Apoio fundo ambiental": "2026-12-02T08:31:08.696584+00:00"
+  "Sertã": "2026-12-02T09:31:35.095543+00:00",
+  "Apoio fundo ambiental": "2026-12-02T09:31:35.095543+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4137,7 +4140,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-02T08:31:08.696584+00:00",
+   "verificado": "2026-12-02T09:31:35.095543+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4444,7 +4447,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-02T08:31:08.696584+00:00",
+   "verificado": "2026-12-02T09:31:35.095543+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4757,7 +4760,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-01T09:16:14.121053+00:00",
+   "verificado": "2026-12-02T09:31:35.095543+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4778,7 +4781,6 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
-    "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
@@ -4850,8 +4852,9 @@
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Complemento solidário para idosos sobe para 720 euros em 2027: saiba quanto pode receber",
-    "Carro",
+    "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
     "Investimentos em queda, poupanças à mão e reforma aos 55 anos: ouça os três episódios da semana",
+    "Carro",
     "Combustíveis",
     "Novos Certificados do Tesouro vão pagar até 3,35%. Será que compensam mais do que os Certificados de Aforro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de setembro a 4 de outubro)",
@@ -4864,44 +4867,28 @@
     "Vamos a contas: \"Onde devo guardar o meu fundo de maneio: em Certificados de Aforro ou numa conta remunerada?\"",
     "Dezembro começou: estas são as datas em que a Segurança Social paga pensões, abono e desemprego (há apoios que chegam mais cedo)",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
+    "Vamos a contas: \"Devo vender os ETFs que tenho para a reforma para dar a entrada de uma casa?\"",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
+    "Revista de imprensa de 2 de dezembro: IRS na habitação, seguro de recheio e combustíveis",
     "Revista de imprensa de 30 de novembro: Combustíveis, reforma aos 67 anos e renda acessível",
     "Revista de imprensa de 26 de novembro: IVA zero, IRS das rendas e avaliação das casas",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Revista de Imprensa"
    ],
-   "verificado": "2026-12-02T08:31:08.696584+00:00",
+   "verificado": "2026-12-02T09:31:35.095543+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-02T08:31:08.696584+00:00",
+   "mudou": "2026-12-02T09:31:35.095543+00:00",
    "mudanca": {
     "mais": [
-     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
-     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
-     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
-     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
-     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
-     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
-     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-     "Investimento em ouro: quanto estou a ganhar em agosto?",
-     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\"",
-     "A corrida dos 1.000 euros: Quanto valem hoje 1.000 € investidos em Certificados de Aforro, Certificados do Tesouro, SP500, ouro e PPR?",
-     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
-     "Reforma antecipada: Corte nas pensões sobe para 18% em 2027. Veja quanto pode perder"
+     "Vamos a contas: \"Devo vender os ETFs que tenho para a reforma para dar a entrada de uma casa?\"",
+     "Revista de imprensa de 2 de dezembro: IRS na habitação, seguro de recheio e combustíveis"
     ],
     "menos": [],
-    "n_mais": 47,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
