@@ -120,7 +120,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T16:31:09.818118+00:00"
+   "ultima": "2026-12-02T17:32:39.127429+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -729,33 +729,6 @@
  },
  "ultima_descoberta": "2026-12-02",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T12:15:43.288007+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T13:15:44.804237+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T13:15:44.804237+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-28T13:15:44.804237+00:00",
@@ -1628,49 +1601,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T17:32:39.127429+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T17:32:39.127429+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T17:32:39.127429+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T17:15:59.812891+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 582,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 505,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T18:15:46.139592+00:00",
    "pesquisas": [
@@ -3488,12 +3448,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T17:32:39.127429+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 568,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 491,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T16:31:09.818118+00:00",
-  "contaspoupanca.pt": "2026-12-02T16:31:09.818118+00:00",
-  "centralpress.pt": "2026-12-02T16:31:09.818118+00:00"
+  "cm-serta.pt": "2026-12-02T17:32:39.127429+00:00",
+  "contaspoupanca.pt": "2026-12-02T17:32:39.127429+00:00",
+  "centralpress.pt": "2026-12-02T17:32:39.127429+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3502,8 +3503,8 @@
   "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T16:31:09.818118+00:00",
-  "Apoio fundo ambiental": "2026-12-02T16:31:09.818118+00:00"
+  "Sertã": "2026-12-02T17:32:39.127429+00:00",
+  "Apoio fundo ambiental": "2026-12-02T17:32:39.127429+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3779,6 +3780,16 @@
     "(3)",
     "Noticias",
     "02 dezembro 2026",
+    "Aldeia Natal regressa à Alameda da Carvalha de 12 a 27 de dezembro",
+    "Pelo terceiro ano consecutivo, a Alameda da Carvalha enche-se de magia e espírito...",
+    "Tweetar",
+    "Share",
+    "Share",
+    "share with Whatsapp",
+    "share with Telegram",
+    "Send by email",
+    "Noticias",
+    "02 dezembro 2026",
     "Casa de Espetáculos e Cultura da Sertã integra a Rede de Teatros e Cineteatros Portugueses",
     "A Casa de Espetáculos e Cultura da Sertã foi recentemente credenciada para integrar...",
     "Tweetar",
@@ -3861,16 +3872,6 @@
     "17 novembro 2026",
     "«Sertã Espírito de Natal» promete quadra natalícia repleta de animação para toda a família",
     "O Município da Sertã volta a assinalar a época natalícia com magia e atividades cul...",
-    "Tweetar",
-    "Share",
-    "Share",
-    "share with Whatsapp",
-    "share with Telegram",
-    "Send by email",
-    "Noticias",
-    "16 novembro 2026",
-    "Rua Dr. Romão de Mascarenhas cortada ao trânsito na manhã de 17 de novembro",
-    "Esta terça-feira, dia 17 de novembro, a Rua Dr. Romão de Mascarenhas (vulgo Rua do ...",
     "Tweetar",
     "Share",
     "Share",
@@ -4166,20 +4167,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-02T16:31:09.818118+00:00",
+   "verificado": "2026-12-02T17:32:39.127429+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-02T15:31:29.531949+00:00",
+   "mudou": "2026-12-02T17:32:39.127429+00:00",
    "mudanca": {
     "mais": [
-     "Casa de Espetáculos e Cultura da Sertã integra a Rede de Teatros e Cineteatros Portugueses",
-     "A Casa de Espetáculos e Cultura da Sertã foi recentemente credenciada para integrar..."
+     "Aldeia Natal regressa à Alameda da Carvalha de 12 a 27 de dezembro",
+     "Pelo terceiro ano consecutivo, a Alameda da Carvalha enche-se de magia e espírito..."
     ],
     "menos": [
-     "Tempestade Charles – Serviços camarários encerrados a 11 de novembro",
-     "Na sequência do Despacho n.º 13773-A/2026, de 10 de novembro, que declara situação ..."
+     "Rua Dr. Romão de Mascarenhas cortada ao trânsito na manhã de 17 de novembro",
+     "Esta terça-feira, dia 17 de novembro, a Rua Dr. Romão de Mascarenhas (vulgo Rua do ..."
     ],
     "n_mais": 2,
     "n_menos": 2
@@ -4356,12 +4357,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses",
+    "Sertã",
+    "Beira Baixa",
+    "Cernache do Bonjardim",
+    "02-12-2026",
+    "É um “reconhecimento muito importante para o concelho”, disse Carlos Miranda",
     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
     "Oleiros",
     "Beira Baixa",
     "02-12-2026",
     "Última hora",
-    "Ribau Esteves, presidente da CCDR-Centro, elogia novo Espaço Cowork e CIDEO na inauguração das infraestruturas",
     "SERTÃ: Orçamento de 28 ME aprovado para 2027",
     "Sertã",
     "Beira Baixa",
@@ -4412,14 +4418,6 @@
     "Sertã",
     "Desporto",
     "28-11-2026",
-    "REGIÃO/Futebol: Condestável acompanha sete partidas de futebol",
-    "Cernache do Bonjardim",
-    "Proença-a-Nova",
-    "Beira Baixa",
-    "Sertã",
-    "Desporto",
-    "Oleiros",
-    "28-11-2026",
     "1",
     "2",
     "3",
@@ -4433,26 +4431,26 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-02T16:31:09.818118+00:00",
+   "verificado": "2026-12-02T17:32:39.127429+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-02T16:31:09.818118+00:00",
+   "mudou": "2026-12-02T17:32:39.127429+00:00",
    "mudanca": {
     "mais": [
-     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
-     "Última hora",
-     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
-     "Última hora",
-     "Ribau Esteves, presidente da CCDR-Centro, elogia novo Espaço Cowork e CIDEO na inauguração das infraestruturas"
+     "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses",
+     "É um “reconhecimento muito importante para o concelho”, disse Carlos Miranda"
     ],
     "menos": [
-     "PSD votou contra e Chega absteve-se",
-     "OLEIROS: Campanha volta a promover o comércio local este Natal"
+     "Ribau Esteves, presidente da CCDR-Centro, elogia novo Espaço Cowork e CIDEO na inauguração das infraestruturas",
+     "REGIÃO/Futebol: Condestável acompanha sete partidas de futebol",
+     "Proença-a-Nova",
+     "Desporto",
+     "Oleiros"
     ],
-    "n_mais": 5,
-    "n_menos": 2
+    "n_mais": 2,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
@@ -4779,7 +4777,6 @@
     "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
-    "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4836,9 +4833,9 @@
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Pacote habitação 2026: As novas regras que podem fazer poupar milhares de euros em impostos (isenção de mais-valias)",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Contas Poupança 16 Setembro",
     "Simulador de IRS: Quanto devolve o seu município?",
+    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
@@ -4870,22 +4867,22 @@
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
+    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2026-12-02T16:31:09.818118+00:00",
+   "verificado": "2026-12-02T17:32:39.127429+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-02T16:31:09.818118+00:00",
+   "mudou": "2026-12-02T17:32:39.127429+00:00",
    "mudanca": {
     "mais": [
-     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
-     "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já"
+     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
