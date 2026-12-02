@@ -120,7 +120,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T11:31:14.281747+00:00"
+   "ultima": "2026-12-02T12:30:48.779023+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -729,24 +729,6 @@
  },
  "ultima_descoberta": "2026-12-02",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T07:15:44.502434+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T07:15:44.502434+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-28T08:15:47.224759+00:00",
@@ -1628,47 +1610,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T12:30:48.779023+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T12:30:48.779023+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T12:15:49.529242+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 619,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T13:15:53.638121+00:00",
    "pesquisas": [
@@ -3472,12 +3434,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T12:30:48.779023+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 609,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 455,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T11:31:14.281747+00:00",
-  "contaspoupanca.pt": "2026-12-02T11:31:14.281747+00:00",
-  "centralpress.pt": "2026-12-02T11:31:14.281747+00:00"
+  "cm-serta.pt": "2026-12-02T12:30:48.779023+00:00",
+  "contaspoupanca.pt": "2026-12-02T12:30:48.779023+00:00",
+  "centralpress.pt": "2026-12-02T12:30:48.779023+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3486,8 +3491,8 @@
   "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T11:31:14.281747+00:00",
-  "Apoio fundo ambiental": "2026-12-02T11:31:14.281747+00:00"
+  "Sertã": "2026-12-02T12:30:48.779023+00:00",
+  "Apoio fundo ambiental": "2026-12-02T12:30:48.779023+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4150,47 +4155,41 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-02T11:31:14.281747+00:00",
+   "verificado": "2026-12-02T12:30:48.779023+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-02T11:31:14.281747+00:00",
+   "mudou": "2026-12-02T12:30:48.779023+00:00",
    "mudanca": {
     "mais": [
-     "Música, tradição e literatura marcam a segunda semana do “Sertã Espírito de Natal”",
-     "O espírito natalício continua a percorrer o concelho da Sertã, com uma programaçã..."
+     "clds 5g",
+     "Freguesias",
+     "Gabinete Florestal",
+     "Faixas de Gestão de Combustível",
+     "Município da Sertã sensibiliza para a reciclagem e correta separação de resíduos",
+     "Festas e Romarias",
+     "Mel em destaque no mercado Produtos da Terra de agosto",
+     "Comemoração do Dia Internacional do Idoso juntou mil pessoas na Alameda da Carvalha"
     ],
-    "menos": [
-     "Assembleia Geral do Projeto THRIVE reúne em Bilbao",
-     "O Projeto THRIVE, liderado pelo SerQ (Centro de Inovação e Competências da Floresta..."
-    ],
-    "n_mais": 2,
-    "n_menos": 2
+    "menos": [],
+    "n_mais": 8,
+    "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
-    "Untitled",
-    "Untitled",
-    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
     "Login",
-    "XIV Rali Histórico Vila da Sertã",
-    "Untitled",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
-    "Untitled",
-    "Untitled",
     "Procedimentos Concursais",
-    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4198,80 +4197,43 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
-    "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Requerimentos",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-    "Os aromas do amor",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Abastecimento de água",
     "Contactos Úteis",
-    "Untitled",
-    "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "EDITAL N.º84/2026",
     "Regulamentos",
     "BUPi",
-    "Conselho Municipal de Educação",
     "Estrutura Orgânica",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-    "Equipamentos Desportivos",
     "Planos",
     "Casa de Espetáculos e Cultura da Sertã",
-    "A alma aos pés de Baco",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "CADERNO DE ENCARGOS",
-    "Formação / Atelier / Oficinas",
-    "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
     "Editais / Avisos",
     "Login",
-    "Serviço de Atendimento e Acompanhamento Social (SAAS)",
-    "Sugestões e Reclamações",
     "Projetos Cofinanciados",
-    "Untitled",
-    "Untitled",
-    "Ação Social e Transporte Escolar Pedidos Online",
-    "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
-    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-    "BiblioAndante",
-    "RESERVA DO PAVILHÃO DESPORTIVO",
     "Ficha técnica",
-    "Projeto “Territórios 5 Sentidos” apresentado no FOLIO",
     "Calendário de Reuniões",
-    "Eventos Literários",
-    "Desporto",
-    "Neurotalks aborda a atenção em tempos de telas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
     "Mercados e Feiras",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
     "Mapa de Pessoal",
-    "Modalidades Ginásio Municipal",
     "História e Caracterização",
-    "Tarifas",
-    "Notícias",
-    "Ficha técnica",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã",
-    "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
-    "EDITAL N",
-    "Visita guiada à Vila de Pedrógão Pequeno",
     "Academia Sénior",
-    "Caderno de Encargos.odt",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "Untitled",
-    "Festas e Feiras"
+    "clds 5g",
+    "Desporto",
+    "Freguesias",
+    "Gabinete Florestal",
+    "Faixas de Gestão de Combustível",
+    "Município da Sertã sensibiliza para a reciclagem e correta separação de resíduos",
+    "Festas e Romarias",
+    "Mel em destaque no mercado Produtos da Terra de agosto",
+    "Comemoração do Dia Internacional do Idoso juntou mil pessoas na Alameda da Carvalha"
    ],
-   "via": "site",
-   "erro_site": ""
+   "via": "google",
+   "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
@@ -4378,12 +4340,6 @@
     "Última hora",
     "SERTÃ: Incêndio no Troviscal faz dois desalojados",
     "Última hora",
-    "SERTÃ: Eugénia Lima revisitada em mais uma gala",
-    "Última hora",
-    "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
-    "Última hora",
-    "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
@@ -4408,16 +4364,13 @@
     "Sertã",
     "Beira Baixa",
     "30-11-2026",
-    "Última hora",
     "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
     "Sertã",
     "Beira Baixa",
     "30-11-2026",
-    "Última hora",
     "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
     "Pedrógão Grande",
     "30-11-2026",
-    "Última hora",
     "GÓIS: Cadafaz e Colmeal têm Balcão SNS 24",
     "30-11-2026",
     "SERTÃ: Daniela Duarte segue para a final nacional de concurso de beleza",
@@ -4466,37 +4419,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-02T11:31:14.281747+00:00",
+   "verificado": "2026-12-02T12:30:48.779023+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-02T11:31:14.281747+00:00",
+   "mudou": "2026-12-02T12:30:48.779023+00:00",
    "mudanca": {
-    "mais": [
-     "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
+    "mais": [],
+    "menos": [
+     "SERTÃ: Eugénia Lima revisitada em mais uma gala",
      "Última hora",
-     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
+     "SERTÃ: Luzes de Natal já iluminam as ruas da vila",
      "Última hora",
-     "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
-     "Cernache do Bonjardim",
+     "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
      "Última hora",
-     "Projeto de um novo quartel, aquisição de viaturas elétricas e continuação das reparações provocadas pela tempestade Kristin marcam o plano de atividades",
-     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
-     "Cernache do Bonjardim",
+     "Última hora",
+     "Última hora",
      "Última hora"
     ],
-    "menos": [
-     "O incêndio ficou confinado à cobertura da habitação",
-     "GÓIS: Município renova distinção de \"Território da Longevidade\"",
-     "Região",
-     "Góis",
-     "SERTÃ: Família relata caso de bullying no AES",
-     "Sertã",
-     "Educação"
-    ],
-    "n_mais": 11,
-    "n_menos": 7
+    "n_mais": 0,
+    "n_menos": 9
    },
    "via": "site",
    "erro_site": "",
@@ -4916,9 +4859,9 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "E-lar | Candidaturas voltam a abrir a 2 de dezembro"
    ],
-   "verificado": "2026-12-02T11:31:14.281747+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-02T12:30:48.779023+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
