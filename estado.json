@@ -120,7 +120,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T12:30:48.779023+00:00"
+   "ultima": "2026-12-02T14:31:52.171157+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -1631,44 +1631,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T14:15:45.620740+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 576,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T15:15:53.473081+00:00",
    "pesquisas": [
@@ -3482,12 +3444,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T14:31:52.171157+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 525,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 553,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T13:31:19.727511+00:00",
-  "contaspoupanca.pt": "2026-12-02T13:31:19.727511+00:00",
-  "centralpress.pt": "2026-12-02T13:31:19.727511+00:00"
+  "cm-serta.pt": "2026-12-02T14:31:52.171157+00:00",
+  "contaspoupanca.pt": "2026-12-02T14:31:52.171157+00:00",
+  "centralpress.pt": "2026-12-02T14:31:52.171157+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3496,8 +3499,8 @@
   "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T13:31:19.727511+00:00",
-  "Apoio fundo ambiental": "2026-12-02T13:31:19.727511+00:00"
+  "Sertã": "2026-12-02T14:31:52.171157+00:00",
+  "Apoio fundo ambiental": "2026-12-02T14:31:52.171157+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4160,7 +4163,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-02T13:31:19.727511+00:00",
+   "verificado": "2026-12-02T14:31:52.171157+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4427,7 +4430,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-02T13:31:19.727511+00:00",
+   "verificado": "2026-12-02T14:31:52.171157+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4766,8 +4769,8 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
-    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
+    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
@@ -4834,7 +4837,6 @@
     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (27 de julho a 2 de agosto)",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
-    "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Complemento solidário para idosos sobe para 720 euros em 2027: saiba quanto pode receber",
     "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
@@ -4842,7 +4844,6 @@
     "Combustíveis",
     "Novos Certificados do Tesouro vão pagar até 3,35%. Será que compensam mais do que os Certificados de Aforro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de setembro a 4 de outubro)",
-    "Pensionistas: bónus de até 200 euros pode passar a aumento para sempre em 2027",
     "Revista de imprensa de 24 de novembro: Pensões, combustíveis e endividamento das famílias",
     "Revista de imprensa de 23 de novembro: Pensões, combustíveis e seguros do crédito casa",
     "Idade da reforma sobe para 67 anos em 2028. Veja quando pode pedir a sua pensão",
@@ -4862,7 +4863,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Revista de Imprensa"
    ],
-   "verificado": "2026-12-02T13:31:19.727511+00:00",
+   "verificado": "2026-12-02T14:31:52.171157+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
