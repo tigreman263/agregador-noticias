@@ -20,9 +20,35 @@
   "a553c71ed194a65d": "2026-11-26T23:30:45.668079+00:00",
   "80e3e6fb111106f5": "2026-11-27T21:15:44.126957+00:00",
   "49c1a626639d9560": "2026-11-28T14:15:45.206047+00:00",
-  "fa9e3db7f56d8089": "2026-12-01T18:16:07.582019+00:00"
+  "fa9e3db7f56d8089": "2026-12-01T18:16:07.582019+00:00",
+  "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Descontos na troca de eletrodomésticos ainda vão demorar",
+   "link": "https://sapo.pt/artigo/descontos-na-troca-de-eletrodomesticos-ainda-vao-demorar-6b105de57663c142d76cd726",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 27.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 2,
+   "data": "2026-12-02T18:04:06+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "1c596c04950f5a4c",
+    "1c596c04950f5a4c"
+   ],
+   "ts": "2026-12-02T18:30:52.032695+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-02",
  "sugeridas": {
@@ -94,7 +120,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "2a265a785668d0f4",
     "fc416c7429fd6c43",
     "485b09ebd8104f44",
     "4e196b3fd6bfde2d",
@@ -113,14 +138,15 @@
     "7607f0d295b56dbb",
     "f10ce58980c024f7",
     "071fcfe0e69baf73",
-    "fa9e3db7f56d8089"
+    "fa9e3db7f56d8089",
+    "1c596c04950f5a4c"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T17:32:39.127429+00:00"
+   "ultima": "2026-12-02T18:30:52.032695+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -241,14 +267,15 @@
     "b72879cdb7c92c7f",
     "5f6f6095337e1510",
     "5b9cd746e50a2a89",
-    "7733f899db4a3803"
+    "7733f899db4a3803",
+    "1c596c04950f5a4c"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "O apoio do Governo à compra de elétricos é o caminho certo?",
-   "ultima": "2026-11-10T09:46:04.973782+00:00"
+   "ultima": "2026-12-02T18:30:52.032695+00:00"
   },
   "jm-madeira.pt": {
    "nome": "JM Madeira",
@@ -729,15 +756,6 @@
  },
  "ultima_descoberta": "2026-12-02",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T13:15:44.804237+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-28T14:15:45.206047+00:00",
@@ -1628,51 +1646,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-02T18:30:52.032695+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T18:15:46.139592+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 630,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T19:15:51.690340+00:00",
    "pesquisas": [
@@ -3489,22 +3474,64 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T18:30:52.032695+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 597,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 543,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T17:32:39.127429+00:00",
-  "contaspoupanca.pt": "2026-12-02T17:32:39.127429+00:00",
-  "centralpress.pt": "2026-12-02T17:32:39.127429+00:00"
+  "cm-serta.pt": "2026-12-02T18:30:52.032695+00:00",
+  "contaspoupanca.pt": "2026-12-02T18:30:52.032695+00:00",
+  "centralpress.pt": "2026-12-02T18:30:52.032695+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-02T01:30:48.194808+00:00",
   "contaspoupanca.pt": "2026-12-02T01:30:48.194808+00:00",
-  "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
+  "centralpress.pt": "2026-12-02T18:30:51.772789+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T17:32:39.127429+00:00",
-  "Apoio fundo ambiental": "2026-12-02T17:32:39.127429+00:00"
+  "Sertã": "2026-12-02T18:30:52.032695+00:00",
+  "Apoio fundo ambiental": "2026-12-02T18:30:52.032695+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4167,7 +4194,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-02T17:32:39.127429+00:00",
+   "verificado": "2026-12-02T18:30:52.032695+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4241,8 +4268,8 @@
     "Mel em destaque no mercado Produtos da Terra de agosto",
     "Comemoração do Dia Internacional do Idoso juntou mil pessoas na Alameda da Carvalha"
    ],
-   "via": "site",
-   "erro_site": ""
+   "via": "google",
+   "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
@@ -4431,7 +4458,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-02T17:32:39.127429+00:00",
+   "verificado": "2026-12-02T18:30:52.032695+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4772,22 +4799,23 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "OE2027: Governo recusa IVA zero nos alimentos e mantém IRS de 10% nas rendas até 2.300 euros",
-    "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
+    "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
-    "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
+    "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (16 a 22 de novembro)",
     "Simulador de Orçamento Familiar",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
+    "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
@@ -4850,13 +4878,13 @@
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
+    "Previstas grandes descidas dos combustíveis na semana que vem",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
-    "Previstas grandes descidas dos combustíveis na semana que vem",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
@@ -4867,19 +4895,18 @@
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
-    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)"
    ],
-   "verificado": "2026-12-02T17:32:39.127429+00:00",
+   "verificado": "2026-12-02T18:30:52.032695+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-02T17:32:39.127429+00:00",
+   "mudou": "2026-12-02T18:30:52.032695+00:00",
    "mudanca": {
     "mais": [
-     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
+     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro"
     ],
     "menos": [],
     "n_mais": 1,
