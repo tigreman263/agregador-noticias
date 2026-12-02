@@ -144,7 +144,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-02T01:31:01.532951+00:00"
+   "ultima": "2026-12-02T02:31:11.030590+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -1686,36 +1686,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-11-30T02:15:43.746315+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 583,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 532,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-11-30T03:15:46.999556+00:00",
    "pesquisas": [
@@ -3492,12 +3462,45 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-02T02:31:11.030590+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 542,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 542,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-02T01:31:01.532951+00:00",
+  "cm-serta.pt": "2026-12-02T02:31:11.030590+00:00",
   "contaspoupanca.pt": "2026-12-01T22:31:34.790489+00:00",
-  "centralpress.pt": "2026-12-02T01:31:01.532951+00:00"
+  "centralpress.pt": "2026-12-02T02:31:11.030590+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3506,8 +3509,8 @@
   "centralpress.pt": "2026-12-01T18:15:50.858805+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-02T01:31:01.532951+00:00",
-  "Apoio fundo ambiental": "2026-12-02T01:31:01.532951+00:00"
+  "Sertã": "2026-12-02T02:31:11.030590+00:00",
+  "Apoio fundo ambiental": "2026-12-02T02:31:11.030590+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
