@@ -24,57 +24,9 @@
   "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00",
   "2adf5602eda8e79b": "2026-12-02T22:31:16.433191+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Descontos na troca de eletrodomésticos ainda vão demorar",
-   "link": "https://sapo.pt/artigo/descontos-na-troca-de-eletrodomesticos-ainda-vao-demorar-6b105de57663c142d76cd726",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 27.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 2,
-   "data": "2026-12-02T18:04:06+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "1c596c04950f5a4c",
-    "1c596c04950f5a4c"
-   ],
-   "ts": "2026-12-02T18:30:52.032695+00:00"
-  },
-  {
-   "titulo": "Coimbra vence prémio europeu pelos polinizadores",
-   "link": "https://observador.pt/2026/12/02/portugal-vence-grande-premio-europeu-de-conservacao-de-polinizadores-com-projeto-da-universidade-de-coimbra/",
-   "dominio": "observador.pt",
-   "fonte": "Observador",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-02T21:51:38+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "2adf5602eda8e79b"
-   ],
-   "ts": "2026-12-02T22:31:16.433191+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-02",
+ "ultimo_resumo": "2026-12-03",
  "sugeridas": {
   "radionovaantena.com": {
    "dominio": "radionovaantena.com",
@@ -170,7 +122,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-03T07:31:25.953778+00:00"
+   "ultima": "2026-12-03T08:31:14.989458+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -781,24 +733,6 @@
  },
  "ultima_descoberta": "2026-12-02",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T20:15:49.502176+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T21:15:47.868419+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-28T22:15:43.066540+00:00",
@@ -1680,50 +1614,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-03T08:31:14.989458+00:00",
+   "titulo": "Descontos na troca de eletrodomésticos ainda vão demorar",
+   "link": "https://sapo.pt/artigo/descontos-na-troca-de-eletrodomesticos-ainda-vao-demorar-6b105de57663c142d76cd726",
+   "fonte": "SAPO",
+   "nota": 27.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-03T08:31:14.989458+00:00",
+   "titulo": "Coimbra vence prémio europeu pelos polinizadores",
+   "link": "https://observador.pt/2026/12/02/portugal-vence-grande-premio-europeu-de-conservacao-de-polinizadores-com-projeto-da-universidade-de-coimbra/",
+   "fonte": "Observador",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-01T08:16:10.305063+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 534,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 560,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-01T09:16:14.121053+00:00",
    "pesquisas": [
@@ -3558,12 +3469,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T08:31:14.989458+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 511,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 539,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 2,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T07:31:25.953778+00:00",
-  "contaspoupanca.pt": "2026-12-03T07:31:25.953778+00:00",
-  "centralpress.pt": "2026-12-03T07:31:25.953778+00:00"
+  "cm-serta.pt": "2026-12-03T08:31:14.989458+00:00",
+  "contaspoupanca.pt": "2026-12-03T08:31:14.989458+00:00",
+  "centralpress.pt": "2026-12-03T08:31:14.989458+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3572,8 +3524,8 @@
   "centralpress.pt": "2026-12-02T18:30:51.772789+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T07:31:25.953778+00:00",
-  "Apoio fundo ambiental": "2026-12-03T07:31:25.953778+00:00"
+  "Sertã": "2026-12-03T08:31:14.989458+00:00",
+  "Apoio fundo ambiental": "2026-12-03T08:31:14.989458+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4236,7 +4188,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T07:31:25.953778+00:00",
+   "verificado": "2026-12-03T08:31:14.989458+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4500,7 +4452,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T07:31:25.953778+00:00",
+   "verificado": "2026-12-03T08:31:14.989458+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4934,7 +4886,7 @@
     "Revista de Imprensa",
     "ETF"
    ],
-   "verificado": "2026-12-03T07:31:25.953778+00:00",
+   "verificado": "2026-12-03T08:31:14.989458+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
