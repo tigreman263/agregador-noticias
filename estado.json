@@ -733,24 +733,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-11-29T07:15:45.760107+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "resumo",
-   "ts": "2026-11-29T08:15:43.038993+00:00",
-   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVZiQmVKR29CalU5OUdsdGwzMm5KZmJGdmYzVmFXYUY0RWdWeGhaSXdHZlFaSDA0RDQxR3JzNW9lb1A5dGFZWlpYdGdkN29GLTBLQmk1WHFuYjdYUUJrdGlqbkRpX01ZV2R5MkdJWHJHMTQtWWJMTXE2RWZMSElrSUFuQVRPTnRhYTM0MV9ZOFFFbVZ0X0pkTFJnUGpMUlhNOTZiSXdKcWxvR3VUbGc?oc=5",
-   "fonte": "A voz do Algarve",
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-11-29T09:15:55.963016+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1630,52 +1612,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-03T12:31:10.910970+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-03T12:31:10.910970+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-01T12:16:10.996503+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 557,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 457,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-01T13:16:21.627982+00:00",
    "pesquisas": [
@@ -3511,12 +3468,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T12:31:10.910970+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 461,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 361,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T11:31:15.628639+00:00",
-  "contaspoupanca.pt": "2026-12-03T11:31:15.628639+00:00",
-  "centralpress.pt": "2026-12-03T11:31:15.628639+00:00"
+  "cm-serta.pt": "2026-12-03T12:31:10.910970+00:00",
+  "contaspoupanca.pt": "2026-12-03T12:31:10.910970+00:00",
+  "centralpress.pt": "2026-12-03T12:31:10.910970+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3525,8 +3527,8 @@
   "centralpress.pt": "2026-12-02T18:30:51.772789+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T11:31:15.628639+00:00",
-  "Apoio fundo ambiental": "2026-12-03T11:31:15.628639+00:00"
+  "Sertã": "2026-12-03T12:31:10.910970+00:00",
+  "Apoio fundo ambiental": "2026-12-03T12:31:10.910970+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4189,7 +4191,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T11:31:15.628639+00:00",
+   "verificado": "2026-12-03T12:31:10.910970+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4365,9 +4367,13 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
-    "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+    "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
     "Última hora",
-    "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
+    "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
+    "Última hora",
+    "SERTÃ: Clube de São Tiago celebra 38 anos com obras inauguradas",
+    "Última hora",
+    "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
     "Última hora",
     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
     "Última hora",
@@ -4377,17 +4383,31 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
+    "Vila Velha de Ródão",
+    "Beira Baixa",
+    "03-12-2026",
+    "Última hora",
+    "Estes dois aspetos marcaram a visita de António José Seguro à Navigator",
+    "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
+    "Sertã",
+    "Beira Baixa",
+    "03-12-2026",
+    "Última hora",
+    "SERTÃ: Clube de São Tiago celebra 38 anos com obras inauguradas",
+    "Sertã",
+    "Beira Baixa",
+    "03-12-2026",
+    "Última hora",
     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
     "Castelo Branco",
     "Beira Baixa",
     "03-12-2026",
     "Última hora",
-    "Arranca dia 7 e prolonga-se até dia 27 de dezembro",
     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
     "Sertã",
     "Beira Baixa",
     "03-12-2026",
-    "Última hora",
     "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses",
     "Sertã",
     "Beira Baixa",
@@ -4424,16 +4444,6 @@
     "Sertã",
     "Beira Baixa",
     "30-11-2026",
-    "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
-    "Pedrógão Grande",
-    "30-11-2026",
-    "GÓIS: Cadafaz e Colmeal têm Balcão SNS 24",
-    "30-11-2026",
-    "SERTÃ: Daniela Duarte segue para a final nacional de concurso de beleza",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "28-11-2026",
     "1",
     "2",
     "3",
@@ -4447,29 +4457,34 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T11:31:15.628639+00:00",
+   "verificado": "2026-12-03T12:31:10.910970+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-03T11:31:15.628639+00:00",
+   "mudou": "2026-12-03T12:31:10.910970+00:00",
    "mudanca": {
     "mais": [
-     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
-     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
-     "Castelo Branco",
-     "Arranca dia 7 e prolonga-se até dia 27 de dezembro"
+     "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
+     "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
+     "SERTÃ: Clube de São Tiago celebra 38 anos com obras inauguradas",
+     "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
+     "Vila Velha de Ródão",
+     "Estes dois aspetos marcaram a visita de António José Seguro à Navigator",
+     "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
+     "SERTÃ: Clube de São Tiago celebra 38 anos com obras inauguradas"
     ],
     "menos": [
-     "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
-     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
-     "No âmbito da Festa de Natal que se realiza dia 13 de dezembro",
-     "SERTÃ: CPCJ homenageou antigos presidentes",
-     "Cernache do Bonjardim",
-     "Sertã"
+     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
+     "Arranca dia 7 e prolonga-se até dia 27 de dezembro",
+     "PEDRÓGÃO GRANDE: Município compra edifício da ETPZP",
+     "Pedrógão Grande",
+     "GÓIS: Cadafaz e Colmeal têm Balcão SNS 24",
+     "SERTÃ: Daniela Duarte segue para a final nacional de concurso de beleza",
+     "Cernache do Bonjardim"
     ],
-    "n_mais": 4,
-    "n_menos": 6
+    "n_mais": 8,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4799,6 +4814,7 @@
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "Simulador de Orçamento Familiar",
+    "Revista de imprensa de 3 de dezembro: Depósitos, lares de idosos e BES",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
@@ -4840,7 +4856,6 @@
     "PPR",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
@@ -4850,7 +4865,6 @@
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
-    "Gasolina e gasóleo: diferença de preços entre concelhos chega a 648 euros por ano",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Pacote habitação 2026: As novas regras que podem fazer poupar milhares de euros em impostos (isenção de mais-valias)",
@@ -4858,6 +4872,7 @@
     "Simulador de IRS: Quanto devolve o seu município?",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
+    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
@@ -4889,38 +4904,19 @@
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?"
    ],
-   "verificado": "2026-12-03T11:31:15.628639+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-03T12:31:10.910970+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-03T10:31:22.936676+00:00",
+   "mudou": "2026-12-03T12:31:10.910970+00:00",
    "mudanca": {
     "mais": [
-     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
-     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-     "Simulador de Orçamento Familiar",
-     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
-     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
-     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
-     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
-     "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
-     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
-     "Pedro Andersson",
-     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
-     "Conversão de certificados de aforro em papel para digital arranca hoje",
-     "Subscrever Newsletter “Contas-poupança”",
-     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
-     "GPL em 2026: Ainda compensa converter o carro para gás?"
+     "Revista de imprensa de 3 de dezembro: Depósitos, lares de idosos e BES"
     ],
     "menos": [],
-    "n_mais": 54,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
