@@ -190,7 +190,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-03T22:31:22.902833+00:00"
+   "ultima": "2026-12-03T23:31:05.697022+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -1634,39 +1634,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-01T23:31:14.913610+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 523,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 470,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T00:31:18.941848+00:00",
    "pesquisas": [
@@ -3522,15 +3489,51 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T23:31:05.697022+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 618,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Médio Tejo"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T22:31:22.902833+00:00",
+  "cm-serta.pt": "2026-12-03T23:31:05.697022+00:00",
   "contaspoupanca.pt": "2026-12-03T22:31:22.902833+00:00",
-  "centralpress.pt": "2026-12-03T22:31:22.902833+00:00"
+  "centralpress.pt": "2026-12-03T23:31:05.697022+00:00"
  },
  "lentos": {
-  "mediotejo.net": 1
+  "mediotejo.net": 2
  },
  "testes_diretos": {
   "cm-serta.pt": "2026-12-03T02:30:52.542615+00:00",
@@ -3538,8 +3541,8 @@
   "centralpress.pt": "2026-12-03T18:30:52.657219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T22:31:22.902833+00:00",
-  "Apoio fundo ambiental": "2026-12-03T22:31:22.902833+00:00"
+  "Sertã": "2026-12-03T23:31:05.697022+00:00",
+  "Apoio fundo ambiental": "2026-12-03T23:31:05.697022+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
