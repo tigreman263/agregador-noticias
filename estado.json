@@ -1633,46 +1633,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-01T21:18:20.847582+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-01T22:31:34.790489+00:00",
    "pesquisas": [
     {
@@ -3518,12 +3478,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T21:30:51.339619+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 571,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 571,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T20:30:46.577547+00:00",
-  "contaspoupanca.pt": "2026-12-03T20:30:46.577547+00:00",
-  "centralpress.pt": "2026-12-03T20:30:46.577547+00:00"
+  "cm-serta.pt": "2026-12-03T21:30:51.339619+00:00",
+  "contaspoupanca.pt": "2026-12-03T21:30:51.339619+00:00",
+  "centralpress.pt": "2026-12-03T21:30:51.339619+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3532,8 +3533,8 @@
   "centralpress.pt": "2026-12-03T18:30:52.657219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T20:30:46.577547+00:00",
-  "Apoio fundo ambiental": "2026-12-03T20:30:46.577547+00:00"
+  "Sertã": "2026-12-03T21:30:51.339619+00:00",
+  "Apoio fundo ambiental": "2026-12-03T21:30:51.339619+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4196,7 +4197,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T20:30:46.577547+00:00",
+   "verificado": "2026-12-03T21:30:51.339619+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4469,7 +4470,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T20:30:46.577547+00:00",
+   "verificado": "2026-12-03T21:30:51.339619+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4914,9 +4915,9 @@
     "Crédito à habitação: juros dos novos contratos sobem para 3,14% e os bancos emprestam menos",
     "Revista de Imprensa"
    ],
-   "verificado": "2026-12-03T20:30:46.577547+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-03T21:30:51.339619+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
