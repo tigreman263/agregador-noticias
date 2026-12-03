@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "37bb30d77e5f5aac": "2026-11-19T11:31:13.852003+00:00",
   "7607f0d295b56dbb": "2026-11-19T18:31:42.279871+00:00",
   "072cdd6ee9e396fd": "2026-11-20T13:32:00.054660+00:00",
   "bc0abb0a1dc500c2": "2026-11-23T12:32:07.437626+00:00",
@@ -121,7 +120,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-03T10:31:22.936676+00:00"
+   "ultima": "2026-12-03T11:31:15.628639+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -732,15 +731,6 @@
  },
  "ultima_descoberta": "2026-12-03",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-29T07:15:45.760107+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-29T07:15:45.760107+00:00",
@@ -1631,52 +1621,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-03T11:31:15.628639+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-01T11:16:07.973609+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 457,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 481,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-01T12:16:10.996503+00:00",
    "pesquisas": [
@@ -3513,12 +3469,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T11:31:15.628639+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 531,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 531,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T10:31:22.936676+00:00",
-  "contaspoupanca.pt": "2026-12-03T10:31:22.936676+00:00",
-  "centralpress.pt": "2026-12-03T10:31:22.936676+00:00"
+  "cm-serta.pt": "2026-12-03T11:31:15.628639+00:00",
+  "contaspoupanca.pt": "2026-12-03T11:31:15.628639+00:00",
+  "centralpress.pt": "2026-12-03T11:31:15.628639+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3527,8 +3525,8 @@
   "centralpress.pt": "2026-12-02T18:30:51.772789+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T10:31:22.936676+00:00",
-  "Apoio fundo ambiental": "2026-12-03T10:31:22.936676+00:00"
+  "Sertã": "2026-12-03T11:31:15.628639+00:00",
+  "Apoio fundo ambiental": "2026-12-03T11:31:15.628639+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4191,7 +4189,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T10:31:22.936676+00:00",
+   "verificado": "2026-12-03T11:31:15.628639+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4367,26 +4365,29 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+    "Última hora",
     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
     "Última hora",
     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
     "Última hora",
     "SERTÃ: Orçamento de 28 ME aprovado para 2027",
     "Última hora",
-    "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+    "Castelo Branco",
+    "Beira Baixa",
+    "03-12-2026",
+    "Última hora",
+    "Arranca dia 7 e prolonga-se até dia 27 de dezembro",
     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
     "Sertã",
     "Beira Baixa",
     "03-12-2026",
     "Última hora",
-    "No âmbito da Festa de Natal que se realiza dia 13 de dezembro",
     "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses",
     "Sertã",
     "Beira Baixa",
@@ -4407,12 +4408,10 @@
     "Cernache do Bonjardim",
     "Beira Baixa",
     "02-12-2026",
-    "Última hora",
     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
     "Cernache do Bonjardim",
     "Beira Baixa",
     "02-12-2026",
-    "Última hora",
     "SERTÃ: Incêndio no Troviscal faz dois desalojados",
     "Sertã",
     "Beira Baixa",
@@ -4435,11 +4434,6 @@
     "Sertã",
     "Beira Baixa",
     "28-11-2026",
-    "SERTÃ: CPCJ homenageou antigos presidentes",
-    "Cernache do Bonjardim",
-    "Beira Baixa",
-    "Sertã",
-    "28-11-2026",
     "1",
     "2",
     "3",
@@ -4453,27 +4447,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T10:31:22.936676+00:00",
+   "verificado": "2026-12-03T11:31:15.628639+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-03T10:31:22.936676+00:00",
+   "mudou": "2026-12-03T11:31:15.628639+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
-     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
-     "No âmbito da Festa de Natal que se realiza dia 13 de dezembro"
+     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+     "Castelo Branco",
+     "Arranca dia 7 e prolonga-se até dia 27 de dezembro"
     ],
     "menos": [
-     "SERTÃ: Incêndio no Troviscal faz dois desalojados",
-     "É um “reconhecimento muito importante para o concelho”, disse Carlos Miranda",
-     "SERTÃ/Natação: CCD garante manutenção na 3.ª Divisão",
+     "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
+     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
+     "No âmbito da Festa de Natal que se realiza dia 13 de dezembro",
+     "SERTÃ: CPCJ homenageou antigos presidentes",
      "Cernache do Bonjardim",
-     "Desporto"
+     "Sertã"
     ],
-    "n_mais": 3,
-    "n_menos": 5
+    "n_mais": 4,
+    "n_menos": 6
    },
    "via": "site",
    "erro_site": "",
@@ -4893,9 +4889,9 @@
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?"
    ],
-   "verificado": "2026-12-03T10:31:22.936676+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-03T11:31:15.628639+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
