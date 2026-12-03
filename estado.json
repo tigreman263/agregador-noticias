@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "865f04f184654ba5": "2026-11-19T09:30:46.635543+00:00",
   "37bb30d77e5f5aac": "2026-11-19T11:31:13.852003+00:00",
   "7607f0d295b56dbb": "2026-11-19T18:31:42.279871+00:00",
   "072cdd6ee9e396fd": "2026-11-20T13:32:00.054660+00:00",
@@ -122,7 +121,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-03T08:31:14.989458+00:00"
+   "ultima": "2026-12-03T09:31:12.567186+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -147,7 +146,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-02T09:31:35.095543+00:00"
+   "ultima": "2026-12-03T09:31:12.567186+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -731,17 +730,8 @@
    "ultima": "2026-11-27T09:10:01.566700+00:00"
   }
  },
- "ultima_descoberta": "2026-12-02",
+ "ultima_descoberta": "2026-12-03",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-28T22:15:43.066540+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-28T22:15:43.066540+00:00",
@@ -1632,50 +1622,18 @@
    "fonte": "Observador",
    "nota": 19.5,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-03T09:31:12.567186+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-01T09:16:14.121053+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 535,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 481,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-01T10:16:30.631722+00:00",
    "pesquisas": [
@@ -3510,12 +3468,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-03T09:31:12.567186+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 536,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 465,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-03T08:31:14.989458+00:00",
-  "contaspoupanca.pt": "2026-12-03T08:31:14.989458+00:00",
-  "centralpress.pt": "2026-12-03T08:31:14.989458+00:00"
+  "cm-serta.pt": "2026-12-03T09:31:12.567186+00:00",
+  "contaspoupanca.pt": "2026-12-03T09:31:12.567186+00:00",
+  "centralpress.pt": "2026-12-03T09:31:12.567186+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3524,8 +3525,8 @@
   "centralpress.pt": "2026-12-02T18:30:51.772789+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-03T08:31:14.989458+00:00",
-  "Apoio fundo ambiental": "2026-12-03T08:31:14.989458+00:00"
+  "Sertã": "2026-12-03T09:31:12.567186+00:00",
+  "Apoio fundo ambiental": "2026-12-03T09:31:12.567186+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4188,7 +4189,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T08:31:14.989458+00:00",
+   "verificado": "2026-12-03T09:31:12.567186+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4452,7 +4453,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T08:31:14.989458+00:00",
+   "verificado": "2026-12-03T09:31:12.567186+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4765,7 +4766,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-02T09:31:35.095543+00:00",
+   "verificado": "2026-12-03T09:31:12.567186+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4795,12 +4796,10 @@
     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
-    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
-    "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
+    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
-    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-6.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-30.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-5.xml",
@@ -4819,6 +4818,7 @@
     "https://contaspoupanca.pt/sitemap/2026/07/2026-07-18.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-18.xml",
     "Simulador de apoio para os carros elétricos",
+    "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "Simuladores",
     "Simulador de amortização crédito à habitação",
     "PPR",
@@ -4876,6 +4876,7 @@
     "Dezembro começou: estas são as datas em que a Segurança Social paga pensões, abono e desemprego (há apoios que chegam mais cedo)",
     "Famílias tiram dinheiro da conta à ordem e põem a prazo: depósitos batem recorde, mas crescem cada vez menos",
     "Vamos a contas: \"Devo vender os ETFs que tenho para a reforma para dar a entrada de uma casa?\"",
+    "Revista de imprensa de 3 de dezembro: Depósitos, lares de idosos e BES",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Revista de imprensa de 2 de dezembro: IRS na habitação, seguro de recheio e combustíveis",
     "Revista de imprensa de 30 de novembro: Combustíveis, reforma aos 67 anos e renda acessível",
@@ -4886,22 +4887,19 @@
     "Revista de Imprensa",
     "ETF"
    ],
-   "verificado": "2026-12-03T08:31:14.989458+00:00",
+   "verificado": "2026-12-03T09:31:12.567186+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-03T07:31:25.953778+00:00",
+   "mudou": "2026-12-03T09:31:12.567186+00:00",
    "mudanca": {
     "mais": [
-     "Investimentos",
-     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
-     "Simulador de Juros compostos",
-     "ETF"
+     "Revista de imprensa de 3 de dezembro: Depósitos, lares de idosos e BES"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
