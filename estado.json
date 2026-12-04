@@ -21,33 +21,10 @@
   "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00",
   "2adf5602eda8e79b": "2026-12-02T22:31:16.433191+00:00",
   "4f9856aec231d680": "2026-12-03T22:31:22.902833+00:00",
-  "4bd794736badc78a": "2026-12-04T06:31:12.304357+00:00"
+  "4bd794736badc78a": "2026-12-04T07:31:15.034500+00:00"
  },
  "resumo": [],
- "adiados": [
-  {
-   "titulo": "Sertã procura na Catalunha novas estratégias para valorizar a agricultura, os produtos locais e a biodiversidade",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVFA4c0Yzb0luWXk0ZjZMZDFxbjBodVZRSmtBLTNGSW1YZFozaXVTX3NZeUhHdGNQX2ROS2p0QUNWaWhGQkwxUVJ2dldvV0hjM2xDRkxpZlRVX1lOcTA1ZzllM3JldnlCLXQ4NHlUUFpDekhKWGUtNjF6cUlTMTZmVGVySjVpOVFXZFRseXg5VDdON1VZMWVhXzQ1WmlaeFNPNUJSVmdrVUhiMF9ISDVBVDNZbkRpc3dic2l4cHRkUTdZcU5sNU41dG5HcDJCTnAydTA5cnlBZW1KaTNRN0dnSGhreElQazhCa21JVjZZcWs?oc=5",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 30.0,
-   "pesquisa": "Sertã",
-   "achadas": {
-    "alta": [
-     "agricultura"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-03T22:01:00+00:00",
-   "nivel": "alerta",
-   "ids": [
-    "4bd794736badc78a"
-   ]
-  }
- ],
+ "adiados": [],
  "ultimo_resumo": "2026-12-03",
  "sugeridas": {
   "radionovaantena.com": {
@@ -144,7 +121,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T06:31:12.304357+00:00"
+   "ultima": "2026-12-04T07:31:15.034500+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -214,7 +191,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-04T06:31:12.304357+00:00"
+   "ultima": "2026-12-04T07:31:15.034500+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -756,33 +733,6 @@
  },
  "ultima_descoberta": "2026-12-03",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-29T20:15:45.498742+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-29T20:15:45.498742+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-29T21:15:47.082428+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-29T22:15:45.856663+00:00",
@@ -1655,53 +1605,36 @@
    "fonte": "cm-serta.pt",
    "nota": 20.0,
    "pesquisa": "Sertã"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T07:31:15.034500+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T07:31:15.034500+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-04T07:31:15.034500+00:00",
+   "titulo": "Sertã procura na Catalunha novas estratégias para valorizar a agricultura, os produtos locais e a biodiversidade",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVFA4c0Yzb0luWXk0ZjZMZDFxbjBodVZRSmtBLTNGSW1YZFozaXVTX3NZeUhHdGNQX2ROS2p0QUNWaWhGQkwxUVJ2dldvV0hjM2xDRkxpZlRVX1lOcTA1ZzllM3JldnlCLXQ4NHlUUFpDekhKWGUtNjF6cUlTMTZmVGVySjVpOVFXZFRseXg5VDdON1VZMWVhXzQ1WmlaeFNPNUJSVmdrVUhiMF9ISDVBVDNZbkRpc3dic2l4cHRkUTdZcU5sNU41dG5HcDJCTnAydTA5cnlBZW1KaTNRN0dnSGhreElQazhCa21JVjZZcWs?oc=5",
+   "fonte": "SAPO",
+   "nota": 30.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-02T07:31:16.334491+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 457,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 557,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Razão Automóvel"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T08:31:08.696584+00:00",
    "pesquisas": [
@@ -3552,12 +3485,54 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-04T07:31:15.034500+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 631,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 485,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T06:31:12.304357+00:00",
-  "contaspoupanca.pt": "2026-12-03T22:31:22.902833+00:00",
-  "centralpress.pt": "2026-12-04T06:31:12.304357+00:00"
+  "cm-serta.pt": "2026-12-04T07:31:15.034500+00:00",
+  "contaspoupanca.pt": "2026-12-04T07:31:15.034500+00:00",
+  "centralpress.pt": "2026-12-04T07:31:15.034500+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3566,8 +3541,8 @@
   "centralpress.pt": "2026-12-03T18:30:52.657219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T06:31:12.304357+00:00",
-  "Apoio fundo ambiental": "2026-12-04T06:31:12.304357+00:00"
+  "Sertã": "2026-12-04T07:31:15.034500+00:00",
+  "Apoio fundo ambiental": "2026-12-04T07:31:15.034500+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4230,7 +4205,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-03T22:31:22.902833+00:00",
+   "verificado": "2026-12-04T07:31:15.034500+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4312,7 +4287,7 @@
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "quinta-feira, 3 dezembro 2026",
+    "sexta-feira, 4 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4506,33 +4481,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-03T22:31:22.902833+00:00",
+   "verificado": "2026-12-04T07:31:15.034500+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-03T17:30:54.676961+00:00",
+   "mudou": "2026-12-04T07:31:15.034500+00:00",
    "mudanca": {
     "mais": [
-     "SARDOAL: Mercado Municipal recebe Natal",
-     "Sardoal",
-     "Médio Tejo",
-     "De 5 a 8 de dezembro",
-     "SERTÃ: Município atento a boas práticas de valorização agrícola e sustentabilidade",
-     "PAMPILHOSA DA SERRA: Município com apoio reforçado para reparar danos dos incêndios",
-     "Pampilhosa da Serra",
-     "Região"
+     "sexta-feira, 4 dezembro 2026"
     ],
     "menos": [
-     "Questões sobre habitação também estiveram em destaque",
-     "CERNACHE DO BONJARDIM: AHBVCB apresenta plano de atividades para 2027",
-     "Cernache do Bonjardim",
-     "CERNACHE DO BONJARDIM: Centro Social apresentou plano de atividades aos sócios",
-     "Cernache do Bonjardim",
-     "SERTÃ: Incêndio no Troviscal faz dois desalojados"
+     "quinta-feira, 3 dezembro 2026"
     ],
-    "n_mais": 8,
-    "n_menos": 6
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4853,29 +4816,27 @@
    "linhas_google": [
     "Contas-Poupança | Dê um aumento a si próprio",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
+    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-    "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
+    "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de Orçamento Familiar",
     "Revista de imprensa de 3 de dezembro: Depósitos, lares de idosos e BES",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (12 a 18 de outubro)",
     "Garantia pública para jovens comprarem casa prolongada até 2027: o que muda",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
-    "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
-    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
-    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
-    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-    "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "E-Lar: novo apoio em 2027 para trocar fogões e esquentadores a gás em zonas rurais",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
+    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-6.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-30.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-5.xml",
@@ -4899,7 +4860,6 @@
     "Simulador de amortização crédito à habitação",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
-    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "PPR",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
@@ -4910,16 +4870,16 @@
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Política de Privacidade",
+    "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
-    "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
-    "Pacote habitação 2026: As novas regras que podem fazer poupar milhares de euros em impostos (isenção de mais-valias)",
     "Contas Poupança 16 Setembro",
     "Simulador de IRS: Quanto devolve o seu município?",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
+    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
@@ -4950,40 +4910,26 @@
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
+    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
+    "E-lar | Candidaturas voltam a abrir a 2 de dezembro"
    ],
-   "verificado": "2026-12-03T22:31:22.902833+00:00",
+   "verificado": "2026-12-04T07:31:15.034500+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-03T22:31:22.902833+00:00",
+   "mudou": "2026-12-04T07:31:15.034500+00:00",
    "mudanca": {
     "mais": [
-     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-     "Simulador de Orçamento Familiar",
-     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
-     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
-     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
-     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-     "Tarifa social de energia: mais famílias poderão ter 34% de desconto na eletricidade e no gás. Veja os novos limites",
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
-     "Pedro Andersson",
-     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
-     "Conversão de certificados de aforro em papel para digital arranca hoje",
-     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
-     "Subscrever Newsletter “Contas-poupança”",
-     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
-     "GPL em 2026: Ainda compensa converter o carro para gás?",
-     "O que é a liberdade financeira e como a posso alcançar?",
-     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
+     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
+     "E-lar | Candidaturas voltam a abrir a 2 de dezembro"
     ],
     "menos": [],
-    "n_mais": 52,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
