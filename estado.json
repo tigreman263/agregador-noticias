@@ -147,7 +147,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T20:30:45.588999+00:00"
+   "ultima": "2026-12-04T21:30:46.429430+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -634,7 +634,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-04T20:30:45.588999+00:00"
+   "ultima": "2026-12-04T21:30:46.429430+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -760,24 +760,6 @@
  },
  "ultima_descoberta": "2026-12-04",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T11:16:07.973609+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T12:16:10.996503+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-01T13:16:21.627982+00:00",
@@ -1659,53 +1641,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T21:30:46.429430+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T21:30:46.429430+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-02T21:31:26.560520+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 537,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 637,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Médio Tejo: HTTPError: 521 Server Error: <none> for url: https://mediotejo.net/feed/"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T22:31:16.433191+00:00",
    "pesquisas": [
@@ -3554,12 +3510,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-04T21:30:46.429430+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T20:30:45.588999+00:00",
-  "contaspoupanca.pt": "2026-12-04T20:30:45.588999+00:00",
-  "centralpress.pt": "2026-12-04T20:30:45.588999+00:00"
+  "cm-serta.pt": "2026-12-04T21:30:46.429430+00:00",
+  "contaspoupanca.pt": "2026-12-04T21:30:46.429430+00:00",
+  "centralpress.pt": "2026-12-04T21:30:46.429430+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3568,8 +3564,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T20:30:45.588999+00:00",
-  "Apoio fundo ambiental": "2026-12-04T20:30:45.588999+00:00"
+  "Sertã": "2026-12-04T21:30:46.429430+00:00",
+  "Apoio fundo ambiental": "2026-12-04T21:30:46.429430+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4232,15 +4228,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-04T20:30:45.588999+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-04T21:30:46.429430+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-04T19:30:48.154490+00:00",
+   "mudou": "2026-12-04T21:30:46.429430+00:00",
    "mudanca": {
     "mais": [
-     "Desporto"
+     "Freguesias"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4325,6 +4321,7 @@
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
+    "Freguesias",
     "Tarifas",
     "Notícias",
     "Ficha técnica",
@@ -4345,8 +4342,7 @@
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
-    "Untitled",
-    "Desporto"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4544,7 +4540,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-04T20:30:45.588999+00:00",
+   "verificado": "2026-12-04T21:30:46.429430+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4889,8 +4885,8 @@
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Simulador de Orçamento Familiar",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
@@ -4903,9 +4899,9 @@
     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-24.xml",
     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-18.xml",
-    "https://contaspoupanca.pt/sitemap/2026/09/2026-09-14.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-10.xml",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
+    "https://contaspoupanca.pt/sitemap/2026/10/2026-10-25.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-5.xml",
     "https://contaspoupanca.pt/sitemap/2026/09/2026-09-16.xml",
     "https://contaspoupanca.pt/sitemap/2026/07/2026-07-29.xml",
@@ -4971,6 +4967,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
+    "E-lar | Candidaturas voltam a abrir a 2 de dezembro",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
@@ -4978,24 +4975,22 @@
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-    "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\""
+    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-04T20:30:45.588999+00:00",
+   "verificado": "2026-12-04T21:30:46.429430+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-04T20:30:45.588999+00:00",
+   "mudou": "2026-12-04T21:30:46.429430+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\""
+     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-25.xml",
+     "E-lar | Candidaturas voltam a abrir a 2 de dezembro"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
