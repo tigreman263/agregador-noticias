@@ -147,7 +147,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T17:30:59.516605+00:00"
+   "ultima": "2026-12-04T18:30:48.402898+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -634,7 +634,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-04T16:30:46.785799+00:00"
+   "ultima": "2026-12-04T18:30:48.402898+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -760,33 +760,6 @@
  },
  "ultima_descoberta": "2026-12-04",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-30T21:15:48.454560+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-30T22:15:47.881594+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T07:15:53.732086+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-01T07:15:53.732086+00:00",
@@ -1659,51 +1632,36 @@
    "fonte": "SAPO",
    "nota": 19.5,
    "pesquisa": "Sertã"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T18:30:48.402898+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T18:30:48.402898+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T18:30:48.402898+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-02T18:30:52.032695+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 597,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 543,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T19:31:19.590411+00:00",
    "pesquisas": [
@@ -3555,12 +3513,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-04T18:30:48.402898+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 621,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 521,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T17:30:59.516605+00:00",
-  "contaspoupanca.pt": "2026-12-04T17:30:59.516605+00:00",
-  "centralpress.pt": "2026-12-04T17:30:59.516605+00:00"
+  "cm-serta.pt": "2026-12-04T18:30:48.402898+00:00",
+  "contaspoupanca.pt": "2026-12-04T18:30:48.402898+00:00",
+  "centralpress.pt": "2026-12-04T18:30:48.402898+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3569,8 +3569,8 @@
   "centralpress.pt": "2026-12-03T18:30:52.657219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T17:30:59.516605+00:00",
-  "Apoio fundo ambiental": "2026-12-04T17:30:59.516605+00:00"
+  "Sertã": "2026-12-04T18:30:48.402898+00:00",
+  "Apoio fundo ambiental": "2026-12-04T18:30:48.402898+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4233,41 +4233,21 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-04T17:30:59.516605+00:00",
+   "verificado": "2026-12-04T18:30:48.402898+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-04T17:30:59.516605+00:00",
+   "mudou": "2026-12-04T18:30:48.402898+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled",
-     "XIV Rali Histórico Vila da Sertã",
-     "Untitled",
-     "Quintais nas Praças do Pinhal-Festas e Feiras",
-     "Untitled",
-     "Contactos",
-     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-     "Untitled",
-     "EDITAL N.º 15 / 2026",
-     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-     "EDITAL N.º84/2026",
-     "Conselho Municipal de Educação",
-     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-     "Equipamentos Desportivos",
-     "Mandato 2025/2029 EDITAL N.º156/2025",
-     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-     "CADERNO DE ENCARGOS"
+     "Freguesias"
     ],
     "menos": [],
-    "n_mais": 53,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4346,6 +4326,7 @@
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
+    "Freguesias",
     "Tarifas",
     "Notícias",
     "Ficha técnica",
@@ -4480,17 +4461,11 @@
     "Última hora",
     "VILA VELHA DE RÓDÃO: António José Seguro ouve jovens e famílias sobre educação",
     "Última hora",
-    "CERNACHE DO BONJARDIM: Mercado está quase pronto mas não abre este ano",
-    "Última hora",
     "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
     "Última hora",
     "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
     "Última hora",
     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
-    "Última hora",
-    "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
-    "Última hora",
-    "SERTÃ: Orçamento de 28 ME aprovado para 2027",
     "Última hora",
     "Todas as notícias",
     "Início",
@@ -4567,36 +4542,24 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-04T17:30:59.516605+00:00",
+   "verificado": "2026-12-04T18:30:48.402898+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-04T17:30:59.516605+00:00",
+   "mudou": "2026-12-04T18:30:48.402898+00:00",
    "mudanca": {
-    "mais": [
-     "PEDRÓGÃO GRANDE: Município assina contrato de concessão do Restaurante Lago Verde",
-     "Pedrógão Grande",
-     "Região",
-     "Contrato é válido por 20 anos",
-     "VILA DE REI: Abertas as inscrições para inscrições em oficinas temáticas",
-     "Vila de Rei",
-     "SERTÃ: Município entregou 27 Bolsas de Estudo"
-    ],
+    "mais": [],
     "menos": [
-     "Novo espaço reúne produtos locais e apresenta sugestões para os cabazes de Natal",
-     "VILA VELHA DE RÓDÃO: António José Seguro ouve jovens e famílias sobre educação",
-     "Vila Velha de Ródão",
-     "Última hora",
      "CERNACHE DO BONJARDIM: Mercado está quase pronto mas não abre este ano",
-     "Cernache do Bonjardim",
      "Última hora",
-     "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
-     "Vila Velha de Ródão",
-     "Última hora"
+     "Última hora",
+     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
+     "Última hora",
+     "SERTÃ: Orçamento de 28 ME aprovado para 2027"
     ],
-    "n_mais": 7,
-    "n_menos": 10
+    "n_mais": 0,
+    "n_menos": 6
    },
    "via": "site",
    "erro_site": "",
@@ -4918,12 +4881,11 @@
     "Contas-Poupança | Dê um aumento a si próprio",
     "Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
-    "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
+    "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
-    "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-6.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-30.xml",
     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-5.xml",
@@ -4936,7 +4898,6 @@
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-5.xml",
     "https://contaspoupanca.pt/sitemap/2026/09/2026-09-16.xml",
-    "https://contaspoupanca.pt/sitemap/2026/10/2026-10-20.xml",
     "https://contaspoupanca.pt/sitemap/2026/07/2026-07-29.xml",
     "https://contaspoupanca.pt/sitemap/2026/11/2026-11-24.xml",
     "https://contaspoupanca.pt/sitemap/2026/07/2026-07-18.xml",
@@ -4970,7 +4931,6 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Investimento em ouro: quanto estou a ganhar em agosto?",
     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\"",
     "A corrida dos 1.000 euros: Quanto valem hoje 1.000 € investidos em Certificados de Aforro, Certificados do Tesouro, SP500, ouro e PPR?",
@@ -4978,12 +4938,13 @@
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "AT esclarece: arrendar a casa antes de a vender pode bloquear isenção de mais-valias",
     "Simulador de Juros compostos",
+    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Reforma antecipada: Corte nas pensões sobe para 18% em 2027. Veja quanto pode perder",
     "PodTEXT | Se tiver 4 mil euros onde é que invisto?",
     "Ganhos nos investimentos sem imposto ao fim de três anos? Conheça a nova conta proposta pela CMVM",
+    "Taxa de juro dos Certificados de Aforro volta a subir em junho para 2,214%",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (27 de julho a 2 de agosto)",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
-    "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Complemento solidário para idosos sobe para 720 euros em 2027: saiba quanto pode receber",
     "Combustíveis",
@@ -4991,7 +4952,6 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de setembro a 4 de outubro)",
     "Combustíveis | Preço Justo do gasóleo desce quase 5 cêntimos e gasolina baixa pela sexta semana seguida",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (12 a 18 de outubro)",
-    "Bolsa esta semana: Wall Street sobe 5,6%, mas 10.000 euros ainda valem menos",
     "Revista de imprensa de 24 de novembro: Pensões, combustíveis e endividamento das famílias",
     "Idade da reforma sobe para 67 anos em 2028. Veja quando pode pedir a sua pensão",
     "Revista de imprensa de 25 de novembro: OE2027, rendas em Lisboa e rating da banca",
@@ -5006,6 +4966,7 @@
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Revista de imprensa de 2 de dezembro: IRS na habitação, seguro de recheio e combustíveis",
+    "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
     "Revista de imprensa de 30 de novembro: Combustíveis, reforma aos 67 anos e renda acessível",
     "Combustíveis | Preço Justo do gasóleo desce mais de 7 cêntimos e gasolina baixa pela sétima semana seguida",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
@@ -5016,38 +4977,20 @@
     "ETF",
     "Carro"
    ],
-   "verificado": "2026-12-04T17:30:59.516605+00:00",
+   "verificado": "2026-12-04T18:30:48.402898+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-04T17:30:59.516605+00:00",
+   "mudou": "2026-12-04T18:30:48.402898+00:00",
    "mudanca": {
     "mais": [
-     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
-     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
-     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
-     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
-     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
-     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
-     "Investimento em ouro: quanto estou a ganhar em agosto?",
-     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\"",
-     "A corrida dos 1.000 euros: Quanto valem hoje 1.000 € investidos em Certificados de Aforro, Certificados do Tesouro, SP500, ouro e PPR?",
-     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
-     "AT esclarece: arrendar a casa antes de a vender pode bloquear isenção de mais-valias",
-     "Simulador de Juros compostos",
-     "Reforma antecipada: Corte nas pensões sobe para 18% em 2027. Veja quanto pode perder"
+     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
+     "Taxa de juro dos Certificados de Aforro volta a subir em junho para 2,214%"
     ],
     "menos": [],
-    "n_mais": 56,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
