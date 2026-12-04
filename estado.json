@@ -22,7 +22,8 @@
   "2adf5602eda8e79b": "2026-12-02T22:31:16.433191+00:00",
   "4f9856aec231d680": "2026-12-03T22:31:22.902833+00:00",
   "4bd794736badc78a": "2026-12-04T07:31:15.034500+00:00",
-  "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00"
+  "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00",
+  "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00"
  },
  "resumo": [
   {
@@ -120,7 +121,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "4e196b3fd6bfde2d",
     "df423e1e578b5516",
     "5e5353928b0fbcc4",
     "75b91fb5a492f648",
@@ -139,14 +139,15 @@
     "fa9e3db7f56d8089",
     "1c596c04950f5a4c",
     "4bd794736badc78a",
-    "434411504fcb9fb2"
+    "434411504fcb9fb2",
+    "d656e19894464de8"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T11:30:48.290572+00:00"
+   "ultima": "2026-12-04T12:30:46.086239+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -633,7 +634,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-04T11:30:48.290572+00:00"
+   "ultima": "2026-12-04T12:30:46.086239+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -759,24 +760,6 @@
  },
  "ultima_descoberta": "2026-12-04",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-30T10:15:49.653438+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-11-30T10:15:49.653438+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-11-30T11:15:50.886503+00:00",
@@ -1658,52 +1641,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T12:30:46.086239+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-04T12:30:46.086239+00:00",
+   "titulo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNek5PZVhLemVaNmJYaE1kMUtkZkZWSnhBbXVJeUhPNW9uYkI0Q0NUTXVBaDZVWWd0dmp4cDl0SENaSHFWd2Jtc3p4NFVFX0FVTnVKQllKQW4ydEp2TkZhQ0tpRnVMR3U2bkJNaHdsZ2pQekQwY1p0RW5CNWpBenFsZlUxODl6XzdmVEIyMF9IQzRRM3ptWDVvNUhicmhaTHFGTDMxaWtsdzhubU4yT1J2M1BKZENsa0ZMV2U3Vk9iZ3lVVkxXVGMxS1NCcGpkOE9KeFl1UVJFN0JjY0w5UXl0UkNvNmtzaXVX?oc=5",
+   "fonte": "SAPO",
+   "nota": 30.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-02T12:30:48.779023+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 609,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T13:31:19.727511+00:00",
    "pesquisas": [
@@ -3556,12 +3514,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-04T12:30:46.086239+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 526,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 438,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T11:30:48.290572+00:00",
-  "contaspoupanca.pt": "2026-12-04T11:30:48.290572+00:00",
-  "centralpress.pt": "2026-12-04T11:30:48.290572+00:00"
+  "cm-serta.pt": "2026-12-04T12:30:46.086239+00:00",
+  "contaspoupanca.pt": "2026-12-04T12:30:46.086239+00:00",
+  "centralpress.pt": "2026-12-04T12:30:46.086239+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3570,8 +3571,8 @@
   "centralpress.pt": "2026-12-03T18:30:52.657219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T11:30:48.290572+00:00",
-  "Apoio fundo ambiental": "2026-12-04T11:30:48.290572+00:00"
+  "Sertã": "2026-12-04T12:30:46.086239+00:00",
+  "Apoio fundo ambiental": "2026-12-04T12:30:46.086239+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4234,7 +4235,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-04T11:30:48.290572+00:00",
+   "verificado": "2026-12-04T12:30:46.086239+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4410,6 +4411,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
+    "Última hora",
     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
     "Última hora",
     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
@@ -4432,11 +4435,22 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ/Hóquei: Vikings do Castelo jogam na Serra da estrela",
+    "Sertã",
+    "Beira Baixa",
+    "Desporto",
+    "04-12-2026",
+    "Duelo entre Vikings A e Vikings B é amanhã, dia 5 de dezembro",
+    "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
+    "Sertã",
+    "Beira Baixa",
+    "Cernache do Bonjardim",
+    "04-12-2026",
+    "Última hora",
     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
     "Pampilhosa da Serra",
     "04-12-2026",
     "Última hora",
-    "Município aguarda novo sucesso este ano. Iniciativa começa dia 10 de dezembro",
     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
     "Góis",
     "Região",
@@ -4484,15 +4498,6 @@
     "Beira Baixa",
     "03-12-2026",
     "Última hora",
-    "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
-    "Sertã",
-    "Beira Baixa",
-    "03-12-2026",
-    "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses",
-    "Sertã",
-    "Beira Baixa",
-    "Cernache do Bonjardim",
-    "02-12-2026",
     "1",
     "2",
     "3",
@@ -4506,31 +4511,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-04T11:30:48.290572+00:00",
+   "verificado": "2026-12-04T12:30:46.086239+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-04T11:30:48.290572+00:00",
+   "mudou": "2026-12-04T12:30:46.086239+00:00",
    "mudanca": {
     "mais": [
-     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
-     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
-     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
-     "Pampilhosa da Serra",
-     "Município aguarda novo sucesso este ano. Iniciativa começa dia 10 de dezembro",
-     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação"
+     "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
+     "Última hora",
+     "SERTÃ/Hóquei: Vikings do Castelo jogam na Serra da estrela",
+     "Desporto",
+     "Duelo entre Vikings A e Vikings B é amanhã, dia 5 de dezembro",
+     "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
+     "Última hora"
     ],
     "menos": [
-     "GÓIS: \"Retratos de Natal\" celebra o Natal com muita animação",
-     "GÓIS: \"Retratos de Natal\" celebra o Natal com muita animação",
-     "Programa começa hoje, dia 4 e prolonga-se até dia 10 de janeiro",
-     "OLEIROS: “É disto que nós precisamos” para combater o estigma do Interior",
-     "Oleiros",
-     "Beira Baixa"
+     "Município aguarda novo sucesso este ano. Iniciativa começa dia 10 de dezembro",
+     "SERTÃ/Castelo: Junta de freguesia distingue crianças e associações",
+     "SERTÃ: Casa da Cultura integra a Rede de Teatros e Cineteatros Portugueses"
     ],
-    "n_mais": 6,
-    "n_menos": 6
+    "n_mais": 7,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4950,9 +4953,9 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-04T11:30:48.290572+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-04T12:30:46.086239+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
