@@ -147,7 +147,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T21:30:46.429430+00:00"
+   "ultima": "2026-12-04T22:30:45.141193+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -760,15 +760,6 @@
  },
  "ultima_descoberta": "2026-12-04",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T13:16:21.627982+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-01T14:16:11.245251+00:00",
@@ -1659,50 +1650,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-04T22:30:45.141193+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-02T22:31:16.433191+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 544,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 490,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-02T23:31:11.523697+00:00",
    "pesquisas": [
@@ -3550,12 +3509,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-04T22:30:45.141193+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T21:30:46.429430+00:00",
-  "contaspoupanca.pt": "2026-12-04T21:30:46.429430+00:00",
-  "centralpress.pt": "2026-12-04T21:30:46.429430+00:00"
+  "cm-serta.pt": "2026-12-04T22:30:45.141193+00:00",
+  "contaspoupanca.pt": "2026-12-04T22:30:45.141193+00:00",
+  "centralpress.pt": "2026-12-04T22:30:45.141193+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3564,8 +3565,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T21:30:46.429430+00:00",
-  "Apoio fundo ambiental": "2026-12-04T21:30:46.429430+00:00"
+  "Sertã": "2026-12-04T22:30:45.141193+00:00",
+  "Apoio fundo ambiental": "2026-12-04T22:30:45.141193+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4228,21 +4229,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-04T21:30:46.429430+00:00",
+   "verificado": "2026-12-04T22:30:45.141193+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-04T21:30:46.429430+00:00",
+   "mudou": "2026-12-04T22:30:45.141193+00:00",
    "mudanca": {
     "mais": [
-     "Freguesias"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4321,7 +4323,6 @@
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
-    "Freguesias",
     "Tarifas",
     "Notícias",
     "Ficha técnica",
@@ -4540,7 +4541,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-04T21:30:46.429430+00:00",
+   "verificado": "2026-12-04T22:30:45.141193+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4977,7 +4978,7 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-04T21:30:46.429430+00:00",
+   "verificado": "2026-12-04T22:30:45.141193+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
