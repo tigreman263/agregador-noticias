@@ -30,19 +30,6 @@
  "adiados": [],
  "ultimo_resumo": "2026-12-05",
  "sugeridas": {
-  "radionovaantena.com": {
-   "dominio": "radionovaantena.com",
-   "nome": "Rádio Nova Antena",
-   "n": 2,
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Montemor-o-Novo reforça apoios às famílias e prepara recuperação da Escola Básica n.º 1",
-   "site": "https://radionovaantena.com",
-   "feed": null,
-   "em": "2026-11-21T09:30:59.051467+00:00"
-  },
   "radioelvas.com": {
    "dominio": "radioelvas.com",
    "nome": "Rádio Elvas",
@@ -103,7 +90,8 @@
   "valor.globo.com",
   "oglobo.globo.com",
   "pt.euronews.com",
-  "vietnam.vn"
+  "vietnam.vn",
+  "radionovaantena.com"
  ],
  "dominios": {
   "sapo.pt": {
@@ -136,7 +124,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T09:30:44.163770+00:00"
+   "ultima": "2026-12-05T10:30:52.926085+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -624,7 +612,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T09:30:44.163770+00:00"
+   "ultima": "2026-12-05T10:30:52.926085+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -762,15 +750,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T19:16:14.148013+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-01T20:16:14.348658+00:00",
@@ -1661,52 +1640,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T10:30:52.926085+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T10:31:22.936676+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 465,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 490,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T11:31:15.628639+00:00",
    "pesquisas": [
@@ -3554,12 +3499,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T10:30:52.926085+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T09:30:44.163770+00:00",
-  "contaspoupanca.pt": "2026-12-05T09:30:44.163770+00:00",
-  "centralpress.pt": "2026-12-05T09:30:44.163770+00:00"
+  "cm-serta.pt": "2026-12-05T10:30:52.926085+00:00",
+  "contaspoupanca.pt": "2026-12-05T10:30:52.926085+00:00",
+  "centralpress.pt": "2026-12-05T10:30:52.926085+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3568,8 +3554,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T09:30:44.163770+00:00",
-  "Apoio fundo ambiental": "2026-12-05T09:30:44.163770+00:00"
+  "Sertã": "2026-12-05T10:30:52.926085+00:00",
+  "Apoio fundo ambiental": "2026-12-05T10:30:52.926085+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4232,26 +4218,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T09:30:44.163770+00:00",
+   "verificado": "2026-12-05T10:30:52.926085+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T09:30:44.163770+00:00",
+   "mudou": "2026-12-05T10:30:52.926085+00:00",
    "mudanca": {
     "mais": [
-     "Formação / Atelier / Oficinas",
-     "Informação Geográfica Urbanismo",
-     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "Mandato 2025/2529 EDITAL N.º153/2025",
-     "Caderno de Encargos.odt"
+     "Untitled",
+     "DESPACHO",
+     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
     ],
     "menos": [],
-    "n_mais": 6,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
@@ -4340,8 +4324,8 @@
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "Academia Sénior",
     "Caderno de Encargos.odt",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
+    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
@@ -4349,9 +4333,8 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Desporto",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4549,7 +4532,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T09:30:44.163770+00:00",
+   "verificado": "2026-12-05T10:30:52.926085+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4983,9 +4966,9 @@
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "Certificados de Aforro vão render taxa de juro máxima em setembro"
    ],
-   "verificado": "2026-12-05T09:30:44.163770+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-05T10:30:52.926085+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
