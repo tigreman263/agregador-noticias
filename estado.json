@@ -112,7 +112,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T12:30:46.130516+00:00"
+   "ultima": "2026-12-05T13:30:44.942021+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -745,29 +745,11 @@
     "Sertã"
    ],
    "exemplo": "Sertã procura na Catalunha novas estratégias para valorizar a agricultura, os produtos locais e a biodiversidade",
-   "ultima": "2026-12-05T12:30:46.130516+00:00"
+   "ultima": "2026-12-05T13:30:44.942021+00:00"
   }
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T07:31:16.334491+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T07:31:16.334491+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T08:31:08.696584+00:00",
@@ -1649,54 +1631,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T13:30:44.942021+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T13:30:44.942021+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T13:30:48.654696+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 510,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T14:30:52.931679+00:00",
    "pesquisas": [
@@ -3534,12 +3489,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T13:30:44.942021+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T12:30:46.130516+00:00",
-  "contaspoupanca.pt": "2026-12-05T12:30:46.130516+00:00",
-  "centralpress.pt": "2026-12-05T12:30:46.130516+00:00"
+  "cm-serta.pt": "2026-12-05T13:30:44.942021+00:00",
+  "contaspoupanca.pt": "2026-12-05T13:30:44.942021+00:00",
+  "centralpress.pt": "2026-12-05T13:30:44.942021+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3548,8 +3545,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T12:30:46.130516+00:00",
-  "Apoio fundo ambiental": "2026-12-05T12:30:46.130516+00:00"
+  "Sertã": "2026-12-05T13:30:44.942021+00:00",
+  "Apoio fundo ambiental": "2026-12-05T13:30:44.942021+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4212,9 +4209,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T12:30:46.130516+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-05T13:30:44.942021+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-05T12:30:46.130516+00:00",
@@ -4430,6 +4427,10 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+    "Última hora",
+    "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+    "Última hora",
     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
     "Última hora",
     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
@@ -4458,12 +4459,26 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+    "Pampilhosa da Serra",
+    "Região",
+    "05-12-2026",
+    "Última hora",
+    "Parceria com o Instituto Pedro Nunes reforça a aposta na atração de empresas de base aeroespacial e empreendedores",
+    "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Proença-a-Nova",
+    "Oleiros",
+    "Beira Baixa",
+    "Desporto",
+    "05-12-2026",
+    "Última hora",
     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
     "Beira Baixa",
     "Oleiros",
     "05-12-2026",
     "Última hora",
-    "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4508,17 +4523,6 @@
     "Nacional",
     "04-12-2026",
     "Última hora",
-    "SERTÃ/Hóquei: Vikings do Castelo jogam na Serra da estrela",
-    "Sertã",
-    "Beira Baixa",
-    "Desporto",
-    "04-12-2026",
-    "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
-    "Sertã",
-    "Beira Baixa",
-    "Cernache do Bonjardim",
-    "04-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4532,39 +4536,31 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T12:30:46.130516+00:00",
+   "verificado": "2026-12-05T13:30:44.942021+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-05T12:30:46.130516+00:00",
+   "mudou": "2026-12-05T13:30:44.942021+00:00",
    "mudanca": {
     "mais": [
-     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
-     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
-     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
-     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
-     "Beira Baixa",
-     "Oleiros",
-     "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
-     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
-     "Cernache do Bonjardim",
-     "Sertã",
-     "Beira Baixa",
-     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo"
+     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+     "Pampilhosa da Serra",
+     "Região",
+     "Parceria com o Instituto Pedro Nunes reforça a aposta na atração de empresas de base aeroespacial e empreendedores",
+     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+     "Proença-a-Nova",
+     "Oleiros"
     ],
     "menos": [
-     "No dia 9 de dezembro",
-     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
-     "Pampilhosa da Serra",
-     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
-     "Góis",
-     "SARDOAL: Mercado Municipal recebe Natal",
-     "Sardoal",
-     "Médio Tejo"
+     "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
+     "SERTÃ/Hóquei: Vikings do Castelo jogam na Serra da estrela",
+     "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco"
     ],
-    "n_mais": 12,
-    "n_menos": 8
+    "n_mais": 9,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4888,9 +4884,10 @@
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
-    "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
+    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de Orçamento Familiar",
+    "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
@@ -4900,14 +4897,12 @@
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
+    "https://contaspoupanca.pt/sitemap/2026/06/2026-06-10.xml",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
+    "https://contaspoupanca.pt/sitemap/2026/10/2026-10-25.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-5.xml",
     "https://contaspoupanca.pt/sitemap/2026/09/2026-09-16.xml",
-    "https://contaspoupanca.pt/sitemap/2026/07/2026-07-29.xml",
-    "https://contaspoupanca.pt/sitemap/2026/11/2026-11-24.xml",
-    "https://contaspoupanca.pt/sitemap/2026/07/2026-07-18.xml",
-    "https://contaspoupanca.pt/sitemap/2026/08/2026-08-18.xml",
     "Pedro Andersson",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4930,7 +4925,6 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
-    "Simulador de IRS: Quanto devolve o seu município?",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
@@ -4950,6 +4944,7 @@
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
+    "Simulador de IRS: Quanto devolve o seu município?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
@@ -4982,22 +4977,26 @@
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
+    "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-05T12:30:46.130516+00:00",
+   "verificado": "2026-12-05T13:30:44.942021+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-05T12:30:46.130516+00:00",
+   "mudou": "2026-12-05T13:30:44.942021+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
-     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
+     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+     "https://contaspoupanca.pt/sitemap/2026/06/2026-06-10.xml",
+     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-25.xml",
+     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 5,
     "n_menos": 0
    }
   }
