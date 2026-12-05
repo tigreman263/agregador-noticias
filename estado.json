@@ -113,7 +113,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T18:30:46.195708+00:00"
+   "ultima": "2026-12-05T19:30:48.622954+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -185,7 +185,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-05T18:30:46.195708+00:00"
+   "ultima": "2026-12-05T19:30:48.622954+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -752,15 +752,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T13:31:19.727511+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T13:31:19.727511+00:00",
@@ -1651,50 +1642,18 @@
    "fonte": "Câmara Municipal da Sertã",
    "nota": 20.0,
    "pesquisa": "Sertã"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T19:30:48.622954+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T19:30:54.393407+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 592,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 668,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "CNN Portugal",
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T20:30:46.577547+00:00",
    "pesquisas": [
@@ -3531,22 +3490,65 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T19:30:48.622954+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 451,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T18:30:46.195708+00:00",
-  "contaspoupanca.pt": "2026-12-05T18:30:46.195708+00:00",
-  "centralpress.pt": "2026-12-05T18:30:46.195708+00:00"
+  "cm-serta.pt": "2026-12-05T19:30:48.622954+00:00",
+  "contaspoupanca.pt": "2026-12-05T19:30:48.622954+00:00",
+  "centralpress.pt": "2026-12-05T19:30:48.622954+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-05T04:30:56.331267+00:00",
   "contaspoupanca.pt": "2026-12-05T04:30:56.331267+00:00",
-  "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
+  "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T18:30:46.195708+00:00",
-  "Apoio fundo ambiental": "2026-12-05T18:30:46.195708+00:00"
+  "Sertã": "2026-12-05T19:30:48.622954+00:00",
+  "Apoio fundo ambiental": "2026-12-05T19:30:48.622954+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4209,7 +4211,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T18:30:46.195708+00:00",
+   "verificado": "2026-12-05T19:30:48.622954+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4539,7 +4541,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T18:30:46.195708+00:00",
+   "verificado": "2026-12-05T19:30:48.622954+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4878,16 +4880,14 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
-    "Contas-Poupança | Dê um aumento a si próprio",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
-    "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de Orçamento Familiar",
+    "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4895,17 +4895,15 @@
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
-    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
-    "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
-    "https://contaspoupanca.pt/sitemap/2026/09/2026-09-14.xml",
-    "https://contaspoupanca.pt/sitemap/2026/06/2026-06-10.xml",
-    "Pedro Andersson",
+    "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
+    "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
     "Simulador de amortização crédito à habitação",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "PPR",
+    "Pedro Andersson",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
@@ -4921,7 +4919,6 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
@@ -4930,6 +4927,7 @@
     "Subscrever Newsletter",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
+    "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
@@ -4945,6 +4943,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
+    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
@@ -4965,6 +4964,7 @@
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
+    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
@@ -4977,26 +4977,26 @@
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-05T18:30:46.195708+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-05T19:30:48.622954+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-05T14:30:50.361462+00:00",
+   "mudou": "2026-12-05T19:30:48.622954+00:00",
    "mudanca": {
     "mais": [
-     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
-     "https://contaspoupanca.pt/sitemap/2026/09/2026-09-14.xml",
-     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
-     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
+     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
+     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
+     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)"
     ],
     "menos": [],
-    "n_mais": 6,
+    "n_mais": 4,
     "n_menos": 0
    }
   }
