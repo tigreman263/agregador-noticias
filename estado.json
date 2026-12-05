@@ -112,7 +112,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T14:30:50.361462+00:00"
+   "ultima": "2026-12-05T15:30:45.083357+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -600,7 +600,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T14:30:50.361462+00:00"
+   "ultima": "2026-12-05T15:30:45.083357+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -750,15 +750,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T09:31:35.095543+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T11:31:14.281747+00:00",
@@ -1649,52 +1640,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T15:30:45.083357+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T15:30:54.746259+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 590,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 451,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T16:30:54.910942+00:00",
    "pesquisas": [
@@ -3531,12 +3488,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T15:30:45.083357+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T14:30:50.361462+00:00",
-  "contaspoupanca.pt": "2026-12-05T14:30:50.361462+00:00",
-  "centralpress.pt": "2026-12-05T14:30:50.361462+00:00"
+  "cm-serta.pt": "2026-12-05T15:30:45.083357+00:00",
+  "contaspoupanca.pt": "2026-12-05T15:30:45.083357+00:00",
+  "centralpress.pt": "2026-12-05T15:30:45.083357+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3545,8 +3544,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T14:30:50.361462+00:00",
-  "Apoio fundo ambiental": "2026-12-05T14:30:50.361462+00:00"
+  "Sertã": "2026-12-05T15:30:45.083357+00:00",
+  "Apoio fundo ambiental": "2026-12-05T15:30:45.083357+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4209,19 +4208,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T14:30:50.361462+00:00",
+   "verificado": "2026-12-05T15:30:45.083357+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T14:30:50.361462+00:00",
+   "mudou": "2026-12-05T15:30:45.083357+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
+     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4314,6 +4312,7 @@
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "Academia Sénior",
     "Caderno de Encargos.odt",
+    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
@@ -4323,8 +4322,7 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4537,7 +4535,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T14:30:50.361462+00:00",
+   "verificado": "2026-12-05T15:30:45.083357+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4981,7 +4979,7 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-05T14:30:50.361462+00:00",
+   "verificado": "2026-12-05T15:30:45.083357+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
