@@ -25,10 +25,34 @@
   "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00",
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
   "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00",
-  "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00"
+  "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00",
+  "d1deb1fd38515e2a": "2026-12-05T23:30:45.861706+00:00"
  },
  "resumo": [],
- "adiados": [],
+ "adiados": [
+  {
+   "titulo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVHlDWmFrY3NnTHpJcTEtNzRQOTNmbXhLbXlkU2o1cUZMQkg3VzhHVUlnWjVzVDNQSnVFQ0N1NzVHWDBFNkQwblEyQWlBNnZESHpZSVBzYURkdklDbHJXSkhEMEFIdUhXR3lTcTdHek4xRzRzY1JyU2Q0NkNmSC1KSTlUR2lNUnZPbWE1dTZhZEhrX0NuR05GRVcyalY5QXQtOHpvaDYzc250cFlLMHpZTk1kM01sSjA4ekRsNTZBLXJlNGFsYzc5aVhoaGVfU0VnLTRES2NqZ0dxRXpHUHJ5MDZGUWFFTjRacC10dHJwdnY1Vzc5U3MzS1gtbw?oc=5",
+   "dominio": "diariodigitalcastelobranco.pt",
+   "fonte": "Diario Digital Castelo Branco",
+   "confiavel": true,
+   "nota": 30.0,
+   "pesquisa": "Sertã",
+   "achadas": {
+    "alta": [
+     "agrícola"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-04T04:09:26+00:00",
+   "nivel": "alerta",
+   "ids": [
+    "d1deb1fd38515e2a"
+   ]
+  }
+ ],
  "ultimo_resumo": "2026-12-05",
  "sugeridas": {
   "radioelvas.com": {
@@ -185,7 +209,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-05T22:30:46.480164+00:00"
+   "ultima": "2026-12-05T23:30:45.861706+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -602,7 +626,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T20:30:47.195462+00:00"
+   "ultima": "2026-12-05T23:30:45.861706+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -735,7 +759,7 @@
     "Sertã"
    ],
    "exemplo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
-   "ultima": "2026-12-05T09:30:44.163770+00:00"
+   "ultima": "2026-12-05T23:30:45.861706+00:00"
   },
   "mundialfm.sapo.pt": {
    "nome": "SAPO",
@@ -1654,42 +1678,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T23:31:05.697022+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 618,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T00:31:19.001386+00:00",
    "pesquisas": [
@@ -3532,12 +3520,44 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T23:30:45.861706+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T22:30:46.480164+00:00",
+  "cm-serta.pt": "2026-12-05T23:30:45.861706+00:00",
   "contaspoupanca.pt": "2026-12-05T22:30:46.480164+00:00",
-  "centralpress.pt": "2026-12-05T22:30:46.480164+00:00"
+  "centralpress.pt": "2026-12-05T23:30:45.861706+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3546,8 +3566,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T22:30:46.480164+00:00",
-  "Apoio fundo ambiental": "2026-12-05T22:30:46.480164+00:00"
+  "Sertã": "2026-12-05T23:30:45.861706+00:00",
+  "Apoio fundo ambiental": "2026-12-05T23:30:45.861706+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
