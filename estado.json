@@ -24,7 +24,8 @@
   "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00",
   "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00",
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
-  "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00"
+  "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00",
+  "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00"
  },
  "resumo": [],
  "adiados": [],
@@ -112,7 +113,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T17:30:50.474736+00:00"
+   "ultima": "2026-12-05T18:30:46.195708+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -168,7 +169,7 @@
   },
   "cm-serta.pt": {
    "nome": "Câmara da Sertã",
-   "site": "",
+   "site": "https://www.cm-serta.pt",
    "ids": [
     "53a9a34228a89825",
     "13cd5ff993a82d4b",
@@ -177,13 +178,14 @@
     "c6ec79f1ebef8e45",
     "37bb30d77e5f5aac",
     "4f9856aec231d680",
-    "04c5b053294ad493"
+    "04c5b053294ad493",
+    "eeea1bbafa918ac2"
    ],
    "pesquisas": [
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-05T00:31:05.946240+00:00"
+   "ultima": "2026-12-05T18:30:46.195708+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -600,7 +602,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T17:30:50.474736+00:00"
+   "ultima": "2026-12-05T18:30:46.195708+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -750,24 +752,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T12:30:48.779023+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T12:30:48.779023+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T13:31:19.727511+00:00",
@@ -1649,52 +1633,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T18:30:46.195708+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-05T18:30:46.195708+00:00",
+   "titulo": "Atendimento e apoio técnico a empresas e empreendedores",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTUx4SmFTZ3dKNm9ZcEZ1aTRBSzRLR3lYRDJfU1dFejdWNU1vZEN0bHRoSEtidi1WME54Nk1FQVp1T1pkVnVzM2NfSGNjQm9nMGNMaENGWnlVZHBkaU1XYjJjTTNRQ3NENTNkZnpjekhOYW9nOVdEYTlSM0J2VG4tMGxsbGh5SjNUTWV1MkE0UjlvOENBU3hia09sMnJ1ckJHUHZ5NnhMWFlicjI0X2RyNDZPTEQzSEgtSUlkNTFUUlBYa2k0TkZzOTlZMTB5Y0tRbkVfQ0lXMVVDYzNmVVRYMmdiYlNBaEd4Z3ZMS0hsbm9kLWs?oc=5",
+   "fonte": "Câmara Municipal da Sertã",
+   "nota": 20.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T18:30:52.900680+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 504,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T19:30:54.393407+00:00",
    "pesquisas": [
@@ -3531,12 +3490,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T18:30:46.195708+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T17:30:50.474736+00:00",
-  "contaspoupanca.pt": "2026-12-05T17:30:50.474736+00:00",
-  "centralpress.pt": "2026-12-05T17:30:50.474736+00:00"
+  "cm-serta.pt": "2026-12-05T18:30:46.195708+00:00",
+  "contaspoupanca.pt": "2026-12-05T18:30:46.195708+00:00",
+  "centralpress.pt": "2026-12-05T18:30:46.195708+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3545,8 +3545,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T17:30:50.474736+00:00",
-  "Apoio fundo ambiental": "2026-12-05T17:30:50.474736+00:00"
+  "Sertã": "2026-12-05T18:30:46.195708+00:00",
+  "Apoio fundo ambiental": "2026-12-05T18:30:46.195708+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4209,15 +4209,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T17:30:50.474736+00:00",
+   "verificado": "2026-12-05T18:30:46.195708+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T16:30:43.784463+00:00",
+   "mudou": "2026-12-05T18:30:46.195708+00:00",
    "mudanca": {
     "mais": [
-     "Desporto"
+     "Atendimento e apoio técnico a empresas e empreendedores"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4227,6 +4227,7 @@
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4314,7 +4315,6 @@
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
@@ -4539,7 +4539,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T17:30:50.474736+00:00",
+   "verificado": "2026-12-05T18:30:46.195708+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4979,8 +4979,8 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-05T17:30:50.474736+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-05T18:30:46.195708+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
