@@ -112,7 +112,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T11:30:44.695879+00:00"
+   "ultima": "2026-12-05T12:30:46.130516+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -600,7 +600,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T11:30:44.695879+00:00"
+   "ultima": "2026-12-05T12:30:46.130516+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -734,37 +734,22 @@
    ],
    "exemplo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
    "ultima": "2026-12-05T09:30:44.163770+00:00"
+  },
+  "mundialfm.sapo.pt": {
+   "nome": "SAPO",
+   "site": "https://mundialfm.sapo.pt",
+   "ids": [
+    "4bd794736badc78a"
+   ],
+   "pesquisas": [
+    "Sertã"
+   ],
+   "exemplo": "Sertã procura na Catalunha novas estratégias para valorizar a agricultura, os produtos locais e a biodiversidade",
+   "ultima": "2026-12-05T12:30:46.130516+00:00"
   }
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T21:18:20.847582+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T21:18:20.847582+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-01T22:31:34.790489+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T07:31:16.334491+00:00",
@@ -1637,54 +1622,36 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T12:30:46.130516+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T12:30:46.130516+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T12:30:46.130516+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T12:31:10.910970+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 461,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 361,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T13:30:48.654696+00:00",
    "pesquisas": [
@@ -3527,12 +3494,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T12:30:46.130516+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T11:30:44.695879+00:00",
-  "contaspoupanca.pt": "2026-12-05T11:30:44.695879+00:00",
-  "centralpress.pt": "2026-12-05T11:30:44.695879+00:00"
+  "cm-serta.pt": "2026-12-05T12:30:46.130516+00:00",
+  "contaspoupanca.pt": "2026-12-05T12:30:46.130516+00:00",
+  "centralpress.pt": "2026-12-05T12:30:46.130516+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3541,8 +3548,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T11:30:44.695879+00:00",
-  "Apoio fundo ambiental": "2026-12-05T11:30:44.695879+00:00"
+  "Sertã": "2026-12-05T12:30:46.130516+00:00",
+  "Apoio fundo ambiental": "2026-12-05T12:30:46.130516+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4205,22 +4212,21 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T11:30:44.695879+00:00",
+   "verificado": "2026-12-05T12:30:46.130516+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T11:30:44.695879+00:00",
+   "mudou": "2026-12-05T12:30:46.130516+00:00",
    "mudanca": {
     "mais": [
-     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho"
+     "Vespas"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
@@ -4319,7 +4325,8 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Desporto"
+    "Desporto",
+    "Vespas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4423,6 +4430,12 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+    "Última hora",
+    "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+    "Última hora",
+    "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
+    "Última hora",
     "SERTÃ/Saúde: SAP encerrado durante 24 horas por falta de médicos",
     "Última hora",
     "COMBUSTÍVEIS: Preço dos combustíveis volta a ficar mais caro",
@@ -4445,11 +4458,26 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+    "Beira Baixa",
+    "Oleiros",
+    "05-12-2026",
+    "Última hora",
+    "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
+    "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "Região",
+    "05-12-2026",
+    "Última hora",
+    "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
+    "05-12-2026",
+    "Última hora",
     "SERTÃ: AEBB apresenta programa \"Formação-Ação\"",
     "Sertã",
     "Beira Baixa",
     "04-12-2026",
-    "No dia 9 de dezembro",
     "SERTÃ/Saúde: SAP encerrado durante 24 horas por falta de médicos",
     "Sertã",
     "Beira Baixa",
@@ -4491,19 +4519,6 @@
     "Cernache do Bonjardim",
     "04-12-2026",
     "Última hora",
-    "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
-    "Pampilhosa da Serra",
-    "04-12-2026",
-    "Última hora",
-    "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
-    "Góis",
-    "Região",
-    "04-12-2026",
-    "Última hora",
-    "SARDOAL: Mercado Municipal recebe Natal",
-    "Sardoal",
-    "Médio Tejo",
-    "03-12-2026",
     "1",
     "2",
     "3",
@@ -4517,21 +4532,39 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T11:30:44.695879+00:00",
+   "verificado": "2026-12-05T12:30:46.130516+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-05T07:30:46.325711+00:00",
+   "mudou": "2026-12-05T12:30:46.130516+00:00",
    "mudanca": {
     "mais": [
-     "sábado, 5 dezembro 2026"
+     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
+     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+     "Beira Baixa",
+     "Oleiros",
+     "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
+     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+     "Cernache do Bonjardim",
+     "Sertã",
+     "Beira Baixa",
+     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo"
     ],
     "menos": [
-     "sexta-feira, 4 dezembro 2026"
+     "No dia 9 de dezembro",
+     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
+     "Pampilhosa da Serra",
+     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
+     "Góis",
+     "SARDOAL: Mercado Municipal recebe Natal",
+     "Sardoal",
+     "Médio Tejo"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 12,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4851,15 +4884,15 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Contas-Poupança | Dê um aumento a si próprio",
-    "Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Orçamento do Estado 2027: as mudanças que vão mexer na sua carteira a partir de janeiro",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de Orçamento Familiar",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
@@ -4867,7 +4900,6 @@
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
-    "https://contaspoupanca.pt/sitemap/2026/06/2026-06-30.xml",
     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-5.xml",
@@ -4949,25 +4981,23 @@
     "IMI",
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
-    "Certificados de Aforro vão render taxa de juro máxima em setembro"
+    "Certificados de Aforro vão render taxa de juro máxima em setembro",
+    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-05T11:30:44.695879+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-05T12:30:46.130516+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-05T09:30:44.163770+00:00",
+   "mudou": "2026-12-05T12:30:46.130516+00:00",
    "mudanca": {
     "mais": [
-     "Euribor a seis meses dá o maior salto de novembro e chega aos 3,08%",
-     "https://contaspoupanca.pt/sitemap/2026/05/2026-05-29.xml",
-     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-23.xml",
-     "https://contaspoupanca.pt/sitemap/2026/08/2026-08-5.xml",
-     "https://contaspoupanca.pt/sitemap/2026/07/2026-07-29.xml"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
+     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
