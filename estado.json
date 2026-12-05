@@ -23,7 +23,8 @@
   "4bd794736badc78a": "2026-12-04T07:31:15.034500+00:00",
   "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00",
   "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00",
-  "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00"
+  "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
+  "04c5b053294ad493": "2026-12-05T00:31:05.946240+00:00"
  },
  "resumo": [
   {
@@ -50,7 +51,30 @@
    "ts": "2026-12-04T10:30:46.040013+00:00"
   }
  ],
- "adiados": [],
+ "adiados": [
+  {
+   "titulo": "Município da Sertã entregou Bolsas de Estudo a 27 estudantes universitários",
+   "link": "https://cm-serta.pt/comunicacao/noticias/camara-municipal/municipio-da-serta-entregou-bolsas-de-estudo-a-27-estudantes-universitarios-dez-26",
+   "dominio": "cm-serta.pt",
+   "fonte": "cm-serta.pt",
+   "confiavel": false,
+   "nota": 10.0,
+   "pesquisa": "Sertã",
+   "achadas": {
+    "alta": [
+     "apoio"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-04T10:49:54+00:00",
+   "nivel": "alerta",
+   "ids": [
+    "04c5b053294ad493"
+   ]
+  }
+ ],
  "ultimo_resumo": "2026-12-04",
  "sugeridas": {
   "radionovaantena.com": {
@@ -147,7 +171,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-04T23:30:45.914269+00:00"
+   "ultima": "2026-12-05T00:31:05.946240+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -211,13 +235,14 @@
     "da5971435552497c",
     "c6ec79f1ebef8e45",
     "37bb30d77e5f5aac",
-    "4f9856aec231d680"
+    "4f9856aec231d680",
+    "04c5b053294ad493"
    ],
    "pesquisas": [
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-04T09:31:04.505915+00:00"
+   "ultima": "2026-12-05T00:31:05.946240+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -1662,39 +1687,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T00:31:11.186321+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 542,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 491,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T01:31:13.489661+00:00",
    "pesquisas": [
@@ -3550,12 +3542,47 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T00:31:05.946240+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 566,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 466,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-04T23:30:45.914269+00:00",
+  "cm-serta.pt": "2026-12-05T00:31:05.946240+00:00",
   "contaspoupanca.pt": "2026-12-04T22:30:45.141193+00:00",
-  "centralpress.pt": "2026-12-04T23:30:45.914269+00:00"
+  "centralpress.pt": "2026-12-05T00:31:05.946240+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3564,8 +3591,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-04T23:30:45.914269+00:00",
-  "Apoio fundo ambiental": "2026-12-04T23:30:45.914269+00:00"
+  "Sertã": "2026-12-05T00:31:05.946240+00:00",
+  "Apoio fundo ambiental": "2026-12-05T00:31:05.946240+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
