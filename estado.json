@@ -185,7 +185,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-05T20:30:47.195462+00:00"
+   "ultima": "2026-12-05T22:30:46.480164+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -752,24 +752,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T15:31:29.531949+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T16:31:09.818118+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T16:31:09.818118+00:00",
@@ -1651,53 +1633,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T22:30:46.480164+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T22:30:46.480164+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T22:31:22.902833+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 619,
-     "relevantes": 1,
-     "alertas": 1
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 519,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 1,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T23:31:05.697022+00:00",
    "pesquisas": [
@@ -3533,12 +3489,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T22:30:46.480164+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 451,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T21:30:44.748346+00:00",
-  "contaspoupanca.pt": "2026-12-05T21:30:44.748346+00:00",
-  "centralpress.pt": "2026-12-05T21:30:44.748346+00:00"
+  "cm-serta.pt": "2026-12-05T22:30:46.480164+00:00",
+  "contaspoupanca.pt": "2026-12-05T22:30:46.480164+00:00",
+  "centralpress.pt": "2026-12-05T22:30:46.480164+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3547,8 +3546,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T21:30:44.748346+00:00",
-  "Apoio fundo ambiental": "2026-12-05T21:30:44.748346+00:00"
+  "Sertã": "2026-12-05T22:30:46.480164+00:00",
+  "Apoio fundo ambiental": "2026-12-05T22:30:46.480164+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4211,16 +4210,16 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T21:30:44.748346+00:00",
+   "verificado": "2026-12-05T22:30:46.480164+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T21:30:44.748346+00:00",
+   "mudou": "2026-12-05T22:30:46.480164+00:00",
    "mudanca": {
     "mais": [
-     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
-     "DESPACHO"
+     "Atendimento e apoio técnico a empresas e empreendedores",
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 2,
@@ -4229,6 +4228,7 @@
    "linhas_google": [
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4240,6 +4240,7 @@
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
+    "Untitled",
     "Untitled",
     "Procedimentos Concursais",
     "Quintais nas Praças do Pinhal-Festas e Feiras",
@@ -4315,9 +4316,7 @@
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "Academia Sénior",
     "Caderno de Encargos.odt",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
@@ -4542,7 +4541,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T21:30:44.748346+00:00",
+   "verificado": "2026-12-05T22:30:46.480164+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4889,6 +4888,7 @@
     "Simulador de Orçamento Familiar",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4896,7 +4896,6 @@
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
-    "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4923,7 +4922,6 @@
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
-    "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
@@ -4949,6 +4947,7 @@
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
+    "As 5 lições financeiras que 2025 me ensinou",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
@@ -4982,21 +4981,20 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-05T21:30:44.748346+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-05T22:30:46.480164+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-05T20:30:47.195462+00:00",
+   "mudou": "2026-12-05T22:30:46.480164+00:00",
    "mudanca": {
     "mais": [
-     "https://contaspoupanca.pt/sitemap/2026/10/2026-10-5.xml",
-     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
-     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
+     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
+     "As 5 lições financeiras que 2025 me ensinou"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
