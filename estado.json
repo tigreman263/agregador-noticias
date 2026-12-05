@@ -112,7 +112,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T15:30:45.083357+00:00"
+   "ultima": "2026-12-05T16:30:43.784463+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -600,7 +600,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T15:30:45.083357+00:00"
+   "ultima": "2026-12-05T16:30:43.784463+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -750,24 +750,6 @@
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T11:31:14.281747+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T11:31:14.281747+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T11:31:14.281747+00:00",
@@ -1649,49 +1631,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T16:30:43.784463+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-05T16:30:43.784463+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T16:30:54.910942+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 577,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 529,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T17:30:54.676961+00:00",
    "pesquisas": [
@@ -3530,12 +3490,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T16:30:43.784463+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T15:30:45.083357+00:00",
-  "contaspoupanca.pt": "2026-12-05T15:30:45.083357+00:00",
-  "centralpress.pt": "2026-12-05T15:30:45.083357+00:00"
+  "cm-serta.pt": "2026-12-05T16:30:43.784463+00:00",
+  "contaspoupanca.pt": "2026-12-05T16:30:43.784463+00:00",
+  "centralpress.pt": "2026-12-05T16:30:43.784463+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3544,8 +3544,8 @@
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T15:30:45.083357+00:00",
-  "Apoio fundo ambiental": "2026-12-05T15:30:45.083357+00:00"
+  "Sertã": "2026-12-05T16:30:43.784463+00:00",
+  "Apoio fundo ambiental": "2026-12-05T16:30:43.784463+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4208,15 +4208,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T15:30:45.083357+00:00",
+   "verificado": "2026-12-05T16:30:43.784463+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T15:30:45.083357+00:00",
+   "mudou": "2026-12-05T16:30:43.784463+00:00",
    "mudanca": {
     "mais": [
-     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho"
+     "Desporto"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4312,7 +4312,6 @@
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "Academia Sénior",
     "Caderno de Encargos.odt",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
@@ -4322,7 +4321,8 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4426,6 +4426,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
+    "Última hora",
     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
     "Última hora",
     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
@@ -4458,12 +4460,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
+    "Sertã",
+    "Beira Baixa",
+    "05-12-2026",
+    "Última hora",
+    "Encontro gastronómico juntou chefs, produtores e artesãos para valorizar os sabores e a identidade do território",
     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
     "Pampilhosa da Serra",
     "Região",
     "05-12-2026",
     "Última hora",
-    "Parceria com o Instituto Pedro Nunes reforça a aposta na atração de empresas de base aeroespacial e empreendedores",
     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4516,12 +4523,6 @@
     "GAVIÃO: Mercado de Natal marca época mais emotiva do ano",
     "Região",
     "04-12-2026",
-    "COMBUSTÍVEIS: Preço dos combustíveis volta a ficar mais caro",
-    "Beira Baixa",
-    "Médio Tejo",
-    "Nacional",
-    "04-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4535,31 +4536,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T15:30:45.083357+00:00",
+   "verificado": "2026-12-05T16:30:43.784463+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-05T13:30:44.942021+00:00",
+   "mudou": "2026-12-05T16:30:43.784463+00:00",
    "mudanca": {
     "mais": [
-     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
-     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
-     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
-     "Pampilhosa da Serra",
-     "Região",
-     "Parceria com o Instituto Pedro Nunes reforça a aposta na atração de empresas de base aeroespacial e empreendedores",
-     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
-     "Proença-a-Nova",
-     "Oleiros"
+     "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
+     "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
+     "Sertã",
+     "Encontro gastronómico juntou chefs, produtores e artesãos para valorizar os sabores e a identidade do território"
     ],
     "menos": [
-     "O arranque das festividades trouxe o carrossel parisiense, o comboio, a casinha do Pai Natal, artesanato local, música e uma exposição de caixas de música de Natal",
-     "SERTÃ/Hóquei: Vikings do Castelo jogam na Serra da estrela",
-     "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco"
+     "Parceria com o Instituto Pedro Nunes reforça a aposta na atração de empresas de base aeroespacial e empreendedores",
+     "COMBUSTÍVEIS: Preço dos combustíveis volta a ficar mais caro",
+     "Médio Tejo",
+     "Nacional"
     ],
-    "n_mais": 9,
-    "n_menos": 3
+    "n_mais": 4,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4979,7 +4976,7 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-05T15:30:45.083357+00:00",
+   "verificado": "2026-12-05T16:30:43.784463+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
