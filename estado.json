@@ -24,7 +24,7 @@
   "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00",
   "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00",
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
-  "04c5b053294ad493": "2026-12-05T03:30:46.312945+00:00"
+  "04c5b053294ad493": "2026-12-05T04:30:56.526053+00:00"
  },
  "resumo": [
   {
@@ -171,7 +171,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T03:30:46.312945+00:00"
+   "ultima": "2026-12-05T04:30:56.526053+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -659,7 +659,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-05T03:30:46.312945+00:00"
+   "ultima": "2026-12-05T04:30:56.526053+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -1687,39 +1687,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-03T04:31:17.926362+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 565,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 490,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-03T05:31:15.698577+00:00",
    "pesquisas": [
@@ -3576,22 +3543,56 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-05T04:30:56.526053+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-05T03:30:46.312945+00:00",
+  "cm-serta.pt": "2026-12-05T04:30:56.526053+00:00",
   "contaspoupanca.pt": "2026-12-04T22:30:45.141193+00:00",
-  "centralpress.pt": "2026-12-05T03:30:46.312945+00:00"
+  "centralpress.pt": "2026-12-05T04:30:56.526053+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-04T03:30:54.323520+00:00",
-  "contaspoupanca.pt": "2026-12-04T03:30:54.323520+00:00",
+  "cm-serta.pt": "2026-12-05T04:30:56.331267+00:00",
+  "contaspoupanca.pt": "2026-12-05T04:30:56.331267+00:00",
   "centralpress.pt": "2026-12-04T19:30:47.963685+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-05T03:30:46.312945+00:00",
-  "Apoio fundo ambiental": "2026-12-05T03:30:46.312945+00:00"
+  "Sertã": "2026-12-05T04:30:56.526053+00:00",
+  "Apoio fundo ambiental": "2026-12-05T04:30:56.526053+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
