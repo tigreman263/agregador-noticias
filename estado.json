@@ -26,33 +26,10 @@
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
   "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00",
   "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00",
-  "d1deb1fd38515e2a": "2026-12-06T06:31:00.480975+00:00"
+  "d1deb1fd38515e2a": "2026-12-06T07:30:43.665881+00:00"
  },
  "resumo": [],
- "adiados": [
-  {
-   "titulo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVHlDWmFrY3NnTHpJcTEtNzRQOTNmbXhLbXlkU2o1cUZMQkg3VzhHVUlnWjVzVDNQSnVFQ0N1NzVHWDBFNkQwblEyQWlBNnZESHpZSVBzYURkdklDbHJXSkhEMEFIdUhXR3lTcTdHek4xRzRzY1JyU2Q0NkNmSC1KSTlUR2lNUnZPbWE1dTZhZEhrX0NuR05GRVcyalY5QXQtOHpvaDYzc250cFlLMHpZTk1kM01sSjA4ekRsNTZBLXJlNGFsYzc5aVhoaGVfU0VnLTRES2NqZ0dxRXpHUHJ5MDZGUWFFTjRacC10dHJwdnY1Vzc5U3MzS1gtbw?oc=5",
-   "dominio": "diariodigitalcastelobranco.pt",
-   "fonte": "Diario Digital Castelo Branco",
-   "confiavel": true,
-   "nota": 30.0,
-   "pesquisa": "Sertã",
-   "achadas": {
-    "alta": [
-     "agrícola"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-04T04:09:26+00:00",
-   "nivel": "alerta",
-   "ids": [
-    "d1deb1fd38515e2a"
-   ]
-  }
- ],
+ "adiados": [],
  "ultimo_resumo": "2026-12-05",
  "sugeridas": {
   "radioelvas.com": {
@@ -626,7 +603,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-06T06:31:00.480975+00:00"
+   "ultima": "2026-12-06T07:30:43.665881+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -783,47 +760,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
-   "ultima": "2026-12-06T06:31:00.480975+00:00"
+   "ultima": "2026-12-06T07:30:43.665881+00:00"
   }
  },
  "ultima_descoberta": "2026-12-05",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T16:31:09.818118+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T17:32:39.127429+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T17:32:39.127429+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T17:32:39.127429+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T18:30:52.032695+00:00",
@@ -1687,51 +1628,45 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T07:30:43.665881+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T07:30:43.665881+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T07:30:43.665881+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-06T07:30:43.665881+00:00",
+   "titulo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVHlDWmFrY3NnTHpJcTEtNzRQOTNmbXhLbXlkU2o1cUZMQkg3VzhHVUlnWjVzVDNQSnVFQ0N1NzVHWDBFNkQwblEyQWlBNnZESHpZSVBzYURkdklDbHJXSkhEMEFIdUhXR3lTcTdHek4xRzRzY1JyU2Q0NkNmSC1KSTlUR2lNUnZPbWE1dTZhZEhrX0NuR05GRVcyalY5QXQtOHpvaDYzc250cFlLMHpZTk1kM01sSjA4ekRsNTZBLXJlNGFsYzc5aVhoaGVfU0VnLTRES2NqZ0dxRXpHUHJ5MDZGUWFFTjRacC10dHJwdnY1Vzc5U3MzS1gtbw?oc=5",
+   "fonte": "Diario Digital Castelo Branco",
+   "nota": 30.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T07:31:15.034500+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 631,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 485,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 1,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T08:31:12.823413+00:00",
    "pesquisas": [
@@ -3557,12 +3492,54 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T07:30:43.665881+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T06:31:00.480975+00:00",
-  "contaspoupanca.pt": "2026-12-05T22:30:46.480164+00:00",
-  "centralpress.pt": "2026-12-06T06:31:00.480975+00:00"
+  "cm-serta.pt": "2026-12-06T07:30:43.665881+00:00",
+  "contaspoupanca.pt": "2026-12-06T07:30:43.665881+00:00",
+  "centralpress.pt": "2026-12-06T07:30:43.665881+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3571,8 +3548,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T06:31:00.480975+00:00",
-  "Apoio fundo ambiental": "2026-12-06T06:31:00.480975+00:00"
+  "Sertã": "2026-12-06T07:30:43.665881+00:00",
+  "Apoio fundo ambiental": "2026-12-06T07:30:43.665881+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4235,25 +4212,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-05T22:30:46.480164+00:00",
+   "verificado": "2026-12-06T07:30:43.665881+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-05T22:30:46.480164+00:00",
+   "mudou": "2026-12-06T07:30:43.665881+00:00",
    "mudanca": {
     "mais": [
-     "Atendimento e apoio técnico a empresas e empreendedores",
-     "Untitled"
+     "DESPACHO"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
-    "Atendimento e apoio técnico a empresas e empreendedores",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4265,7 +4241,6 @@
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
-    "Untitled",
     "Untitled",
     "Procedimentos Concursais",
     "Quintais nas Praças do Pinhal-Festas e Feiras",
@@ -4342,6 +4317,7 @@
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
+    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
@@ -4357,7 +4333,7 @@
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "sábado, 5 dezembro 2026",
+    "domingo, 6 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4566,27 +4542,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-05T22:30:46.480164+00:00",
+   "verificado": "2026-12-06T07:30:43.665881+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-05T17:30:50.474736+00:00",
+   "mudou": "2026-12-06T07:30:43.665881+00:00",
    "mudanca": {
     "mais": [
-     "VILA DE REI: Carla André é madrinha da “Corrida de São Silvestre”",
-     "Vila de Rei",
-     "Beira Baixa",
-     "Desporto",
-     "Corrida decorre no dia 26 de dezembro"
+     "domingo, 6 dezembro 2026"
     ],
     "menos": [
-     "Encontro gastronómico juntou chefs, produtores e artesãos para valorizar os sabores e a identidade do território",
-     "GAVIÃO: Mercado de Natal marca época mais emotiva do ano",
-     "Região"
+     "sábado, 5 dezembro 2026"
     ],
-    "n_mais": 5,
-    "n_menos": 3
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4911,13 +4881,12 @@
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
-    "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
-    "Revista de imprensa de 1 de dezembro: Prestação da casa, pensões e inflação",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
@@ -4944,6 +4913,8 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
+    "Simulador de IRS: Quanto devolve o seu município?",
+    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
@@ -4962,12 +4933,10 @@
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
-    "Simulador de IRS: Quanto devolve o seu município?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
@@ -4989,15 +4958,16 @@
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
+    "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "IMI",
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
+    "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-    "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
@@ -5006,17 +4976,17 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-05T22:30:46.480164+00:00",
+   "verificado": "2026-12-06T07:30:43.665881+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-05T22:30:46.480164+00:00",
+   "mudou": "2026-12-06T07:30:43.665881+00:00",
    "mudanca": {
     "mais": [
-     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
-     "As 5 lições financeiras que 2025 me ensinou"
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
+     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar"
     ],
     "menos": [],
     "n_mais": 2,
