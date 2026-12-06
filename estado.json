@@ -26,7 +26,8 @@
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
   "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00",
   "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00",
-  "d1deb1fd38515e2a": "2026-12-06T07:30:43.665881+00:00"
+  "d1deb1fd38515e2a": "2026-12-06T07:30:43.665881+00:00",
+  "f554791e3bf44c2d": "2026-12-06T16:30:45.610400+00:00"
  },
  "resumo": [],
  "adiados": [],
@@ -76,7 +77,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "5e5353928b0fbcc4",
     "75b91fb5a492f648",
     "9523fbf672fbaac5",
     "9e3ed9592a66279a",
@@ -95,14 +95,15 @@
     "4bd794736badc78a",
     "434411504fcb9fb2",
     "d656e19894464de8",
-    "bbc95a2c90fc7dd6"
+    "bbc95a2c90fc7dd6",
+    "f554791e3bf44c2d"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-06T09:30:46.524784+00:00"
+   "ultima": "2026-12-06T16:30:45.610400+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -174,7 +175,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-06T15:30:49.206247+00:00"
+   "ultima": "2026-12-06T16:30:45.610400+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -729,24 +730,6 @@
  },
  "ultima_descoberta": "2026-12-06",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-03T08:31:14.989458+00:00",
-   "titulo": "Coimbra vence prémio europeu pelos polinizadores",
-   "link": "https://observador.pt/2026/12/02/portugal-vence-grande-premio-europeu-de-conservacao-de-polinizadores-com-projeto-da-universidade-de-coimbra/",
-   "fonte": "Observador",
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T09:31:12.567186+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T10:31:22.936676+00:00",
@@ -1628,51 +1611,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T16:30:45.610400+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-06T16:30:45.610400+00:00",
+   "titulo": "Sertã troca experiências com município espanhol de Granollers sobre valorização agrícola e sustentabilidade",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZExNbVVReUxYYk1aTVl3OEIxTU1lQlNxMVc1MmRfN2VaOXk2WF9ZM2hkY1hmc2dtekU2TUlQT2FwSWU1UkQ0TmdZTFF4VHg5bUI0QWFGaWd3RWE5eDhPRHRzSFFIUXhickdyM2hhUW9DMDhHSEQxVVNJMG1fZDAxeE5ZUWxoc080RGMzVEpSSzZYZ0NjYUNvX1oxQS1wcnZ5RWNRLUNXLWhSQTNqSHBQakg0ZFZEWWI0VXpYYjhNVy1ab2tQdnhXa1lYRGpBcUhmNHNnN0UtOURrTTFUR3FfenZuMUhCT05FZnc4?oc=5",
+   "fonte": "SAPO",
+   "nota": 30.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T16:30:46.785799+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 502,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 579,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T17:30:59.516605+00:00",
    "pesquisas": [
@@ -3492,12 +3451,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T16:30:45.610400+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 451,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T15:30:49.206247+00:00",
-  "contaspoupanca.pt": "2026-12-06T15:30:49.206247+00:00",
-  "centralpress.pt": "2026-12-06T15:30:49.206247+00:00"
+  "cm-serta.pt": "2026-12-06T16:30:45.610400+00:00",
+  "contaspoupanca.pt": "2026-12-06T16:30:45.610400+00:00",
+  "centralpress.pt": "2026-12-06T16:30:45.610400+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3506,8 +3508,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T15:30:49.206247+00:00",
-  "Apoio fundo ambiental": "2026-12-06T15:30:49.206247+00:00"
+  "Sertã": "2026-12-06T16:30:45.610400+00:00",
+  "Apoio fundo ambiental": "2026-12-06T16:30:45.610400+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4170,7 +4172,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-06T15:30:49.206247+00:00",
+   "verificado": "2026-12-06T16:30:45.610400+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4501,7 +4503,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-06T15:30:49.206247+00:00",
+   "verificado": "2026-12-06T16:30:45.610400+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4837,10 +4839,11 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Wall Street acaba onde começou e PPR sobe 7,4%",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
-    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
@@ -4932,22 +4935,22 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)"
    ],
-   "verificado": "2026-12-06T15:30:49.206247+00:00",
+   "verificado": "2026-12-06T16:30:45.610400+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-06T13:30:47.185647+00:00",
+   "mudou": "2026-12-06T16:30:45.610400+00:00",
    "mudanca": {
     "mais": [
-     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina"
+     "Wall Street acaba onde começou e PPR sobe 7,4%",
+     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
