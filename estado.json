@@ -174,7 +174,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-06T11:30:45.333464+00:00"
+   "ultima": "2026-12-06T12:30:44.489519+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -741,24 +741,6 @@
  },
  "ultima_descoberta": "2026-12-06",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T07:31:25.953778+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T07:31:25.953778+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-03T08:31:14.989458+00:00",
@@ -1640,52 +1622,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T12:30:44.489519+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T12:30:44.489519+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T12:30:46.086239+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 526,
-     "relevantes": 1,
-     "alertas": 1
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 438,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 1,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T13:30:46.453097+00:00",
    "pesquisas": [
@@ -3505,12 +3462,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T12:30:44.489519+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T11:30:45.333464+00:00",
-  "contaspoupanca.pt": "2026-12-06T11:30:45.333464+00:00",
-  "centralpress.pt": "2026-12-06T11:30:45.333464+00:00"
+  "cm-serta.pt": "2026-12-06T12:30:44.489519+00:00",
+  "contaspoupanca.pt": "2026-12-06T12:30:44.489519+00:00",
+  "centralpress.pt": "2026-12-06T12:30:44.489519+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3519,8 +3518,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T11:30:45.333464+00:00",
-  "Apoio fundo ambiental": "2026-12-06T11:30:45.333464+00:00"
+  "Sertã": "2026-12-06T12:30:44.489519+00:00",
+  "Apoio fundo ambiental": "2026-12-06T12:30:44.489519+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4183,22 +4182,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-06T11:30:45.333464+00:00",
+   "verificado": "2026-12-06T12:30:44.489519+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-06T11:30:45.333464+00:00",
+   "mudou": "2026-12-06T12:30:44.489519+00:00",
    "mudanca": {
     "mais": [
-     "Vespas",
-     "Sertã celebra o 25 de Abril com música, tradição e memória"
+     "Untitled",
+     "Quintais nas Praças do Pinhal-Festas e Feiras"
     ],
     "menos": [],
     "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Atendimento e apoio técnico a empresas e empreendedores",
@@ -4215,6 +4215,7 @@
     "Percursos Pedestres",
     "Untitled",
     "Procedimentos Concursais",
+    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4296,9 +4297,7 @@
     "Untitled",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4514,7 +4513,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-06T11:30:45.333464+00:00",
+   "verificado": "2026-12-06T12:30:44.489519+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4858,7 +4857,6 @@
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
@@ -4872,6 +4870,7 @@
     "Pedro Andersson",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "O que é a liberdade financeira e como a posso alcançar?",
@@ -4895,6 +4894,7 @@
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
@@ -4945,19 +4945,18 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
-    "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
-    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
+    "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-06T11:30:45.333464+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-06T12:30:44.489519+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-06T10:30:43.475890+00:00",
+   "mudou": "2026-12-06T12:30:44.489519+00:00",
    "mudanca": {
     "mais": [
-     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
+     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana"
     ],
     "menos": [],
     "n_mais": 1,
