@@ -174,7 +174,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-06T14:30:48.100720+00:00"
+   "ultima": "2026-12-06T15:30:49.206247+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -360,18 +360,6 @@
    ],
    "exemplo": "Vânia Jesus quer Porto Santo “100% renovável” e igualdade de acesso ao Fundo Ambiental",
    "ultima": "2026-11-10T09:46:04.973782+00:00"
-  },
-  "planetalgarve.com": {
-   "nome": "planetalgarve",
-   "site": "https://planetalgarve.com",
-   "ids": [
-    "94c93217d1b53828"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "“As famílias que tinham sido consideradas elegíveis para o Vale Eficiência II, mas que nunca receberam o apoio, vão finalmente ter uma nova oportunidade?”",
-   "ultima": "2026-11-06T15:15:47.936458+00:00"
   },
   "noticiasdosorraia.sapo.pt": {
    "nome": "Notícias do Sorraia",
@@ -1643,46 +1631,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T15:30:48.267927+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 587,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 536,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T16:30:46.785799+00:00",
    "pesquisas": [
@@ -3504,12 +3452,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T15:30:49.206247+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T14:30:48.100720+00:00",
-  "contaspoupanca.pt": "2026-12-06T14:30:48.100720+00:00",
-  "centralpress.pt": "2026-12-06T14:30:48.100720+00:00"
+  "cm-serta.pt": "2026-12-06T15:30:49.206247+00:00",
+  "contaspoupanca.pt": "2026-12-06T15:30:49.206247+00:00",
+  "centralpress.pt": "2026-12-06T15:30:49.206247+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3518,8 +3506,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T14:30:48.100720+00:00",
-  "Apoio fundo ambiental": "2026-12-06T14:30:48.100720+00:00"
+  "Sertã": "2026-12-06T15:30:49.206247+00:00",
+  "Apoio fundo ambiental": "2026-12-06T15:30:49.206247+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4182,7 +4170,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-06T14:30:48.100720+00:00",
+   "verificado": "2026-12-06T15:30:49.206247+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4513,7 +4501,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-06T14:30:48.100720+00:00",
+   "verificado": "2026-12-06T15:30:49.206247+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4947,7 +4935,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-06T14:30:48.100720+00:00",
+   "verificado": "2026-12-06T15:30:49.206247+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
