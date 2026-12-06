@@ -26,7 +26,7 @@
   "bbc95a2c90fc7dd6": "2026-12-04T17:30:59.516605+00:00",
   "04c5b053294ad493": "2026-12-05T07:30:46.325711+00:00",
   "eeea1bbafa918ac2": "2026-12-05T18:30:46.195708+00:00",
-  "d1deb1fd38515e2a": "2026-12-06T03:30:43.790584+00:00"
+  "d1deb1fd38515e2a": "2026-12-06T04:30:56.323725+00:00"
  },
  "resumo": [],
  "adiados": [
@@ -626,7 +626,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-06T03:30:43.790584+00:00"
+   "ultima": "2026-12-06T04:30:56.323725+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -783,7 +783,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
-   "ultima": "2026-12-06T03:30:43.790584+00:00"
+   "ultima": "2026-12-06T04:30:56.323725+00:00"
   }
  },
  "ultima_descoberta": "2026-12-05",
@@ -1690,40 +1690,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T04:31:11.111105+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 592,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 542,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T05:31:04.645391+00:00",
    "pesquisas": [
@@ -3561,12 +3527,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T04:30:56.323725+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T03:30:43.790584+00:00",
+  "cm-serta.pt": "2026-12-06T04:30:56.323725+00:00",
   "contaspoupanca.pt": "2026-12-05T22:30:46.480164+00:00",
-  "centralpress.pt": "2026-12-06T03:30:43.790584+00:00"
+  "centralpress.pt": "2026-12-06T04:30:56.323725+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3575,8 +3575,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T03:30:43.790584+00:00",
-  "Apoio fundo ambiental": "2026-12-06T03:30:43.790584+00:00"
+  "Sertã": "2026-12-06T04:30:56.323725+00:00",
+  "Apoio fundo ambiental": "2026-12-06T04:30:56.323725+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
