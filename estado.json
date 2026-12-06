@@ -30,7 +30,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-05",
+ "ultimo_resumo": "2026-12-06",
  "sugeridas": {
   "radioelvas.com": {
    "dominio": "radioelvas.com",
@@ -603,7 +603,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-06T07:30:43.665881+00:00"
+   "ultima": "2026-12-06T08:30:46.676392+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -760,7 +760,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
-   "ultima": "2026-12-06T07:30:43.665881+00:00"
+   "ultima": "2026-12-06T08:30:46.676392+00:00"
   }
  },
  "ultima_descoberta": "2026-12-05",
@@ -1667,48 +1667,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T08:31:12.823413+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 602,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 532,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T09:31:04.505915+00:00",
    "pesquisas": [
@@ -3534,12 +3492,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T08:30:46.676392+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T07:30:43.665881+00:00",
-  "contaspoupanca.pt": "2026-12-06T07:30:43.665881+00:00",
-  "centralpress.pt": "2026-12-06T07:30:43.665881+00:00"
+  "cm-serta.pt": "2026-12-06T08:30:46.676392+00:00",
+  "contaspoupanca.pt": "2026-12-06T08:30:46.676392+00:00",
+  "centralpress.pt": "2026-12-06T08:30:46.676392+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3548,8 +3546,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T07:30:43.665881+00:00",
-  "Apoio fundo ambiental": "2026-12-06T07:30:43.665881+00:00"
+  "Sertã": "2026-12-06T08:30:46.676392+00:00",
+  "Apoio fundo ambiental": "2026-12-06T08:30:46.676392+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4212,7 +4210,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-06T07:30:43.665881+00:00",
+   "verificado": "2026-12-06T08:30:46.676392+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4542,7 +4540,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-06T07:30:43.665881+00:00",
+   "verificado": "2026-12-06T08:30:46.676392+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4976,7 +4974,7 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-06T07:30:43.665881+00:00",
+   "verificado": "2026-12-06T08:30:46.676392+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
