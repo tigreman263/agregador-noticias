@@ -114,7 +114,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-05T21:30:44.748346+00:00"
+   "ultima": "2026-12-06T09:30:46.524784+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -361,18 +361,6 @@
    "exemplo": "Vale Eficiência regressa para 28 mil famílias que ficaram sem apoio. Nova plataforma abre no final de novembro",
    "ultima": "2026-11-10T09:46:04.973782+00:00"
   },
-  "blogdafeira.com.br": {
-   "nome": "Blog da Feira",
-   "site": "https://blogdafeira.com.br",
-   "ids": [
-    "24fe026c0c5cb764"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Nascente no Cazumbá será revitalizada com recursos de fundo ambiental de Feira",
-   "ultima": "2026-11-06T09:16:00.171990+00:00"
-  },
   "funchalnoticias.net": {
    "nome": "Funchal Notícias",
    "site": "https://funchalnoticias.net",
@@ -603,7 +591,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-06T08:30:46.676392+00:00"
+   "ultima": "2026-12-06T09:30:46.524784+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -736,7 +724,7 @@
     "Sertã"
    ],
    "exemplo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
-   "ultima": "2026-12-06T00:30:47.180859+00:00"
+   "ultima": "2026-12-06T09:30:46.524784+00:00"
   },
   "mundialfm.sapo.pt": {
    "nome": "SAPO",
@@ -760,20 +748,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
-   "ultima": "2026-12-06T08:30:46.676392+00:00"
+   "ultima": "2026-12-06T09:30:46.524784+00:00"
   }
  },
- "ultima_descoberta": "2026-12-05",
+ "ultima_descoberta": "2026-12-06",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-02T18:30:52.032695+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-02T20:31:18.751678+00:00",
@@ -1664,54 +1643,18 @@
    "fonte": "Diario Digital Castelo Branco",
    "nota": 30.0,
    "pesquisa": "Sertã"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-06T09:30:46.524784+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-04T09:31:04.505915+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 550,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 470,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [
-    "não consegui avisar da mudança em Radio condestável: falha de rede ao contactar o Telegram"
-   ],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-04T10:30:46.040013+00:00",
    "pesquisas": [
@@ -3532,12 +3475,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-06T09:30:46.524784+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 451,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-06T08:30:46.676392+00:00",
-  "contaspoupanca.pt": "2026-12-06T08:30:46.676392+00:00",
-  "centralpress.pt": "2026-12-06T08:30:46.676392+00:00"
+  "cm-serta.pt": "2026-12-06T09:30:46.524784+00:00",
+  "contaspoupanca.pt": "2026-12-06T09:30:46.524784+00:00",
+  "centralpress.pt": "2026-12-06T09:30:46.524784+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3546,8 +3532,8 @@
   "centralpress.pt": "2026-12-05T19:30:48.369444+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-06T08:30:46.676392+00:00",
-  "Apoio fundo ambiental": "2026-12-06T08:30:46.676392+00:00"
+  "Sertã": "2026-12-06T09:30:46.524784+00:00",
+  "Apoio fundo ambiental": "2026-12-06T09:30:46.524784+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4210,24 +4196,26 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-06T08:30:46.676392+00:00",
+   "verificado": "2026-12-06T09:30:46.524784+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-06T07:30:43.665881+00:00",
+   "mudou": "2026-12-06T09:30:46.524784+00:00",
    "mudanca": {
     "mais": [
-     "DESPACHO"
+     "Atendimento e apoio técnico a empresas e empreendedores",
+     "Untitled"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4239,6 +4227,7 @@
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
+    "Untitled",
     "Untitled",
     "Procedimentos Concursais",
     "Quintais nas Praças do Pinhal-Festas e Feiras",
@@ -4315,7 +4304,6 @@
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
@@ -4323,8 +4311,7 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4540,7 +4527,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-06T08:30:46.676392+00:00",
+   "verificado": "2026-12-06T09:30:46.524784+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4853,7 +4840,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-05T09:30:44.163770+00:00",
+   "verificado": "2026-12-06T09:30:46.524784+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4974,7 +4961,7 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-06T08:30:46.676392+00:00",
+   "verificado": "2026-12-06T09:30:46.524784+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
