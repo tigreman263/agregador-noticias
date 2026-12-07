@@ -103,7 +103,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T05:30:48.450776+00:00"
+   "ultima": "2026-12-07T06:30:53.265558+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -175,7 +175,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-07T04:30:46.318801+00:00"
+   "ultima": "2026-12-07T06:30:53.265558+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -410,18 +410,6 @@
    ],
    "exemplo": "Famílias consideradas elegíveis para o Vale Eficiência II vão ter uma nova oportunidade",
    "ultima": "2026-11-07T09:16:01.713554+00:00"
-  },
-  "maisalgarve.pt": {
-   "nome": "Mais Algarve",
-   "site": "https://maisalgarve.pt",
-   "ids": [
-    "b4acd23ecea8311c"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "DECO | As famílias que tinham sido consideradas elegíveis para o Vale Eficiência II",
-   "ultima": "2026-11-07T06:16:08.502548+00:00"
   },
   "radiohorizonte.com": {
    "nome": "Rádio Horizonte Algarve",
@@ -1632,40 +1620,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T06:30:47.723461+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 556,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T07:30:46.325711+00:00",
    "pesquisas": [
@@ -3487,22 +3441,54 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T06:30:53.265558+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T05:30:48.450776+00:00",
+  "cm-serta.pt": "2026-12-07T06:30:53.265558+00:00",
   "contaspoupanca.pt": "2026-12-06T22:30:54.135179+00:00",
-  "centralpress.pt": "2026-12-07T05:30:48.450776+00:00"
+  "centralpress.pt": "2026-12-07T06:30:53.265558+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-06T05:30:48.624879+00:00",
-  "contaspoupanca.pt": "2026-12-06T05:30:48.624879+00:00",
+  "cm-serta.pt": "2026-12-07T06:30:52.985843+00:00",
+  "contaspoupanca.pt": "2026-12-07T06:30:52.985843+00:00",
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T05:30:48.450776+00:00",
-  "Apoio fundo ambiental": "2026-12-07T05:30:48.450776+00:00"
+  "Sertã": "2026-12-07T06:30:53.265558+00:00",
+  "Apoio fundo ambiental": "2026-12-07T06:30:53.265558+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
