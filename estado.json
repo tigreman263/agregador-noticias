@@ -103,7 +103,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T10:30:47.510843+00:00"
+   "ultima": "2026-12-07T11:30:46.337184+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -706,15 +706,6 @@
  },
  "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T15:30:54.746259+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T16:30:54.910942+00:00",
@@ -1605,50 +1596,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T11:30:46.337184+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T11:30:44.695879+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T12:30:46.130516+00:00",
    "pesquisas": [
@@ -3464,12 +3423,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T11:30:46.337184+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 558,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T10:30:47.510843+00:00",
-  "contaspoupanca.pt": "2026-12-07T10:30:47.510843+00:00",
-  "centralpress.pt": "2026-12-07T10:30:47.510843+00:00"
+  "cm-serta.pt": "2026-12-07T11:30:46.337184+00:00",
+  "contaspoupanca.pt": "2026-12-07T11:30:46.337184+00:00",
+  "centralpress.pt": "2026-12-07T11:30:46.337184+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3478,8 +3479,8 @@
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T10:30:47.510843+00:00",
-  "Apoio fundo ambiental": "2026-12-07T10:30:47.510843+00:00"
+  "Sertã": "2026-12-07T11:30:46.337184+00:00",
+  "Apoio fundo ambiental": "2026-12-07T11:30:46.337184+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4142,7 +4143,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T10:30:47.510843+00:00",
+   "verificado": "2026-12-07T11:30:46.337184+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4360,47 +4361,24 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "PENAMACOR: O Natal já chegou para animar todos",
+    "Última hora",
     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
-    "Última hora",
-    "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
-    "Última hora",
-    "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
-    "Última hora",
-    "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
-    "Última hora",
-    "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
-    "Última hora",
-    "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
-    "Última hora",
-    "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
-    "Última hora",
-    "SERTÃ/Saúde: SAP encerrado durante 24 horas por falta de médicos",
-    "Última hora",
-    "COMBUSTÍVEIS: Preço dos combustíveis volta a ficar mais caro",
-    "Última hora",
-    "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
-    "Última hora",
-    "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
-    "Última hora",
-    "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
-    "Última hora",
-    "VILA VELHA DE RÓDÃO: António José Seguro ouve jovens e famílias sobre educação",
-    "Última hora",
-    "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
-    "Última hora",
-    "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
-    "Última hora",
-    "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
     "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PENAMACOR: O Natal já chegou para animar todos",
+    "Penamacor",
+    "Beira Baixa",
+    "07-12-2026",
+    "Última hora",
+    "As ruas estão engalanadas e as portas abrem-se para receber os muitos visitantes que a vila acolhe sempre por esta altura.",
     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
     "Região",
     "07-12-2026",
     "Última hora",
-    "Até ao Natal, fins de semana são preenchidos com atividades diversas",
     "VILA DE REI: Carla André é madrinha da “Corrida de São Silvestre”",
     "Vila de Rei",
     "Beira Baixa",
@@ -4410,12 +4388,10 @@
     "Sertã",
     "Beira Baixa",
     "05-12-2026",
-    "Última hora",
     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
     "Pampilhosa da Serra",
     "Região",
     "05-12-2026",
-    "Última hora",
     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4424,22 +4400,18 @@
     "Beira Baixa",
     "Desporto",
     "05-12-2026",
-    "Última hora",
     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
     "Beira Baixa",
     "Oleiros",
     "05-12-2026",
-    "Última hora",
     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
     "Cernache do Bonjardim",
     "Sertã",
     "Beira Baixa",
     "Região",
     "05-12-2026",
-    "Última hora",
     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
     "05-12-2026",
-    "Última hora",
     "SERTÃ: AEBB apresenta programa \"Formação-Ação\"",
     "Sertã",
     "Beira Baixa",
@@ -4448,7 +4420,6 @@
     "Sertã",
     "Beira Baixa",
     "04-12-2026",
-    "Última hora",
     "PEDRÓGÃO GRANDE: Município assina contrato de concessão do Restaurante Lago Verde",
     "Pedrógão Grande",
     "Região",
@@ -4456,10 +4427,6 @@
     "VILA DE REI: Abertas as inscrições para inscrições em oficinas temáticas",
     "Vila de Rei",
     "Beira Baixa",
-    "04-12-2026",
-    "SERTÃ: Município entregou 27 Bolsas de Estudo",
-    "Beira Baixa",
-    "Sertã",
     "04-12-2026",
     "1",
     "2",
@@ -4474,29 +4441,41 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T10:30:47.510843+00:00",
+   "verificado": "2026-12-07T11:30:46.337184+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-07T10:30:47.510843+00:00",
+   "mudou": "2026-12-07T11:30:46.337184+00:00",
    "mudanca": {
     "mais": [
-     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
-     "Última hora",
-     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
-     "Região",
-     "Última hora",
-     "Até ao Natal, fins de semana são preenchidos com atividades diversas"
+     "PENAMACOR: O Natal já chegou para animar todos",
+     "PENAMACOR: O Natal já chegou para animar todos",
+     "Penamacor",
+     "As ruas estão engalanadas e as portas abrem-se para receber os muitos visitantes que a vila acolhe sempre por esta altura."
     ],
     "menos": [
-     "Corrida decorre no dia 26 de dezembro",
-     "PROENÇA-A-NOVA: “Proença-a-Nova Origem” abre nova loja no Posto de Turismo",
-     "Proença-a-Nova",
-     "Beira Baixa"
+     "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
+     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
+     "SERTÃ/Saúde: SAP encerrado durante 24 horas por falta de médicos",
+     "COMBUSTÍVEIS: Preço dos combustíveis volta a ficar mais caro",
+     "SERTÃ: Chega retoma tema da ligação de autocarro a Castelo Branco",
+     "PAMPILHOSA DA SERRA: Natal Serrano com mais dias e mais espaço",
+     "GÓIS: \"Retratos de Natal\" celebra quadra com muita animação",
+     "VILA VELHA DE RÓDÃO: António José Seguro ouve jovens e famílias sobre educação",
+     "VILA VELHA DE RÓDÃO: Presidente da República recolhe exemplos de coesão social e competitividade",
+     "SERTÃ: SOPREI assinalou 53 anos com distinção a José Vieira Lopes",
+     "CASTELO BRANCO: Natal apela à sustentabilidade e tem floresta encantada",
+     "Até ao Natal, fins de semana são preenchidos com atividades diversas",
+     "SERTÃ: Município entregou 27 Bolsas de Estudo",
+     "Sertã"
     ],
-    "n_mais": 6,
-    "n_menos": 4
+    "n_mais": 4,
+    "n_menos": 18
    },
    "via": "site",
    "erro_site": "",
@@ -4916,9 +4895,9 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-07T10:30:47.510843+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-07T11:30:46.337184+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
