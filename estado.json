@@ -103,7 +103,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T09:30:47.109907+00:00"
+   "ultima": "2026-12-07T10:30:47.510843+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -706,24 +706,6 @@
  },
  "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T14:30:52.931679+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T14:30:52.931679+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T15:30:54.746259+00:00",
@@ -1605,50 +1587,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T10:30:47.510843+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T10:30:47.510843+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T10:30:52.926085+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T11:30:44.695879+00:00",
    "pesquisas": [
@@ -3463,12 +3422,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T10:30:47.510843+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T09:30:47.109907+00:00",
-  "contaspoupanca.pt": "2026-12-07T09:30:47.109907+00:00",
-  "centralpress.pt": "2026-12-07T09:30:47.109907+00:00"
+  "cm-serta.pt": "2026-12-07T10:30:47.510843+00:00",
+  "contaspoupanca.pt": "2026-12-07T10:30:47.510843+00:00",
+  "centralpress.pt": "2026-12-07T10:30:47.510843+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3477,8 +3478,8 @@
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T09:30:47.109907+00:00",
-  "Apoio fundo ambiental": "2026-12-07T09:30:47.109907+00:00"
+  "Sertã": "2026-12-07T10:30:47.510843+00:00",
+  "Apoio fundo ambiental": "2026-12-07T10:30:47.510843+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4141,15 +4142,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T09:30:47.109907+00:00",
+   "verificado": "2026-12-07T10:30:47.510843+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-07T07:30:52.502274+00:00",
+   "mudou": "2026-12-07T10:30:47.510843+00:00",
    "mudanca": {
     "mais": [
-     "DESPACHO"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4246,12 +4247,12 @@
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
@@ -4359,6 +4360,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
+    "Última hora",
     "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
     "Última hora",
     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
@@ -4393,12 +4396,16 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
+    "Região",
+    "07-12-2026",
+    "Última hora",
+    "Até ao Natal, fins de semana são preenchidos com atividades diversas",
     "VILA DE REI: Carla André é madrinha da “Corrida de São Silvestre”",
     "Vila de Rei",
     "Beira Baixa",
     "Desporto",
     "05-12-2026",
-    "Corrida decorre no dia 26 de dezembro",
     "SERTÃ: “A Caminho das Estrelas” promoveu produtos da Beira Baixa",
     "Sertã",
     "Beira Baixa",
@@ -4454,10 +4461,6 @@
     "Beira Baixa",
     "Sertã",
     "04-12-2026",
-    "PROENÇA-A-NOVA: “Proença-a-Nova Origem” abre nova loja no Posto de Turismo",
-    "Proença-a-Nova",
-    "Beira Baixa",
-    "04-12-2026",
     "1",
     "2",
     "3",
@@ -4471,21 +4474,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T09:30:47.109907+00:00",
+   "verificado": "2026-12-07T10:30:47.510843+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-07T07:30:52.502274+00:00",
+   "mudou": "2026-12-07T10:30:47.510843+00:00",
    "mudanca": {
     "mais": [
-     "segunda-feira, 7 dezembro 2026"
+     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
+     "Última hora",
+     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
+     "Região",
+     "Última hora",
+     "Até ao Natal, fins de semana são preenchidos com atividades diversas"
     ],
     "menos": [
-     "domingo, 6 dezembro 2026"
+     "Corrida decorre no dia 26 de dezembro",
+     "PROENÇA-A-NOVA: “Proença-a-Nova Origem” abre nova loja no Posto de Turismo",
+     "Proença-a-Nova",
+     "Beira Baixa"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 6,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4815,10 +4826,10 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
-    "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
+    "Vamos a contas: \"Quero reformar-me aos 55 anos. Tenho 2 ETF. Devo ter também um fundo PPR?\"",
     "Simulador de amortização crédito à habitação",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
@@ -4905,7 +4916,7 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-07T09:30:47.109907+00:00",
+   "verificado": "2026-12-07T10:30:47.510843+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
