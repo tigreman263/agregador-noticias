@@ -103,7 +103,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T08:30:44.553287+00:00"
+   "ultima": "2026-12-07T09:30:47.109907+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -311,18 +311,6 @@
    "exemplo": "Vale Eficiência II: famílias começam a receber e-mails para obter 1.599 euros. Há novos prazos e condições",
    "ultima": "2026-12-01T09:16:14.121053+00:00"
   },
-  "dn.pt": {
-   "nome": "Diário de Notícias",
-   "site": "https://www.dn.pt",
-   "ids": [
-    "74c45955700781d0"
-   ],
-   "pesquisas": [
-    "Sertã"
-   ],
-   "exemplo": "Brasil: “Há uma cultura sertaneja que tende a ver a floresta como um empecilho”, diz arquélogo",
-   "ultima": "2026-11-07T09:16:01.713554+00:00"
-  },
   "sicnoticias.pt": {
    "nome": "SIC Notícias",
    "site": "https://sicnoticias.pt",
@@ -398,18 +386,6 @@
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
    "ultima": "2026-11-28T14:15:45.206047+00:00"
-  },
-  "regiao-sul.pt": {
-   "nome": "diariOnline Região Sul",
-   "site": "https://regiao-sul.pt",
-   "ids": [
-    "1dd99f8e256ebb30"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Famílias consideradas elegíveis para o Vale Eficiência II vão ter uma nova oportunidade",
-   "ultima": "2026-11-07T09:16:01.713554+00:00"
   },
   "radiohorizonte.com": {
    "nome": "Rádio Horizonte Algarve",
@@ -556,7 +532,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-06T09:30:46.524784+00:00"
+   "ultima": "2026-12-07T09:30:47.109907+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -689,7 +665,7 @@
     "Sertã"
    ],
    "exemplo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
-   "ultima": "2026-12-06T09:30:46.524784+00:00"
+   "ultima": "2026-12-07T09:30:47.109907+00:00"
   },
   "mundialfm.sapo.pt": {
    "nome": "SAPO",
@@ -714,19 +690,22 @@
    ],
    "exemplo": "SERTÃ: Município visitou Granollers para conhecer boas práticas de valorização agrícola e sustentabilidade",
    "ultima": "2026-12-06T11:30:45.333464+00:00"
+  },
+  "radiocastelobranco.sapo.pt": {
+   "nome": "Rádio Castelo Branco",
+   "site": "https://radiocastelobranco.sapo.pt",
+   "ids": [
+    "f554791e3bf44c2d"
+   ],
+   "pesquisas": [
+    "Sertã"
+   ],
+   "exemplo": "Sertã troca experiências com município espanhol de Granollers sobre valorização agrícola e sustentabilidade",
+   "ultima": "2026-12-07T09:30:47.109907+00:00"
   }
  },
- "ultima_descoberta": "2026-12-06",
+ "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T13:30:48.654696+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T14:30:52.931679+00:00",
@@ -1617,49 +1596,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T09:30:47.109907+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T09:30:44.163770+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 1,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T10:30:52.926085+00:00",
    "pesquisas": [
@@ -3472,12 +3420,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T09:30:47.109907+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T08:30:44.553287+00:00",
-  "contaspoupanca.pt": "2026-12-07T08:30:44.553287+00:00",
-  "centralpress.pt": "2026-12-07T08:30:44.553287+00:00"
+  "cm-serta.pt": "2026-12-07T09:30:47.109907+00:00",
+  "contaspoupanca.pt": "2026-12-07T09:30:47.109907+00:00",
+  "centralpress.pt": "2026-12-07T09:30:47.109907+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3486,8 +3477,8 @@
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T08:30:44.553287+00:00",
-  "Apoio fundo ambiental": "2026-12-07T08:30:44.553287+00:00"
+  "Sertã": "2026-12-07T09:30:47.109907+00:00",
+  "Apoio fundo ambiental": "2026-12-07T09:30:47.109907+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4150,7 +4141,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T08:30:44.553287+00:00",
+   "verificado": "2026-12-07T09:30:47.109907+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4480,7 +4471,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T08:30:44.553287+00:00",
+   "verificado": "2026-12-07T09:30:47.109907+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4793,7 +4784,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-06T09:30:46.524784+00:00",
+   "verificado": "2026-12-07T09:30:47.109907+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4815,11 +4806,10 @@
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "Wall Street acaba onde começou e PPR sobe 7,4%",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-    "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
-    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Simulador de Orçamento Familiar",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
@@ -4912,21 +4902,23 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
-    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
+    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
+    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-07T08:30:44.553287+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-07T09:30:47.109907+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-06T18:30:47.119833+00:00",
+   "mudou": "2026-12-07T09:30:47.109907+00:00",
    "mudanca": {
     "mais": [
-     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
+     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
+     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
