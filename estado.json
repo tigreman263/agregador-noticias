@@ -707,24 +707,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-03T18:30:52.900680+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T19:30:54.393407+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-03T19:30:54.393407+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1604,49 +1586,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T16:31:10.184406+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T16:31:10.184406+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T16:30:43.784463+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T17:30:50.474736+00:00",
    "pesquisas": [
@@ -3462,12 +3422,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T16:31:10.184406+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 558,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [
+    "não consegui avisar da mudança em Contas poupanças: falha de rede ao contactar o Telegram"
+   ],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T15:30:46.678906+00:00",
-  "contaspoupanca.pt": "2026-12-07T15:30:46.678906+00:00",
-  "centralpress.pt": "2026-12-07T15:30:46.678906+00:00"
+  "cm-serta.pt": "2026-12-07T16:31:10.184406+00:00",
+  "contaspoupanca.pt": "2026-12-07T16:31:10.184406+00:00",
+  "centralpress.pt": "2026-12-07T16:31:10.184406+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3476,8 +3480,8 @@
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T15:30:46.678906+00:00",
-  "Apoio fundo ambiental": "2026-12-07T15:30:46.678906+00:00"
+  "Sertã": "2026-12-07T16:31:10.184406+00:00",
+  "Apoio fundo ambiental": "2026-12-07T16:31:10.184406+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4140,15 +4144,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T15:30:46.678906+00:00",
+   "verificado": "2026-12-07T16:31:10.184406+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-07T15:30:46.678906+00:00",
+   "mudou": "2026-12-07T16:31:10.184406+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "DESPACHO"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4245,12 +4249,12 @@
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
+    "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
@@ -4358,6 +4362,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
+    "Última hora",
     "PENAMACOR: O Natal já chegou para animar todos",
     "Última hora",
     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
@@ -4366,11 +4372,26 @@
     "Início",
     "Notícias",
     "Todas as notícias",
-    "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote a um dia especial",
+    "VILA VELHA DE RÓDÃO: Município e associações assinam protocolo para a promoção do Walking Football",
+    "Vila Velha de Ródão",
+    "Beira Baixa",
+    "Desporto",
+    "07-12-2026",
+    "Iniciativa destina-se à população sénior",
+    "FIGUEIRÓ DOS VINHOS: Município prepara a chegada de 2027",
+    "Figueiró dos Vinhos",
+    "Região",
+    "07-12-2026",
+    "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
+    "Sertã",
+    "Cernache do Bonjardim",
+    "Beira Baixa",
+    "07-12-2026",
+    "Última hora",
+    "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote para um dia especial",
     "Pampilhosa da Serra",
     "Beira Baixa",
     "07-12-2026",
-    "Dia 8 de dezembro será marcado pela inauguração de três exposições e pela realização da gala de homenagem \"8 Mulheres, 8 Histórias\"",
     "CASTELO BRANCO: Cooperação transfronteiriça reforçada no ‘Encontro TRIURBIR - Vinhos de Altitude’",
     "07-12-2026",
     "PROENÇA-A-NOVA: Município participou no 14.º Fórum Energia",
@@ -4411,18 +4432,6 @@
     "Beira Baixa",
     "Oleiros",
     "05-12-2026",
-    "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "Região",
-    "05-12-2026",
-    "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
-    "05-12-2026",
-    "SERTÃ: AEBB apresenta programa \"Formação-Ação\"",
-    "Sertã",
-    "Beira Baixa",
-    "04-12-2026",
     "1",
     "2",
     "3",
@@ -4436,33 +4445,35 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T15:30:46.678906+00:00",
+   "verificado": "2026-12-07T16:31:10.184406+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-07T15:30:46.678906+00:00",
+   "mudou": "2026-12-07T16:31:10.184406+00:00",
    "mudanca": {
     "mais": [
-     "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote a um dia especial",
-     "Pampilhosa da Serra",
-     "Dia 8 de dezembro será marcado pela inauguração de três exposições e pela realização da gala de homenagem \"8 Mulheres, 8 Histórias\"",
-     "CASTELO BRANCO: Cooperação transfronteiriça reforçada no ‘Encontro TRIURBIR - Vinhos de Altitude’",
-     "PROENÇA-A-NOVA: Município participou no 14.º Fórum Energia",
-     "Proença-a-Nova"
+     "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
+     "Última hora",
+     "VILA VELHA DE RÓDÃO: Município e associações assinam protocolo para a promoção do Walking Football",
+     "Vila Velha de Ródão",
+     "Desporto",
+     "Iniciativa destina-se à população sénior",
+     "FIGUEIRÓ DOS VINHOS: Município prepara a chegada de 2027",
+     "Figueiró dos Vinhos",
+     "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
+     "Última hora",
+     "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote para um dia especial"
     ],
     "menos": [
-     "As ruas estão engalanadas e as portas abrem-se para receber os muitos visitantes que a vila acolhe sempre por esta altura.",
-     "SERTÃ/Saúde: SAP encerrado durante 24 horas por falta de médicos",
-     "Sertã",
-     "PEDRÓGÃO GRANDE: Município assina contrato de concessão do Restaurante Lago Verde",
-     "Pedrógão Grande",
-     "Região",
-     "VILA DE REI: Abertas as inscrições para inscrições em oficinas temáticas",
-     "Vila de Rei"
+     "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote a um dia especial",
+     "Dia 8 de dezembro será marcado pela inauguração de três exposições e pela realização da gala de homenagem \"8 Mulheres, 8 Histórias\"",
+     "SERTÃ/Saúde: SAP encerrado pelo segundo dia seguido",
+     "SERTÃ: Simpósio internacional começa com exigência por justiça territorial e fim do centralismo",
+     "SERTÃ: AEBB apresenta programa \"Formação-Ação\""
     ],
-    "n_mais": 6,
-    "n_menos": 8
+    "n_mais": 11,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
