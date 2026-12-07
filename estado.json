@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "bc0abb0a1dc500c2": "2026-11-23T12:32:07.437626+00:00",
   "338eee09ef9812be": "2026-11-23T21:30:47.792900+00:00",
   "9f6723afe79e3dbf": "2026-11-23T22:30:46.267412+00:00",
   "d9a028ebc9b27fd2": "2026-11-24T01:30:53.201005+00:00",
@@ -103,7 +102,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T12:30:49.891904+00:00"
+   "ultima": "2026-12-07T13:30:48.280440+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -706,15 +705,6 @@
  },
  "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T16:30:54.910942+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T16:30:54.910942+00:00",
@@ -1605,51 +1595,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T13:30:48.280440+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T13:30:44.942021+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 556,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T14:30:50.361462+00:00",
    "pesquisas": [
@@ -3467,12 +3424,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T13:30:48.280440+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 558,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T12:30:49.891904+00:00",
-  "contaspoupanca.pt": "2026-12-07T12:30:49.891904+00:00",
-  "centralpress.pt": "2026-12-07T12:30:49.891904+00:00"
+  "cm-serta.pt": "2026-12-07T13:30:48.280440+00:00",
+  "contaspoupanca.pt": "2026-12-07T13:30:48.280440+00:00",
+  "centralpress.pt": "2026-12-07T13:30:48.280440+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3481,8 +3480,8 @@
   "centralpress.pt": "2026-12-06T19:30:49.319741+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T12:30:49.891904+00:00",
-  "Apoio fundo ambiental": "2026-12-07T12:30:49.891904+00:00"
+  "Sertã": "2026-12-07T13:30:48.280440+00:00",
+  "Apoio fundo ambiental": "2026-12-07T13:30:48.280440+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4145,7 +4144,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T12:30:49.891904+00:00",
+   "verificado": "2026-12-07T13:30:48.280440+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4443,7 +4442,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T12:30:49.891904+00:00",
+   "verificado": "2026-12-07T13:30:48.280440+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4802,6 +4801,7 @@
     "Wall Street acaba onde começou e PPR sobe 7,4%",
     "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Tem 60 anos ou mais? A partir de 2027 pode doar a casa aos filhos sem pagar imposto de selo",
     "Revista de imprensa de 7 de dezembro: Doações de casas, IRS das rendas e butano",
     "Simulador de Orçamento Familiar",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
@@ -4894,19 +4894,18 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
-    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
-    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
+    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
    ],
-   "verificado": "2026-12-07T12:30:49.891904+00:00",
+   "verificado": "2026-12-07T13:30:48.280440+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-07T12:30:49.891904+00:00",
+   "mudou": "2026-12-07T13:30:48.280440+00:00",
    "mudanca": {
     "mais": [
-     "Revista de imprensa de 7 de dezembro: Doações de casas, IRS das rendas e butano"
+     "Tem 60 anos ou mais? A partir de 2027 pode doar a casa aos filhos sem pagar imposto de selo"
     ],
     "menos": [],
     "n_mais": 1,
