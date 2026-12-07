@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "338eee09ef9812be": "2026-11-23T21:30:47.792900+00:00",
   "9f6723afe79e3dbf": "2026-11-23T22:30:46.267412+00:00",
   "d9a028ebc9b27fd2": "2026-11-24T01:30:53.201005+00:00",
   "928c1f79aa742c04": "2026-11-24T01:30:53.201005+00:00",
@@ -102,7 +101,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-07T20:45:46.662892+00:00"
+   "ultima": "2026-12-07T21:46:00.465256+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -705,24 +704,6 @@
  },
  "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T20:30:46.577547+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-03T22:31:22.902833+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-03T22:31:22.902833+00:00",
@@ -1604,52 +1585,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T21:46:00.465256+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-07T21:46:00.465256+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-05T21:30:44.748346+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-05T22:30:46.480164+00:00",
    "pesquisas": [
@@ -3466,12 +3422,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-07T21:46:00.465256+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-07T20:45:46.662892+00:00",
-  "contaspoupanca.pt": "2026-12-07T20:45:46.662892+00:00",
-  "centralpress.pt": "2026-12-07T20:45:46.662892+00:00"
+  "cm-serta.pt": "2026-12-07T21:46:00.465256+00:00",
+  "contaspoupanca.pt": "2026-12-07T21:46:00.465256+00:00",
+  "centralpress.pt": "2026-12-07T21:46:00.465256+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3480,8 +3478,8 @@
   "centralpress.pt": "2026-12-07T19:33:55.371829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-07T20:45:46.662892+00:00",
-  "Apoio fundo ambiental": "2026-12-07T20:45:46.662892+00:00"
+  "Sertã": "2026-12-07T21:46:00.465256+00:00",
+  "Apoio fundo ambiental": "2026-12-07T21:46:00.465256+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4144,15 +4142,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-07T20:45:46.662892+00:00",
+   "verificado": "2026-12-07T21:46:00.465256+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-07T18:30:46.932594+00:00",
+   "mudou": "2026-12-07T21:46:00.465256+00:00",
    "mudanca": {
     "mais": [
-     "Vespas"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4256,9 +4254,9 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
+    "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto",
-    "Vespas"
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4445,7 +4443,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-07T20:45:46.662892+00:00",
+   "verificado": "2026-12-07T21:46:00.465256+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4800,6 +4798,7 @@
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
+    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
     "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (30 de novembro a 6 de dezembro)",
@@ -4813,9 +4812,9 @@
     "Pedro Andersson",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-    "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
+    "Aumento das pensões em 2027: veja quanto pode receber a mais, com exemplos dos 300 aos 4.000 euros",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
@@ -4890,23 +4889,21 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
-    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
-    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
+    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
    ],
-   "verificado": "2026-12-07T20:45:46.662892+00:00",
+   "verificado": "2026-12-07T21:46:00.465256+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-07T17:30:50.177763+00:00",
+   "mudou": "2026-12-07T21:46:00.465256+00:00",
    "mudanca": {
     "mais": [
-     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
-     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura"
+     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
