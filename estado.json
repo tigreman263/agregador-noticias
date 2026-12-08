@@ -678,15 +678,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-04T10:30:46.040013+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-04T11:30:48.290572+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1575,49 +1566,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T13:45:43.872835+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-06T13:30:47.185647+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-06T14:30:48.100720+00:00",
    "pesquisas": [
@@ -3429,12 +3389,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-08T13:45:43.872835+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-08T12:45:43.980222+00:00",
-  "contaspoupanca.pt": "2026-12-08T12:45:43.980222+00:00",
-  "centralpress.pt": "2026-12-08T12:45:43.980222+00:00"
+  "cm-serta.pt": "2026-12-08T13:45:43.872835+00:00",
+  "contaspoupanca.pt": "2026-12-08T13:45:43.872835+00:00",
+  "centralpress.pt": "2026-12-08T13:45:43.872835+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3443,8 +3445,8 @@
   "centralpress.pt": "2026-12-07T19:33:55.371829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-08T12:45:43.980222+00:00",
-  "Apoio fundo ambiental": "2026-12-08T12:45:43.980222+00:00"
+  "Sertã": "2026-12-08T13:45:43.872835+00:00",
+  "Apoio fundo ambiental": "2026-12-08T13:45:43.872835+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4107,15 +4109,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T12:45:43.980222+00:00",
+   "verificado": "2026-12-08T13:45:43.872835+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-08T12:45:43.980222+00:00",
+   "mudou": "2026-12-08T13:45:43.872835+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º84/2026"
+     "Desporto"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4160,7 +4162,6 @@
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-    "EDITAL N.º84/2026",
     "Regulamentos",
     "BUPi",
     "Conselho Municipal de Educação",
@@ -4221,7 +4222,8 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Untitled"
+    "Untitled",
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4410,7 +4412,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T12:45:43.980222+00:00",
+   "verificado": "2026-12-08T13:45:43.872835+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4859,7 +4861,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)"
    ],
-   "verificado": "2026-12-08T12:45:43.980222+00:00",
+   "verificado": "2026-12-08T13:45:43.872835+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
