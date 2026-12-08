@@ -676,15 +676,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-04T11:30:48.290572+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-04T12:30:46.086239+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
@@ -1573,49 +1564,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T17:45:47.369385+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-06T17:30:44.944667+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 653,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 653,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-06T18:30:47.119833+00:00",
    "pesquisas": [
@@ -3424,12 +3384,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-08T17:45:47.369385+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-08T16:47:07.199013+00:00",
-  "contaspoupanca.pt": "2026-12-08T16:47:07.199013+00:00",
-  "centralpress.pt": "2026-12-08T16:47:07.199013+00:00"
+  "cm-serta.pt": "2026-12-08T17:45:47.369385+00:00",
+  "contaspoupanca.pt": "2026-12-08T17:45:47.369385+00:00",
+  "centralpress.pt": "2026-12-08T17:45:47.369385+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3438,8 +3438,8 @@
   "centralpress.pt": "2026-12-07T19:33:55.371829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-08T16:47:07.199013+00:00",
-  "Apoio fundo ambiental": "2026-12-08T16:47:07.199013+00:00"
+  "Sertã": "2026-12-08T17:45:47.369385+00:00",
+  "Apoio fundo ambiental": "2026-12-08T17:45:47.369385+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4102,7 +4102,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T16:47:07.199013+00:00",
+   "verificado": "2026-12-08T17:45:47.369385+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4405,7 +4405,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T16:47:07.199013+00:00",
+   "verificado": "2026-12-08T17:45:47.369385+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4851,23 +4851,22 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+    "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-08T16:47:07.199013+00:00",
+   "verificado": "2026-12-08T17:45:47.369385+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-08T16:47:07.199013+00:00",
+   "mudou": "2026-12-08T17:45:47.369385+00:00",
    "mudanca": {
     "mais": [
-     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
