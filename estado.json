@@ -26,7 +26,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-07",
+ "ultimo_resumo": "2026-12-08",
  "sugeridas": {
   "contaspoupanca.pt": {
    "dominio": "contaspoupanca.pt",
@@ -98,7 +98,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-08T07:45:46.171864+00:00"
+   "ultima": "2026-12-08T08:45:44.819477+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -689,15 +689,6 @@
  },
  "ultima_descoberta": "2026-12-07",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T07:31:15.034500+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "alerta",
    "ts": "2026-12-04T07:31:15.034500+00:00",
@@ -1588,49 +1579,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T08:45:44.819477+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-06T08:30:46.676392+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-06T09:30:46.524784+00:00",
    "pesquisas": [
@@ -3450,12 +3410,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-08T08:45:44.819477+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-08T07:45:46.171864+00:00",
-  "contaspoupanca.pt": "2026-12-08T07:45:46.171864+00:00",
-  "centralpress.pt": "2026-12-08T07:45:46.171864+00:00"
+  "cm-serta.pt": "2026-12-08T08:45:44.819477+00:00",
+  "contaspoupanca.pt": "2026-12-08T08:45:44.819477+00:00",
+  "centralpress.pt": "2026-12-08T08:45:44.819477+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3464,8 +3466,8 @@
   "centralpress.pt": "2026-12-07T19:33:55.371829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-08T07:45:46.171864+00:00",
-  "Apoio fundo ambiental": "2026-12-08T07:45:46.171864+00:00"
+  "Sertã": "2026-12-08T08:45:44.819477+00:00",
+  "Apoio fundo ambiental": "2026-12-08T08:45:44.819477+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4128,7 +4130,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T07:45:46.171864+00:00",
+   "verificado": "2026-12-08T08:45:44.819477+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4430,7 +4432,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T07:45:46.171864+00:00",
+   "verificado": "2026-12-08T08:45:44.819477+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4785,7 +4787,6 @@
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "O que é a liberdade financeira e como a posso alcançar?",
-    "Segurança Social antecipa pagamentos antes do Natal: desemprego e RSI chegam 6 dias mais cedo",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Política de Privacidade",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
@@ -4862,22 +4863,22 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
+    "PodTEXT | Como investir para os filhos e pagar menos impostos"
    ],
-   "verificado": "2026-12-08T07:45:46.171864+00:00",
+   "verificado": "2026-12-08T08:45:44.819477+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-08T07:45:46.171864+00:00",
+   "mudou": "2026-12-08T08:45:44.819477+00:00",
    "mudanca": {
     "mais": [
-     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
-     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
+     "PodTEXT | Como investir para os filhos e pagar menos impostos"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
