@@ -677,15 +677,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-04T13:30:46.453097+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T13:30:46.453097+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1573,51 +1564,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T22:45:52.373073+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-06T22:30:54.135179+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-06T23:30:47.005390+00:00",
    "pesquisas": [
@@ -3423,12 +3381,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-08T22:45:52.373073+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-08T21:45:49.586446+00:00",
-  "contaspoupanca.pt": "2026-12-08T21:45:49.586446+00:00",
-  "centralpress.pt": "2026-12-08T21:45:49.586446+00:00"
+  "cm-serta.pt": "2026-12-08T22:45:52.373073+00:00",
+  "contaspoupanca.pt": "2026-12-08T22:45:52.373073+00:00",
+  "centralpress.pt": "2026-12-08T22:45:52.373073+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3437,8 +3435,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-08T21:45:49.586446+00:00",
-  "Apoio fundo ambiental": "2026-12-08T21:45:49.586446+00:00"
+  "Sertã": "2026-12-08T22:45:52.373073+00:00",
+  "Apoio fundo ambiental": "2026-12-08T22:45:52.373073+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4101,121 +4099,131 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T21:45:49.586446+00:00",
+   "verificado": "2026-12-08T22:45:52.373073+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-08T21:45:49.586446+00:00",
+   "mudou": "2026-12-08T22:45:52.373073+00:00",
    "mudanca": {
     "mais": [
-     "Desporto"
+     "Vespas",
+     "Sertã celebra o 25 de Abril com música, tradição e memória",
+     "Impostos e Taxas Municipais",
+     "Freguesias",
+     "Outros Eventos",
+     "Detalhe de Oferta de Emprego",
+     "Faixas de Gestão de Combustível",
+     "Apresentação",
+     "Empresas de Animação Turística",
+     "BUPi com dois locais de atendimento na Sertã",
+     "DESPACHO"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 11,
     "n_menos": 0
    },
    "linhas_google": [
     "Untitled",
-    "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
-    "Câmara Municipal da Sertã — Início",
+    "Untitled",
     "Atendimento e apoio técnico a empresas e empreendedores",
+    "Untitled",
+    "Untitled",
+    "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
+    "Requerimentos",
+    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
+    "Câmara Municipal da Sertã — Início",
+    "Revisão do PDM da Sertã mais perto da conclusão",
+    "Espaços Museológicos",
     "Serviços Online",
+    "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
+    "Abastecimento de água",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
+    "Untitled",
     "Login",
+    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Águas Residuais",
-    "Praias Fluviais, Zonas de Lazer e Piscinas",
-    "Percursos Pedestres",
-    "Untitled",
-    "Procedimentos Concursais",
-    "Bolsas de Estudo",
-    "Turismo",
-    "Contactos da Câmara Municipal",
-    "Untitled",
     "Câmara Municipal",
-    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
-    "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
-    "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-    "Requerimentos",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Revisão do PDM da Sertã mais perto da conclusão",
-    "Espaços Museológicos",
-    "Abastecimento de água",
-    "Contactos Úteis",
-    "Untitled",
-    "EDITAL N.º 15 / 2026",
-    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-    "Regulamentos",
-    "BUPi",
+    "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Conselho Municipal de Educação",
+    "Percursos Pedestres",
     "Estrutura Orgânica",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
+    "Procedimentos Concursais",
     "Equipamentos Desportivos",
     "Planos",
+    "Bolsas de Estudo",
     "Casa de Espetáculos e Cultura da Sertã",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-    "CADERNO DE ENCARGOS",
+    "Turismo",
+    "Contactos da Câmara Municipal",
     "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
+    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
+    "Programa Férias Ativas abre candidaturas para monitores",
     "Editais / Avisos",
+    "Resíduos Sólidos Urbanos",
     "Login",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
+    "Contactos",
     "Sugestões e Reclamações",
+    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Projetos Cofinanciados",
+    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
-    "Untitled",
-    "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
+    "União de Freguesias de Cumeada e Marmeleiro",
+    "Contactos Úteis",
+    "Festas e Feiras",
     "Mandato 2025/2029 EDITAL N.º32/2026",
+    "EDITAL N.º 15 / 2026",
     "Espaços de Cowork e Incubação",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
+    "Junta de Freguesia do Troviscal",
     "BiblioAndante",
-    "RESERVA DO PAVILHÃO DESPORTIVO",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "Untitled",
     "Ficha técnica",
     "Projeto “Territórios 5 Sentidos” apresentado no FOLIO",
+    "Regulamentos",
     "Calendário de Reuniões",
+    "BUPi",
     "Eventos Literários",
     "Desporto",
+    "Desporto",
+    "Vespas",
+    "Sertã celebra o 25 de Abril com música, tradição e memória",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+    "Impostos e Taxas Municipais",
     "Mercados e Feiras",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
+    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
+    "Freguesias",
+    "Outros Eventos",
+    "Detalhe de Oferta de Emprego",
     "Tarifas",
+    "Mandato 2025/2029 EDITAL N.º156/2025",
     "Notícias",
+    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
+    "CADERNO DE ENCARGOS",
     "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
+    "Faixas de Gestão de Combustível",
     "EDITAL N",
+    "Apresentação",
     "Mandato 2025/2529 EDITAL N.º153/2025",
+    "Empresas de Animação Turística",
+    "BUPi com dois locais de atendimento na Sertã",
     "EDITAL N.º10/2026",
-    "Academia Sénior",
-    "Caderno de Encargos.odt",
-    "União de Freguesias de Cumeada e Marmeleiro",
-    "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Festas e Feiras",
-    "clds 5g",
-    "Junta de Freguesia do Troviscal",
-    "ASA (Área de Serviço para Autocaravanas)",
-    "Untitled",
-    "Untitled",
-    "Untitled",
-    "Desporto"
+    "DESPACHO",
+    "Academia Sénior"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4404,7 +4412,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T21:45:49.586446+00:00",
+   "verificado": "2026-12-08T22:45:52.373073+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4853,7 +4861,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)"
    ],
-   "verificado": "2026-12-08T21:45:49.586446+00:00",
+   "verificado": "2026-12-08T22:45:52.373073+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
