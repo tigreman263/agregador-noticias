@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "0f29548579d2c7a8": "2026-11-24T12:30:45.851649+00:00",
   "f10ce58980c024f7": "2026-11-24T14:30:51.091775+00:00",
   "1f8a2010913e3d73": "2026-11-24T14:30:51.091775+00:00",
   "6cb0830ab7a9ae91": "2026-11-26T08:30:47.601300+00:00",
@@ -86,7 +85,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-08T11:45:49.607682+00:00"
+   "ultima": "2026-12-08T12:45:43.980222+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -677,24 +676,6 @@
  },
  "ultima_descoberta": "2026-12-08",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T10:30:46.040013+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T10:30:46.040013+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-04T10:30:46.040013+00:00",
@@ -1576,51 +1557,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T12:45:43.980222+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-08T12:45:43.980222+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-06T12:30:44.489519+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-06T13:30:47.185647+00:00",
    "pesquisas": [
@@ -3432,12 +3389,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-08T12:45:43.980222+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-08T11:45:49.607682+00:00",
-  "contaspoupanca.pt": "2026-12-08T11:45:49.607682+00:00",
-  "centralpress.pt": "2026-12-08T11:45:49.607682+00:00"
+  "cm-serta.pt": "2026-12-08T12:45:43.980222+00:00",
+  "contaspoupanca.pt": "2026-12-08T12:45:43.980222+00:00",
+  "centralpress.pt": "2026-12-08T12:45:43.980222+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3446,8 +3443,8 @@
   "centralpress.pt": "2026-12-07T19:33:55.371829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-08T11:45:49.607682+00:00",
-  "Apoio fundo ambiental": "2026-12-08T11:45:49.607682+00:00"
+  "Sertã": "2026-12-08T12:45:43.980222+00:00",
+  "Apoio fundo ambiental": "2026-12-08T12:45:43.980222+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4110,15 +4107,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T11:45:49.607682+00:00",
+   "verificado": "2026-12-08T12:45:43.980222+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-08T09:45:48.594255+00:00",
+   "mudou": "2026-12-08T12:45:43.980222+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º10/2026"
+     "EDITAL N.º84/2026"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4163,6 +4160,7 @@
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "EDITAL N.º84/2026",
     "Regulamentos",
     "BUPi",
     "Conselho Municipal de Educação",
@@ -4223,8 +4221,7 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
-    "Untitled",
-    "Desporto"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4328,6 +4325,10 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
+    "Última hora",
+    "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
+    "Última hora",
     "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
     "Última hora",
     "PENAMACOR: O Natal já chegou para animar todos",
@@ -4338,12 +4339,22 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
+    "Sertã",
+    "Beira Baixa",
+    "08-12-2026",
+    "Última hora",
+    "Nos dias 9 e 10 de dezembro",
+    "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
+    "Sertã",
+    "Beira Baixa",
+    "08-12-2026",
+    "Última hora",
     "VILA VELHA DE RÓDÃO: Município e associações assinam protocolo para a promoção do Walking Football",
     "Vila Velha de Ródão",
     "Beira Baixa",
     "Desporto",
     "07-12-2026",
-    "Iniciativa destina-se à população sénior",
     "FIGUEIRÓ DOS VINHOS: Município prepara a chegada de 2027",
     "Figueiró dos Vinhos",
     "Região",
@@ -4386,18 +4397,6 @@
     "Pampilhosa da Serra",
     "Região",
     "05-12-2026",
-    "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Proença-a-Nova",
-    "Oleiros",
-    "Beira Baixa",
-    "Desporto",
-    "05-12-2026",
-    "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
-    "Beira Baixa",
-    "Oleiros",
-    "05-12-2026",
     "1",
     "2",
     "3",
@@ -4411,21 +4410,36 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T11:45:49.607682+00:00",
+   "verificado": "2026-12-08T12:45:43.980222+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-08T07:45:46.171864+00:00",
+   "mudou": "2026-12-08T12:45:43.980222+00:00",
    "mudanca": {
     "mais": [
-     "terça-feira, 8 dezembro 2026"
+     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
+     "Última hora",
+     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
+     "Última hora",
+     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
+     "Última hora",
+     "Nos dias 9 e 10 de dezembro",
+     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
+     "Última hora"
     ],
     "menos": [
-     "segunda-feira, 7 dezembro 2026"
+     "Iniciativa destina-se à população sénior",
+     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
+     "Cernache do Bonjardim",
+     "Proença-a-Nova",
+     "Oleiros",
+     "Desporto",
+     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
+     "Oleiros"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 9,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4845,7 +4859,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)"
    ],
-   "verificado": "2026-12-08T11:45:49.607682+00:00",
+   "verificado": "2026-12-08T12:45:43.980222+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
