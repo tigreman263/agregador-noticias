@@ -658,24 +658,6 @@
  "ultima_descoberta": "2026-12-09",
  "enviados": [
   {
-   "tipo": "pagina",
-   "ts": "2026-12-05T07:30:46.325711+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-05T07:30:46.325711+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
    "tipo": "alerta",
    "ts": "2026-12-05T07:30:46.325711+00:00",
    "titulo": "Município da Sertã entregou Bolsas de Estudo a 27 estudantes universitários",
@@ -1556,49 +1538,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T22:45:53.625433+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T22:45:53.625433+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T22:45:45.944259+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T23:45:46.989306+00:00",
    "pesquisas": [
@@ -3397,12 +3357,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T22:45:53.625433+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T21:46:02.724804+00:00",
-  "contaspoupanca.pt": "2026-12-09T21:46:02.724804+00:00",
-  "centralpress.pt": "2026-12-09T21:46:02.724804+00:00"
+  "cm-serta.pt": "2026-12-09T22:45:53.625433+00:00",
+  "contaspoupanca.pt": "2026-12-09T22:45:53.625433+00:00",
+  "centralpress.pt": "2026-12-09T22:45:53.625433+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3411,8 +3413,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T21:46:02.724804+00:00",
-  "Apoio fundo ambiental": "2026-12-09T21:46:02.724804+00:00"
+  "Sertã": "2026-12-09T22:45:53.625433+00:00",
+  "Apoio fundo ambiental": "2026-12-09T22:45:53.625433+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4075,20 +4077,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-09T21:46:02.724804+00:00",
+   "verificado": "2026-12-09T22:45:53.625433+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-09T21:46:02.724804+00:00",
+   "mudou": "2026-12-09T22:45:53.625433+00:00",
    "mudanca": {
     "mais": [
-     "Vespas",
-     "Sertã celebra o 25 de Abril com música, tradição e memória",
-     "EDITAL N.º 152/2025"
+     "EDITAL N.º84/2026"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4130,6 +4130,7 @@
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "EDITAL N.º84/2026",
     "Regulamentos",
     "BUPi",
     "Conselho Municipal de Educação",
@@ -4190,8 +4191,7 @@
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
     "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória",
-    "EDITAL N.º 152/2025"
+    "Sertã celebra o 25 de Abril com música, tradição e memória"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4382,7 +4382,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T21:46:02.724804+00:00",
+   "verificado": "2026-12-09T22:45:53.625433+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4731,15 +4731,15 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simulador de apoio para os carros elétricos",
     "Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
-    "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?",
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Combustíveis | Acabou a série de descidas: gasolina subiu 3,3 cêntimos no preço justo e gasóleo não mexe",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Simulador de Orçamento Familiar",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de amortização crédito à habitação",
@@ -4747,10 +4747,10 @@
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "PPR",
     "Pedro Andersson",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
-    "PPR",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
@@ -4771,7 +4771,6 @@
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
-    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "Previstas grandes descidas dos combustíveis na semana que vem",
@@ -4783,6 +4782,7 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
@@ -4812,10 +4812,10 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
-    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
+    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
@@ -4828,20 +4828,19 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade"
    ],
-   "verificado": "2026-12-09T21:46:02.724804+00:00",
+   "verificado": "2026-12-09T22:45:53.625433+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-09T21:46:02.724804+00:00",
+   "mudou": "2026-12-09T22:45:53.625433+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
+     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
