@@ -659,24 +659,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-04T21:30:46.429430+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T21:30:46.429430+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-04T22:30:45.141193+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1556,49 +1538,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T20:46:00.731185+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T20:46:00.731185+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T20:45:46.662892+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 650,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T21:46:00.465256+00:00",
    "pesquisas": [
@@ -3396,22 +3356,65 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T20:46:00.731185+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 454,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T19:45:45.785652+00:00",
-  "contaspoupanca.pt": "2026-12-09T19:45:45.785652+00:00",
-  "centralpress.pt": "2026-12-09T19:45:45.785652+00:00"
+  "cm-serta.pt": "2026-12-09T20:46:00.731185+00:00",
+  "contaspoupanca.pt": "2026-12-09T20:46:00.731185+00:00",
+  "centralpress.pt": "2026-12-09T20:46:00.731185+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-09T06:45:49.193360+00:00",
   "contaspoupanca.pt": "2026-12-09T06:45:49.193360+00:00",
-  "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
+  "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T19:45:45.785652+00:00",
-  "Apoio fundo ambiental": "2026-12-09T19:45:45.785652+00:00"
+  "Sertã": "2026-12-09T20:46:00.731185+00:00",
+  "Apoio fundo ambiental": "2026-12-09T20:46:00.731185+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4074,15 +4077,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-09T19:45:45.785652+00:00",
+   "verificado": "2026-12-09T20:46:00.731185+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-09T19:45:45.785652+00:00",
+   "mudou": "2026-12-09T20:46:00.731185+00:00",
    "mudanca": {
     "mais": [
-     "Vespas"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4186,9 +4189,9 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Untitled",
+    "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto",
-    "Vespas"
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4379,7 +4382,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T19:45:45.785652+00:00",
+   "verificado": "2026-12-09T20:46:00.731185+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4724,17 +4727,17 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
+    "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simulador de apoio para os carros elétricos",
-    "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
     "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?",
     "Combustíveis | Acabou a série de descidas: gasolina subiu 3,3 cêntimos no preço justo e gasóleo não mexe",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
-    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
@@ -4750,7 +4753,6 @@
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "O que é a liberdade financeira e como a posso alcançar?",
-    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Política de Privacidade",
@@ -4761,7 +4763,6 @@
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
     "Simulador de IRS: Quanto devolve o seu município?",
-    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
@@ -4770,9 +4771,9 @@
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
-    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4788,6 +4789,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
+    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
@@ -4823,23 +4825,22 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
-    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)"
+    "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
+    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-09T19:45:45.785652+00:00",
+   "verificado": "2026-12-09T20:46:00.731185+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-09T19:45:45.785652+00:00",
+   "mudou": "2026-12-09T20:46:00.731185+00:00",
    "mudanca": {
     "mais": [
-     "Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
-     "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?",
-     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
