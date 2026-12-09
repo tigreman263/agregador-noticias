@@ -22,7 +22,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-08",
+ "ultimo_resumo": "2026-12-09",
  "sugeridas": {
   "avozdoalgarve.pt": {
    "dominio": "avozdoalgarve.pt",
@@ -1576,47 +1576,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T08:30:44.553287+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T09:30:47.109907+00:00",
    "pesquisas": [
@@ -3419,12 +3378,60 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T08:45:53.866531+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 334,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 334,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertagin",
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efi",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 2
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T07:45:54.865937+00:00",
-  "contaspoupanca.pt": "2026-12-09T07:45:54.865937+00:00",
-  "centralpress.pt": "2026-12-09T07:45:54.865937+00:00"
+  "cm-serta.pt": "2026-12-09T08:45:53.866531+00:00",
+  "contaspoupanca.pt": "2026-12-09T08:45:53.866531+00:00",
+  "centralpress.pt": "2026-12-09T08:45:53.866531+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3433,8 +3440,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T07:45:54.865937+00:00",
-  "Apoio fundo ambiental": "2026-12-09T07:45:54.865937+00:00"
+  "Sertã": "2026-12-09T08:45:53.866531+00:00",
+  "Apoio fundo ambiental": "2026-12-09T08:45:53.866531+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4097,8 +4104,8 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-09T07:45:54.865937+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-09T08:45:53.866531+00:00",
+   "falhas": 2,
    "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
@@ -4410,7 +4417,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T07:45:54.865937+00:00",
+   "verificado": "2026-12-09T08:45:53.866531+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4844,9 +4851,9 @@
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
    ],
-   "verificado": "2026-12-09T07:45:54.865937+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-09T08:45:53.866531+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
