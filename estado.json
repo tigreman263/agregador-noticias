@@ -659,24 +659,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-04T18:30:48.402898+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T18:30:48.402898+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-04T19:30:48.154490+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1556,53 +1538,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T16:45:50.299918+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T16:45:50.299918+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T16:31:10.184406+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 558,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [
-    "não consegui avisar da mudança em Contas poupanças: falha de rede ao contactar o Telegram"
-   ],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T17:30:50.177763+00:00",
    "pesquisas": [
@@ -3404,12 +3360,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T16:45:50.299918+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T15:45:47.127170+00:00",
-  "contaspoupanca.pt": "2026-12-09T15:45:47.127170+00:00",
-  "centralpress.pt": "2026-12-09T15:45:47.127170+00:00"
+  "cm-serta.pt": "2026-12-09T16:45:50.299918+00:00",
+  "contaspoupanca.pt": "2026-12-09T16:45:50.299918+00:00",
+  "centralpress.pt": "2026-12-09T16:45:50.299918+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3418,8 +3414,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T15:45:47.127170+00:00",
-  "Apoio fundo ambiental": "2026-12-09T15:45:47.127170+00:00"
+  "Sertã": "2026-12-09T16:45:50.299918+00:00",
+  "Apoio fundo ambiental": "2026-12-09T16:45:50.299918+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4082,9 +4078,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-09T15:45:47.127170+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-09T16:45:50.299918+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-09T14:46:00.257948+00:00",
@@ -4303,6 +4299,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+    "Última hora",
     "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
     "Última hora",
     "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
@@ -4321,12 +4319,19 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "Desporto",
+    "09-12-2026",
+    "Última hora",
+    "Ainda não é conhecido o nome do sucessor",
     "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
     "Castelo Branco",
     "Beira Baixa",
     "Desporto",
     "09-12-2026",
-    "Encontro entre o NAFA e a APAF, no Fundão, reforçou a exigência de policiamento nos jogos de risco e maior proteção legal para a arbitragem.",
     "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
     "Penamacor",
     "Beira Baixa",
@@ -4377,10 +4382,6 @@
     "Beira Baixa",
     "07-12-2026",
     "Última hora",
-    "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
-    "Região",
-    "07-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4394,24 +4395,28 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T15:45:47.127170+00:00",
+   "verificado": "2026-12-09T16:45:50.299918+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-09T15:45:47.127170+00:00",
+   "mudou": "2026-12-09T16:45:50.299918+00:00",
    "mudanca": {
     "mais": [
-     "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
-     "Castelo Branco",
-     "Encontro entre o NAFA e a APAF, no Fundão, reforçou a exigência de policiamento nos jogos de risco e maior proteção legal para a arbitragem."
+     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+     "Cernache do Bonjardim",
+     "Sertã",
+     "Beira Baixa",
+     "Desporto",
+     "Ainda não é conhecido o nome do sucessor"
     ],
     "menos": [
-     "A mostra apresenta 25 peças realizadas em Paris entre 1960 e 1992 e abre caminho a futuras exposições sobre Beethoven e Bach",
-     "VILA DE REI: Carla André é madrinha da “Corrida de São Silvestre”",
-     "Vila de Rei"
+     "Encontro entre o NAFA e a APAF, no Fundão, reforçou a exigência de policiamento nos jogos de risco e maior proteção legal para a arbitragem.",
+     "GAVIÃO: Mercadinho traz o Natal ao Jardim do Cruzeiro",
+     "Região"
     ],
-    "n_mais": 3,
+    "n_mais": 7,
     "n_menos": 3
    },
    "via": "site",
@@ -4793,7 +4798,6 @@
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
-    "As 5 lições financeiras que 2025 me ensinou",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
@@ -4830,18 +4834,19 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
-    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
+    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-09T15:45:47.127170+00:00",
+   "verificado": "2026-12-09T16:45:50.299918+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-09T15:45:47.127170+00:00",
+   "mudou": "2026-12-09T16:45:50.299918+00:00",
    "mudanca": {
     "mais": [
-     "As 5 lições financeiras que 2025 me ensinou"
+     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
     ],
     "menos": [],
     "n_mais": 1,
