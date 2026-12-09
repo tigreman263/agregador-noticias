@@ -660,15 +660,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-04T17:30:59.516605+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T17:30:59.516605+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
    "fonte": "radiocondestavel.pt",
@@ -1556,51 +1547,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T13:45:46.681741+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T13:30:48.280440+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 558,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T14:30:45.579674+00:00",
    "pesquisas": [
@@ -3401,12 +3359,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T13:45:46.681741+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [
+    "não consegui avisar da mudança em cm-serta: falha de rede ao contactar o Telegram"
+   ],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T12:45:51.315272+00:00",
-  "contaspoupanca.pt": "2026-12-09T12:45:51.315272+00:00",
-  "centralpress.pt": "2026-12-09T12:45:51.315272+00:00"
+  "cm-serta.pt": "2026-12-09T13:45:46.681741+00:00",
+  "contaspoupanca.pt": "2026-12-09T13:45:46.681741+00:00",
+  "centralpress.pt": "2026-12-09T13:45:46.681741+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3415,8 +3417,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T12:45:51.315272+00:00",
-  "Apoio fundo ambiental": "2026-12-09T12:45:51.315272+00:00"
+  "Sertã": "2026-12-09T13:45:46.681741+00:00",
+  "Apoio fundo ambiental": "2026-12-09T13:45:46.681741+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4395,7 +4397,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T12:45:51.315272+00:00",
+   "verificado": "2026-12-09T13:45:46.681741+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4737,118 +4739,121 @@
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simulador de apoio para os carros elétricos",
-    "Revista de imprensa de 9 de dezembro: Rendas, Complemento Solidário e IRS",
-    "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
+    "Simuladores",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
+    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Simulador de Orçamento Familiar",
     "Contas-Poupança | Dê um aumento a si próprio",
+    "Simulador de amortização crédito à habitação",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
-    "PPR",
-    "Pedro Andersson",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-    "Simulador de amortização crédito à habitação",
-    "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
+    "Pedro Andersson",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
-    "O que é a liberdade financeira e como a posso alcançar?",
+    "PPR",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
-    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
-    "Política de Privacidade",
-    "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
-    "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
-    "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
-    "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
-    "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
-    "Contas Poupança 16 Setembro",
     "Simulador de IRS: Quanto devolve o seu município?",
+    "Política de Privacidade",
+    "O que é a liberdade financeira e como a posso alcançar?",
+    "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
+    "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
+    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
+    "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
-    "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
-    "Subscrevi mais 3 fundos PPR - Porquê e quais?",
-    "IRS",
+    "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
-    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-    "Subscrever Newsletter",
-    "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
+    "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
+    "Contas Poupança 16 Setembro",
+    "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
+    "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
+    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
-    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
+    "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
-    "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
-    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
-    "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
+    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Subscrever Newsletter",
     "Previstas grandes descidas dos combustíveis na semana que vem",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
-    "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
+    "IRS",
+    "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
+    "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
+    "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
-    "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
-    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
-    "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
-    "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
-    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
+    "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
-    "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
+    "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
+    "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
+    "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
+    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
+    "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
+    "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
+    "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
+    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
+    "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
-    "Tem o PPR errado? Compare todos os PPR em poucos minutos",
+    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
-    "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
-    "IMI",
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
+    "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
-    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
-    "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
+    "Tem o PPR errado? Compare todos os PPR em poucos minutos",
+    "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "PodTEXT | Como investir para os filhos e pagar menos impostos",
-    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
+    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
+    "IMI",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
-    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
+    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
+    "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
    ],
-   "verificado": "2026-12-09T12:45:51.315272+00:00",
+   "verificado": "2026-12-09T13:45:46.681741+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-09T12:45:51.315272+00:00",
+   "mudou": "2026-12-09T13:45:46.681741+00:00",
    "mudanca": {
     "mais": [
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
+     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
+     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
+     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 4,
     "n_menos": 0
    }
   }
