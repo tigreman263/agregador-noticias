@@ -676,24 +676,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-04T13:30:46.453097+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T14:30:47.619737+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-04T14:30:47.619737+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1573,51 +1555,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T07:45:54.865937+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T07:45:54.865937+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T07:30:52.502274+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 547,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T08:30:44.553287+00:00",
    "pesquisas": [
@@ -3420,12 +3378,53 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T07:45:54.865937+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T06:45:49.389950+00:00",
-  "contaspoupanca.pt": "2026-12-08T22:45:52.373073+00:00",
-  "centralpress.pt": "2026-12-09T06:45:49.389950+00:00"
+  "cm-serta.pt": "2026-12-09T07:45:54.865937+00:00",
+  "contaspoupanca.pt": "2026-12-09T07:45:54.865937+00:00",
+  "centralpress.pt": "2026-12-09T07:45:54.865937+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3434,8 +3433,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T06:45:49.389950+00:00",
-  "Apoio fundo ambiental": "2026-12-09T06:45:49.389950+00:00"
+  "Sertã": "2026-12-09T07:45:54.865937+00:00",
+  "Apoio fundo ambiental": "2026-12-09T07:45:54.865937+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4098,9 +4097,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-08T22:45:52.373073+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-09T07:45:54.865937+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-08T22:45:52.373073+00:00",
@@ -4229,7 +4228,7 @@
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "terça-feira, 8 dezembro 2026",
+    "quarta-feira, 9 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4411,36 +4410,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-08T22:45:52.373073+00:00",
+   "verificado": "2026-12-09T07:45:54.865937+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-08T12:45:43.980222+00:00",
+   "mudou": "2026-12-09T07:45:54.865937+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
-     "Última hora",
-     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
-     "Última hora",
-     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
-     "Última hora",
-     "Nos dias 9 e 10 de dezembro",
-     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
-     "Última hora"
+     "quarta-feira, 9 dezembro 2026"
     ],
     "menos": [
-     "Iniciativa destina-se à população sénior",
-     "REGIÃO/Futebol: Condestável acompanha seis partidas de futebol",
-     "Cernache do Bonjardim",
-     "Proença-a-Nova",
-     "Oleiros",
-     "Desporto",
-     "OLEIROS: \"Magia de Natal\" ilumina jardim e vila com animação para todas as idades",
-     "Oleiros"
+     "terça-feira, 8 dezembro 2026"
     ],
-    "n_mais": 9,
-    "n_menos": 8
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4761,9 +4745,7 @@
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simulador de apoio para os carros elétricos",
-    "Revista de imprensa de 7 de dezembro: Doações de casas, IRS das rendas e butano",
     "Simuladores",
-    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
@@ -4782,6 +4764,7 @@
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
+    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Política de Privacidade",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
@@ -4794,6 +4777,7 @@
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
+    "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
@@ -4812,7 +4796,6 @@
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
-    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
@@ -4821,7 +4804,6 @@
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
-    "As 5 lições financeiras que 2025 me ensinou",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
@@ -4858,21 +4840,25 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-    "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)"
+    "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
    ],
-   "verificado": "2026-12-08T22:45:52.373073+00:00",
+   "verificado": "2026-12-09T07:45:54.865937+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-08T20:45:44.384157+00:00",
+   "mudou": "2026-12-09T07:45:54.865937+00:00",
    "mudanca": {
     "mais": [
-     "Combustível mais barato hoje: veja onde abastecer no seu concelho"
+     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
+     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
