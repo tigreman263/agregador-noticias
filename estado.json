@@ -171,35 +171,6 @@
    "exemplo": "Montemor-o-Novo reforça apoios às famílias e prepara recuperação da Escola Básica n.º 1",
    "ultima": "2026-11-21T09:30:59.051467+00:00"
   },
-  "publico.pt": {
-   "nome": "Público",
-   "site": "https://www.publico.pt",
-   "ids": [
-    "5ecdfed3778cf1ba",
-    "6bdcdd7bfd287b28"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "A nova Mobi.E e o apoio de 80% à compra de carros eléctricos | Podcast",
-   "ultima": "2026-11-09T09:46:04.826600+00:00"
-  },
-  "noticiasaominuto.com": {
-   "nome": "Notícias ao Minuto",
-   "site": "https://www.noticiasaominuto.com",
-   "ids": [
-    "0c253ce6f1d79ce6",
-    "584769f213885b3a",
-    "3393efb515bbdb5d"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Agricultores dos Açores pedem 23 milhões de euros em apoios do Governo",
-   "ultima": "2026-11-09T09:46:04.826600+00:00"
-  },
   "observador.pt": {
    "nome": "Observador",
    "site": "https://observador.pt",
@@ -686,24 +657,6 @@
  },
  "ultima_descoberta": "2026-12-09",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T15:30:48.267927+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-04T15:30:48.267927+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-04T16:30:46.785799+00:00",
@@ -1585,51 +1538,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T10:45:54.548708+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-09T10:45:54.548708+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-07T10:30:47.510843+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-07T11:30:46.337184+00:00",
    "pesquisas": [
@@ -3435,12 +3364,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-09T10:45:54.548708+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-09T09:45:45.408003+00:00",
-  "contaspoupanca.pt": "2026-12-09T09:45:45.408003+00:00",
-  "centralpress.pt": "2026-12-09T09:45:45.408003+00:00"
+  "cm-serta.pt": "2026-12-09T10:45:54.548708+00:00",
+  "contaspoupanca.pt": "2026-12-09T10:45:54.548708+00:00",
+  "centralpress.pt": "2026-12-09T10:45:54.548708+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3449,8 +3418,8 @@
   "centralpress.pt": "2026-12-08T19:45:50.767774+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-09T09:45:45.408003+00:00",
-  "Apoio fundo ambiental": "2026-12-09T09:45:45.408003+00:00"
+  "Sertã": "2026-12-09T10:45:54.548708+00:00",
+  "Apoio fundo ambiental": "2026-12-09T10:45:54.548708+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4113,7 +4082,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-09T09:45:45.408003+00:00",
+   "verificado": "2026-12-09T10:45:54.548708+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4338,6 +4307,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
+    "Última hora",
     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
     "Última hora",
     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
@@ -4352,12 +4323,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
+    "Mação",
+    "Médio Tejo",
+    "09-12-2026",
+    "Última hora",
+    "Atividades de Natal estão espalhadas pela vila",
     "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
     "Sertã",
     "Beira Baixa",
     "08-12-2026",
     "Última hora",
-    "Nos dias 9 e 10 de dezembro",
     "SERTÃ: Conhecimento e formação são essenciais para fixar pessoas no interior",
     "Sertã",
     "Beira Baixa",
@@ -4406,10 +4382,6 @@
     "Sertã",
     "Beira Baixa",
     "05-12-2026",
-    "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
-    "Pampilhosa da Serra",
-    "Região",
-    "05-12-2026",
     "1",
     "2",
     "3",
@@ -4423,21 +4395,30 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-09T09:45:45.408003+00:00",
+   "verificado": "2026-12-09T10:45:54.548708+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-09T07:45:54.865937+00:00",
+   "mudou": "2026-12-09T10:45:54.548708+00:00",
    "mudanca": {
     "mais": [
-     "quarta-feira, 9 dezembro 2026"
+     "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
+     "Última hora",
+     "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
+     "Mação",
+     "Médio Tejo",
+     "Última hora",
+     "Atividades de Natal estão espalhadas pela vila"
     ],
     "menos": [
-     "terça-feira, 8 dezembro 2026"
+     "Nos dias 9 e 10 de dezembro",
+     "PAMPILHOSA DA SERRA: Business Center torna-se a primeira incubadora da rede “Supported by IPN”",
+     "Pampilhosa da Serra",
+     "Região"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 7,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4758,6 +4739,7 @@
    "linhas_google": [
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simulador de apoio para os carros elétricos",
+    "Revista de imprensa de 9 de dezembro: Rendas, Complemento Solidário e IRS",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
@@ -4854,24 +4836,21 @@
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
-    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-09T09:45:45.408003+00:00",
+   "verificado": "2026-12-09T10:45:54.548708+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-09T07:45:54.865937+00:00",
+   "mudou": "2026-12-09T10:45:54.548708+00:00",
    "mudanca": {
     "mais": [
-     "Esta semana no Podcast: Cuidados a ter com o E-Lar, como amortizar 20.000 € na casa e os apoios da Segurança Social",
-     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
+     "Revista de imprensa de 9 de dezembro: Rendas, Complemento Solidário e IRS"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
