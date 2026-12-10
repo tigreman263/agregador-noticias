@@ -631,15 +631,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-05T15:30:45.083357+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-05T16:30:43.784463+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1528,49 +1519,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T16:00:53.674919+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T15:45:46.302712+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T16:47:07.199013+00:00",
    "pesquisas": [
@@ -3377,12 +3337,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T16:00:53.674919+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 558,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T15:00:54.264662+00:00",
-  "contaspoupanca.pt": "2026-12-10T15:00:54.264662+00:00",
-  "centralpress.pt": "2026-12-10T15:00:54.264662+00:00"
+  "cm-serta.pt": "2026-12-10T16:00:53.674919+00:00",
+  "contaspoupanca.pt": "2026-12-10T16:00:53.674919+00:00",
+  "centralpress.pt": "2026-12-10T16:00:53.674919+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3391,8 +3393,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T15:00:54.264662+00:00",
-  "Apoio fundo ambiental": "2026-12-10T15:00:54.264662+00:00"
+  "Sertã": "2026-12-10T16:00:53.674919+00:00",
+  "Apoio fundo ambiental": "2026-12-10T16:00:53.674919+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4055,7 +4057,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T15:00:54.264662+00:00",
+   "verificado": "2026-12-10T16:00:53.674919+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4369,7 +4371,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T15:00:54.264662+00:00",
+   "verificado": "2026-12-10T16:00:53.674919+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4753,7 +4755,6 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Simulador de IRS: Quanto devolve o seu município?",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
@@ -4781,6 +4782,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "PodTEXT | Quais são os 10 investimentos mais acessíveis em Portugal? Descubra os melhores para o seu perfil",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
+    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
@@ -4801,6 +4803,7 @@
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
+    "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
@@ -4809,7 +4812,6 @@
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
@@ -4817,16 +4819,16 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-10T15:00:54.264662+00:00",
+   "verificado": "2026-12-10T16:00:53.674919+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-10T12:45:48.053199+00:00",
+   "mudou": "2026-12-10T16:00:53.674919+00:00",
    "mudanca": {
     "mais": [
-     "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?"
+     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar"
     ],
     "menos": [],
     "n_mais": 1,
