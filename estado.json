@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "6cb0830ab7a9ae91": "2026-11-26T08:30:47.601300+00:00",
   "45ac2c2affa56242": "2026-11-26T11:30:47.206015+00:00",
   "071fcfe0e69baf73": "2026-11-26T12:30:47.990886+00:00",
   "a51c1a686a7dd199": "2026-11-26T14:30:44.169874+00:00",
@@ -22,7 +21,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-09",
+ "ultimo_resumo": "2026-12-10",
  "sugeridas": {
   "avozdoalgarve.pt": {
    "dominio": "avozdoalgarve.pt",
@@ -1559,48 +1558,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T08:45:44.819477+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T09:45:48.594255+00:00",
    "pesquisas": [
@@ -3401,12 +3358,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T08:45:52.601053+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T07:45:43.647987+00:00",
-  "contaspoupanca.pt": "2026-12-10T07:45:43.647987+00:00",
-  "centralpress.pt": "2026-12-10T07:45:43.647987+00:00"
+  "cm-serta.pt": "2026-12-10T08:45:52.601053+00:00",
+  "contaspoupanca.pt": "2026-12-10T08:45:52.601053+00:00",
+  "centralpress.pt": "2026-12-10T08:45:52.601053+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3415,8 +3412,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T07:45:43.647987+00:00",
-  "Apoio fundo ambiental": "2026-12-10T07:45:43.647987+00:00"
+  "Sertã": "2026-12-10T08:45:52.601053+00:00",
+  "Apoio fundo ambiental": "2026-12-10T08:45:52.601053+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4079,7 +4076,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T07:45:43.647987+00:00",
+   "verificado": "2026-12-10T08:45:52.601053+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4392,7 +4389,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T07:45:43.647987+00:00",
+   "verificado": "2026-12-10T08:45:52.601053+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4826,7 +4823,7 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos"
    ],
-   "verificado": "2026-12-10T07:45:43.647987+00:00",
+   "verificado": "2026-12-10T08:45:52.601053+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
