@@ -1560,40 +1560,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-08T05:45:48.805204+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
-  {
    "ts": "2026-12-08T06:45:46.965856+00:00",
    "pesquisas": [
     {
@@ -3401,24 +3367,54 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T05:45:56.609080+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T04:45:49.273901+00:00",
+  "cm-serta.pt": "2026-12-10T05:45:56.609080+00:00",
   "contaspoupanca.pt": "2026-12-09T22:45:53.625433+00:00",
-  "centralpress.pt": "2026-12-10T04:45:49.273901+00:00"
+  "centralpress.pt": "2026-12-10T05:45:56.609080+00:00"
  },
- "lentos": {
-  "mediotejo.net": 1
- },
+ "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-09T06:45:49.193360+00:00",
   "contaspoupanca.pt": "2026-12-09T06:45:49.193360+00:00",
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T04:45:49.273901+00:00",
-  "Apoio fundo ambiental": "2026-12-10T04:45:49.273901+00:00"
+  "Sertã": "2026-12-10T05:45:56.609080+00:00",
+  "Apoio fundo ambiental": "2026-12-10T05:45:56.609080+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
