@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "45ac2c2affa56242": "2026-11-26T11:30:47.206015+00:00",
   "071fcfe0e69baf73": "2026-11-26T12:30:47.990886+00:00",
   "a51c1a686a7dd199": "2026-11-26T14:30:44.169874+00:00",
   "a553c71ed194a65d": "2026-11-26T23:30:45.668079+00:00",
@@ -632,15 +631,6 @@
  },
  "ultima_descoberta": "2026-12-10",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-05T12:30:46.130516+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-05T12:30:46.130516+00:00",
@@ -1531,49 +1521,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T11:45:45.189933+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T11:45:49.607682+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T12:45:43.980222+00:00",
    "pesquisas": [
@@ -3376,12 +3335,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T11:45:45.189933+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T10:45:45.786847+00:00",
-  "contaspoupanca.pt": "2026-12-10T10:45:45.786847+00:00",
-  "centralpress.pt": "2026-12-10T10:45:45.786847+00:00"
+  "cm-serta.pt": "2026-12-10T11:45:45.189933+00:00",
+  "contaspoupanca.pt": "2026-12-10T11:45:45.189933+00:00",
+  "centralpress.pt": "2026-12-10T11:45:45.189933+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3390,8 +3389,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T10:45:45.786847+00:00",
-  "Apoio fundo ambiental": "2026-12-10T10:45:45.786847+00:00"
+  "Sertã": "2026-12-10T11:45:45.189933+00:00",
+  "Apoio fundo ambiental": "2026-12-10T11:45:45.189933+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4054,7 +4053,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T10:45:45.786847+00:00",
+   "verificado": "2026-12-10T11:45:45.189933+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4367,7 +4366,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T10:45:45.786847+00:00",
+   "verificado": "2026-12-10T11:45:45.189933+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4711,7 +4710,7 @@
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Contas-Poupança | Dê um aumento a si próprio",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
-    "Simulador de apoio para os carros elétricos",
+    "ATUALIZAÇÃO: Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
@@ -4719,9 +4718,11 @@
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Investimentos",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
     "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
+    "Simulador de apoio para os carros elétricos",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "PPR",
@@ -4732,10 +4733,10 @@
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
+    "Política de Privacidade",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
-    "Política de Privacidade",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
@@ -4798,31 +4799,30 @@
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
+    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
-    "PodTEXT | Como investir para os filhos e pagar menos impostos",
-    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-10T10:45:45.786847+00:00",
+   "verificado": "2026-12-10T11:45:45.189933+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-10T10:45:45.786847+00:00",
+   "mudou": "2026-12-10T11:45:45.189933+00:00",
    "mudanca": {
     "mais": [
-     "PodTEXT | Como investir para os filhos e pagar menos impostos",
-     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+     "ATUALIZAÇÃO: Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
+     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
+     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
