@@ -632,24 +632,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-05T14:30:50.361462+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-05T14:30:50.361462+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-05T15:30:45.083357+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1529,51 +1511,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T13:45:53.324167+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T13:45:53.324167+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T13:45:43.872835+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T14:45:58.959910+00:00",
    "pesquisas": [
@@ -3374,12 +3332,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T13:45:53.324167+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 454,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T12:45:48.053199+00:00",
-  "contaspoupanca.pt": "2026-12-10T12:45:48.053199+00:00",
-  "centralpress.pt": "2026-12-10T12:45:48.053199+00:00"
+  "cm-serta.pt": "2026-12-10T13:45:53.324167+00:00",
+  "contaspoupanca.pt": "2026-12-10T13:45:53.324167+00:00",
+  "centralpress.pt": "2026-12-10T13:45:53.324167+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3388,8 +3389,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T12:45:48.053199+00:00",
-  "Apoio fundo ambiental": "2026-12-10T12:45:48.053199+00:00"
+  "Sertã": "2026-12-10T13:45:53.324167+00:00",
+  "Apoio fundo ambiental": "2026-12-10T13:45:53.324167+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4052,18 +4053,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T12:45:48.053199+00:00",
+   "verificado": "2026-12-10T13:45:53.324167+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-10T12:45:48.053199+00:00",
+   "mudou": "2026-12-10T13:45:53.324167+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "Login",
+     "Biblioteca Municipal Padre Manuel Antunes"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4093,7 +4095,6 @@
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
     "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
@@ -4101,7 +4102,6 @@
     "Espaços Museológicos",
     "Abastecimento de água",
     "Contactos Úteis",
-    "Untitled",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "EDITAL N.º84/2026",
@@ -4119,6 +4119,7 @@
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
     "Editais / Avisos",
+    "Login",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
@@ -4166,7 +4167,8 @@
     "Vespas",
     "Sertã celebra o 25 de Abril com música, tradição e memória",
     "EDITAL N",
-    "Horários"
+    "Horários",
+    "Biblioteca Municipal Padre Manuel Antunes"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4270,6 +4272,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "REGIÃO: Autarquias travam prospeção mineira no centro",
+    "Última hora",
     "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
     "Última hora",
     "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
@@ -4282,11 +4286,24 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "REGIÃO: Autarquias travam prospeção mineira no centro",
+    "Vila de Rei",
+    "Ferreira do Zêzere",
+    "Figueiró dos Vinhos",
+    "Beira Baixa",
+    "Médio Tejo",
+    "Região",
+    "10-12-2026",
+    "Última hora",
+    "Vila de Rei, Ferreira do Zêzere e Figueiró dos Vinhos formalizaram pareceres desfavoráveis para proteger o território e os recursos hídricos",
+    "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day",
+    "Sertã",
+    "Beira Baixa",
+    "10-12-2026",
     "PEDRÓGÃO GRANDE: “DevesaLand 2026” celebra a quadra festiva no concelho",
     "Pedrógão Grande",
     "Região",
     "10-12-2026",
-    "Iniciativa começa dia 18 deste mês",
     "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
     "Ferreira do Zêzere",
     "Médio Tejo",
@@ -4337,15 +4354,6 @@
     "Figueiró dos Vinhos",
     "Região",
     "07-12-2026",
-    "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
-    "Sertã",
-    "Cernache do Bonjardim",
-    "Beira Baixa",
-    "07-12-2026",
-    "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote para um dia especial",
-    "Pampilhosa da Serra",
-    "Beira Baixa",
-    "07-12-2026",
     "1",
     "2",
     "3",
@@ -4359,25 +4367,35 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T12:45:48.053199+00:00",
+   "verificado": "2026-12-10T13:45:53.324167+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-10T12:45:48.053199+00:00",
+   "mudou": "2026-12-10T13:45:53.324167+00:00",
    "mudanca": {
     "mais": [
-     "PEDRÓGÃO GRANDE: “DevesaLand 2026” celebra a quadra festiva no concelho",
-     "Pedrógão Grande",
+     "REGIÃO: Autarquias travam prospeção mineira no centro",
+     "Última hora",
+     "REGIÃO: Autarquias travam prospeção mineira no centro",
+     "Vila de Rei",
+     "Ferreira do Zêzere",
+     "Figueiró dos Vinhos",
+     "Médio Tejo",
      "Região",
-     "Iniciativa começa dia 18 deste mês"
+     "Última hora",
+     "Vila de Rei, Ferreira do Zêzere e Figueiró dos Vinhos formalizaram pareceres desfavoráveis para proteger o território e os recursos hídricos",
+     "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day"
     ],
     "menos": [
-     "Município deixa alertas e medidas de prevenção a cumprir",
-     "CASTELO BRANCO: Cooperação transfronteiriça reforçada no ‘Encontro TRIURBIR - Vinhos de Altitude’"
+     "Iniciativa começa dia 18 deste mês",
+     "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
+     "Cernache do Bonjardim",
+     "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote para um dia especial",
+     "Pampilhosa da Serra"
     ],
-    "n_mais": 4,
-    "n_menos": 2
+    "n_mais": 11,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
@@ -4797,7 +4815,7 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
    ],
-   "verificado": "2026-12-10T12:45:48.053199+00:00",
+   "verificado": "2026-12-10T13:45:53.324167+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
