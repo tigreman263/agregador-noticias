@@ -631,24 +631,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-05T16:30:43.784463+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-05T16:30:43.784463+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-05T17:30:50.474736+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
@@ -1528,49 +1510,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T17:00:49.741301+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T17:00:49.741301+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T16:47:07.199013+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T17:45:47.369385+00:00",
    "pesquisas": [
@@ -3379,12 +3339,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T17:00:49.741301+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T16:00:53.674919+00:00",
-  "contaspoupanca.pt": "2026-12-10T16:00:53.674919+00:00",
-  "centralpress.pt": "2026-12-10T16:00:53.674919+00:00"
+  "cm-serta.pt": "2026-12-10T17:00:49.741301+00:00",
+  "contaspoupanca.pt": "2026-12-10T17:00:49.741301+00:00",
+  "centralpress.pt": "2026-12-10T17:00:49.741301+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3393,8 +3394,8 @@
   "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T16:00:53.674919+00:00",
-  "Apoio fundo ambiental": "2026-12-10T16:00:53.674919+00:00"
+  "Sertã": "2026-12-10T17:00:49.741301+00:00",
+  "Apoio fundo ambiental": "2026-12-10T17:00:49.741301+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4057,9 +4058,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T16:00:53.674919+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-10T17:00:49.741301+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-10T13:45:53.324167+00:00",
@@ -4290,6 +4291,15 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PAMPILHOSA DA SERRA: Exposições celebram a cultura, a memória e a identidade coletiva",
+    "Pampilhosa da Serra",
+    "Região",
+    "10-12-2026",
+    "Foram inauguradas no passado dia 8 de dezembro",
+    "CASTANHEIRA DE PERA: Ceia de Natal Solidária tornou noite especial",
+    "Castanheira de Pera",
+    "Região",
+    "10-12-2026",
     "REGIÃO: Autarquias travam prospeção mineira no centro",
     "Vila de Rei",
     "Ferreira do Zêzere",
@@ -4299,7 +4309,6 @@
     "Região",
     "10-12-2026",
     "Última hora",
-    "Vila de Rei, Ferreira do Zêzere e Figueiró dos Vinhos formalizaram pareceres desfavoráveis para proteger o território e os recursos hídricos",
     "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day",
     "Sertã",
     "Beira Baixa",
@@ -4349,15 +4358,6 @@
     "Sertã",
     "Beira Baixa",
     "08-12-2026",
-    "VILA VELHA DE RÓDÃO: Município e associações assinam protocolo para a promoção do Walking Football",
-    "Vila Velha de Ródão",
-    "Beira Baixa",
-    "Desporto",
-    "07-12-2026",
-    "FIGUEIRÓ DOS VINHOS: Município prepara a chegada de 2027",
-    "Figueiró dos Vinhos",
-    "Região",
-    "07-12-2026",
     "1",
     "2",
     "3",
@@ -4371,35 +4371,31 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T16:00:53.674919+00:00",
+   "verificado": "2026-12-10T17:00:49.741301+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-10T13:45:53.324167+00:00",
+   "mudou": "2026-12-10T17:00:49.741301+00:00",
    "mudanca": {
     "mais": [
-     "REGIÃO: Autarquias travam prospeção mineira no centro",
-     "Última hora",
-     "REGIÃO: Autarquias travam prospeção mineira no centro",
-     "Vila de Rei",
-     "Ferreira do Zêzere",
-     "Figueiró dos Vinhos",
-     "Médio Tejo",
-     "Região",
-     "Última hora",
-     "Vila de Rei, Ferreira do Zêzere e Figueiró dos Vinhos formalizaram pareceres desfavoráveis para proteger o território e os recursos hídricos",
-     "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day"
+     "PAMPILHOSA DA SERRA: Exposições celebram a cultura, a memória e a identidade coletiva",
+     "Pampilhosa da Serra",
+     "Foram inauguradas no passado dia 8 de dezembro",
+     "CASTANHEIRA DE PERA: Ceia de Natal Solidária tornou noite especial",
+     "Castanheira de Pera"
     ],
     "menos": [
-     "Iniciativa começa dia 18 deste mês",
-     "SERTÃ: Onda de furtos atinge associações e habitações isoladas",
-     "Cernache do Bonjardim",
-     "PAMPILHOSA DA SERRA: Cultura, história e reconhecimento dão mote para um dia especial",
-     "Pampilhosa da Serra"
+     "Vila de Rei, Ferreira do Zêzere e Figueiró dos Vinhos formalizaram pareceres desfavoráveis para proteger o território e os recursos hídricos",
+     "VILA VELHA DE RÓDÃO: Município e associações assinam protocolo para a promoção do Walking Football",
+     "Vila Velha de Ródão",
+     "Beira Baixa",
+     "Desporto",
+     "FIGUEIRÓ DOS VINHOS: Município prepara a chegada de 2027",
+     "Figueiró dos Vinhos"
     ],
-    "n_mais": 11,
-    "n_menos": 5
+    "n_mais": 5,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4725,7 +4721,6 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
-    "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar?",
     "Simuladores",
     "Investimentos",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
@@ -4817,18 +4812,19 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
-    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)"
+    "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-10T16:00:53.674919+00:00",
+   "verificado": "2026-12-10T17:00:49.741301+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-10T16:00:53.674919+00:00",
+   "mudou": "2026-12-10T17:00:49.741301+00:00",
    "mudanca": {
     "mais": [
-     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
     ],
     "menos": [],
     "n_mais": 1,
