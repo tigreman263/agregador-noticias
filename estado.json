@@ -384,18 +384,6 @@
    "exemplo": "COP: Fundo ambiental de Rondônia paga 15 dias de secretário da Sedam na Turquia",
    "ultima": "2026-11-15T09:30:58.335070+00:00"
   },
-  "postal.pt": {
-   "nome": "Postal do Algarve",
-   "site": "https://postal.pt",
-   "ids": [
-    "77a5cf07f29cf865"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "“As famílias consideradas elegíveis para o Vale Eficiência II, mas que nunca receberam o apoio, vão ter uma nova oportunidade?”",
-   "ultima": "2026-11-10T21:46:03.071202+00:00"
-  },
   "tribunadoagreste.com.br": {
    "nome": "Tribuna do Agreste",
    "site": "https://www.tribunadoagreste.com.br",
@@ -629,15 +617,6 @@
  },
  "ultima_descoberta": "2026-12-10",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-05T20:30:47.195462+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-05T21:30:44.748346+00:00",
@@ -1528,49 +1507,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T22:00:51.715500+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T21:45:49.586446+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T22:45:52.373073+00:00",
    "pesquisas": [
@@ -3387,12 +3335,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T22:00:51.715500+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T21:00:47.044964+00:00",
-  "contaspoupanca.pt": "2026-12-10T21:00:47.044964+00:00",
-  "centralpress.pt": "2026-12-10T21:00:47.044964+00:00"
+  "cm-serta.pt": "2026-12-10T22:00:51.715500+00:00",
+  "contaspoupanca.pt": "2026-12-10T22:00:51.715500+00:00",
+  "centralpress.pt": "2026-12-10T22:00:51.715500+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3401,8 +3390,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T21:00:47.044964+00:00",
-  "Apoio fundo ambiental": "2026-12-10T21:00:47.044964+00:00"
+  "Sertã": "2026-12-10T22:00:51.715500+00:00",
+  "Apoio fundo ambiental": "2026-12-10T22:00:51.715500+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4065,9 +4054,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T21:00:47.044964+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-10T22:00:51.715500+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-10T18:00:52.765643+00:00",
@@ -4382,7 +4371,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T21:00:47.044964+00:00",
+   "verificado": "2026-12-10T22:00:51.715500+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4730,12 +4719,11 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Redação final do Orçamento do Estado de 2027 chumbada. O que significa para si?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
     "Simuladores",
-    "Investimentos",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
     "Combustível mais barato em Lisboa hoje: onde abastecer gasóleo e gasolina",
-    "Vale Eficiência II: Como confirmar a candidatura para receber até 1.599 euros de apoio (passo a passo)",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de Orçamento Familiar",
     "Simulador de apoio para os carros elétricos",
@@ -4814,6 +4802,7 @@
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
+    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
@@ -4824,19 +4813,20 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos"
    ],
-   "verificado": "2026-12-10T21:00:47.044964+00:00",
+   "verificado": "2026-12-10T22:00:51.715500+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-10T21:00:47.044964+00:00",
+   "mudou": "2026-12-10T22:00:51.715500+00:00",
    "mudanca": {
     "mais": [
-     "PodTEXT | Como investir para os filhos e pagar menos impostos"
+     "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
+     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
