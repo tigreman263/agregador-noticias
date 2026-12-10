@@ -631,15 +631,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-05T19:30:48.622954+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-05T20:30:47.195462+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1528,49 +1519,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-10T21:00:47.044964+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-08T20:45:44.384157+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-08T21:45:49.586446+00:00",
    "pesquisas": [
@@ -3384,22 +3344,65 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-10T21:00:47.044964+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-10T20:00:47.907314+00:00",
-  "contaspoupanca.pt": "2026-12-10T20:00:47.907314+00:00",
-  "centralpress.pt": "2026-12-10T20:00:47.907314+00:00"
+  "cm-serta.pt": "2026-12-10T21:00:47.044964+00:00",
+  "contaspoupanca.pt": "2026-12-10T21:00:47.044964+00:00",
+  "centralpress.pt": "2026-12-10T21:00:47.044964+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-10T07:45:43.434402+00:00",
   "contaspoupanca.pt": "2026-12-10T07:45:43.434402+00:00",
-  "centralpress.pt": "2026-12-09T20:46:00.530949+00:00"
+  "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-10T20:00:47.907314+00:00",
-  "Apoio fundo ambiental": "2026-12-10T20:00:47.907314+00:00"
+  "Sertã": "2026-12-10T21:00:47.044964+00:00",
+  "Apoio fundo ambiental": "2026-12-10T21:00:47.044964+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4062,7 +4065,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-10T20:00:47.907314+00:00",
+   "verificado": "2026-12-10T21:00:47.044964+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4379,7 +4382,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-10T20:00:47.907314+00:00",
+   "verificado": "2026-12-10T21:00:47.044964+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4746,10 +4749,10 @@
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
+    "Política de Privacidade",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
-    "Política de Privacidade",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
@@ -4811,7 +4814,6 @@
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
@@ -4819,22 +4821,22 @@
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
+    "PodTEXT | Como investir para os filhos e pagar menos impostos"
    ],
-   "verificado": "2026-12-10T20:00:47.907314+00:00",
+   "verificado": "2026-12-10T21:00:47.044964+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-10T18:00:52.765643+00:00",
+   "mudou": "2026-12-10T21:00:47.044964+00:00",
    "mudanca": {
     "mais": [
-     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
-     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)"
+     "PodTEXT | Como investir para os filhos e pagar menos impostos"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
