@@ -577,15 +577,6 @@
  "ultima_descoberta": "2026-12-11",
  "enviados": [
   {
-   "tipo": "alerta",
-   "ts": "2026-12-06T16:30:45.610400+00:00",
-   "titulo": "Sertã troca experiências com município espanhol de Granollers sobre valorização agrícola e sustentabilidade",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZExNbVVReUxYYk1aTVl3OEIxTU1lQlNxMVc1MmRfN2VaOXk2WF9ZM2hkY1hmc2dtekU2TUlQT2FwSWU1UkQ0TmdZTFF4VHg5bUI0QWFGaWd3RWE5eDhPRHRzSFFIUXhickdyM2hhUW9DMDhHSEQxVVNJMG1fZDAxeE5ZUWxoc080RGMzVEpSSzZYZ0NjYUNvX1oxQS1wcnZ5RWNRLUNXLWhSQTNqSHBQakg0ZFZEWWI0VXpYYjhNVy1ab2tQdnhXa1lYRGpBcUhmNHNnN0UtOURrTTFUR3FfenZuMUhCT05FZnc4?oc=5",
-   "fonte": "SAPO",
-   "nota": 30.0,
-   "pesquisa": "Sertã"
-  },
-  {
    "tipo": "pagina",
    "ts": "2026-12-06T17:30:44.944667+00:00",
    "titulo": "Mudou: Contas poupanças",
@@ -1475,50 +1466,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T16:00:45.549099+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T15:45:47.127170+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T16:45:50.299918+00:00",
    "pesquisas": [
@@ -3345,12 +3304,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T16:00:45.549099+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T15:00:46.930404+00:00",
-  "contaspoupanca.pt": "2026-12-11T15:00:46.930404+00:00",
-  "centralpress.pt": "2026-12-11T15:00:46.930404+00:00"
+  "cm-serta.pt": "2026-12-11T16:00:45.549099+00:00",
+  "contaspoupanca.pt": "2026-12-11T16:00:45.549099+00:00",
+  "centralpress.pt": "2026-12-11T16:00:45.549099+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3359,8 +3361,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T15:00:46.930404+00:00",
-  "Apoio fundo ambiental": "2026-12-11T15:00:46.930404+00:00"
+  "Sertã": "2026-12-11T16:00:45.549099+00:00",
+  "Apoio fundo ambiental": "2026-12-11T16:00:45.549099+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4023,9 +4025,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T15:00:46.930404+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-11T16:00:45.549099+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-11T13:00:46.381766+00:00",
@@ -4241,7 +4243,11 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
+    "Última hora",
     "PENAMACOR: Homem furtou e invadiu propriedade",
+    "Última hora",
+    "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
     "Última hora",
     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
     "Última hora",
@@ -4253,16 +4259,22 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
+    "Nacional",
+    "Região",
+    "11-12-2026",
+    "Última hora",
+    "O gasóleo desde 8 cêntimos e a gasolina 1.5",
     "PENAMACOR: Homem furtou e invadiu propriedade",
     "Penamacor",
     "Região",
     "11-12-2026",
     "Última hora",
-    "GNR constitui arguido homem de 50 anos",
-    "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
+    "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
     "Oleiros",
     "Beira Baixa",
     "11-12-2026",
+    "Última hora",
     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
     "Pampilhosa da Serra",
     "Região",
@@ -4314,12 +4326,6 @@
     "Sertã",
     "Beira Baixa",
     "09-12-2026",
-    "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "Desporto",
-    "09-12-2026",
     "1",
     "2",
     "3",
@@ -4333,24 +4339,37 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T15:00:46.930404+00:00",
+   "verificado": "2026-12-11T16:00:45.549099+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T14:00:46.176654+00:00",
+   "mudou": "2026-12-11T16:00:45.549099+00:00",
    "mudanca": {
     "mais": [
-     "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
-     "Oleiros"
+     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
+     "Última hora",
+     "Última hora",
+     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
+     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
+     "Nacional",
+     "Região",
+     "Última hora",
+     "O gasóleo desde 8 cêntimos e a gasolina 1.5",
+     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
+     "Última hora"
     ],
     "menos": [
-     "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
-     "Castelo Branco",
+     "GNR constitui arguido homem de 50 anos",
+     "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
+     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+     "Cernache do Bonjardim",
+     "Sertã",
+     "Beira Baixa",
      "Desporto"
     ],
-    "n_mais": 2,
-    "n_menos": 3
+    "n_mais": 11,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4770,7 +4789,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
     "Investimento em ouro: quanto estou a ganhar em agosto?"
    ],
-   "verificado": "2026-12-11T15:00:46.930404+00:00",
+   "verificado": "2026-12-11T16:00:45.549099+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
