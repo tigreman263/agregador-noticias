@@ -184,20 +184,6 @@
    "exemplo": "O apoio do Governo à compra de elétricos é o caminho certo?",
    "ultima": "2026-12-03T05:31:15.698577+00:00"
   },
-  "jm-madeira.pt": {
-   "nome": "JM Madeira",
-   "site": "https://www.jm-madeira.pt",
-   "ids": [
-    "d0e34bd4f175c725",
-    "e5f153cc4ab2fd7e"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "\"Há muito dinheiro para flores na Festa da Castanha, mas pouco apoio para quem a produz\"",
-   "ultima": "2026-11-11T09:46:02.251132+00:00"
-  },
   "portal-energia.com": {
    "nome": "Portal Energia",
    "site": "https://www.portal-energia.com",
@@ -213,20 +199,6 @@
    ],
    "exemplo": "Vale Eficiência II: Famílias elegíveis podem obter 1.599 € em apoios",
    "ultima": "2026-11-28T13:15:44.804237+00:00"
-  },
-  "correiodelagos.com": {
-   "nome": "Correio de Lagos",
-   "site": "https://correiodelagos.com",
-   "ids": [
-    "ed7913a7a30d6cb5",
-    "94c93217d1b53828"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Apoio à Atividade Cultural | Candidaturas abrem a 1 de novembro",
-   "ultima": "2026-11-11T09:46:02.251132+00:00"
   },
   "radioelvas.com": {
    "nome": "Rádio Elvas",
@@ -308,18 +280,6 @@
    ],
    "exemplo": "Ministra do Ambiente presidiu a ato de assinatura de financiamento do ciclo urbano da água através do Fundo Ambiental",
    "ultima": "2026-11-12T09:01:03.125620+00:00"
-  },
-  "ce.gov.br": {
-   "nome": "Governo do Estado do Ceará",
-   "site": "https://www.ce.gov.br",
-   "ids": [
-    "fa4878b73bffce89"
-   ],
-   "pesquisas": [
-    "Sertã"
-   ],
-   "exemplo": "Festa na Agricultura Familiar: mais de R$ 10 milhões investidos, entrega de equipamentos agrícolas e termo de colaboração do Projeto Sertão Vivo",
-   "ultima": "2026-11-11T09:46:02.251132+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -616,15 +576,6 @@
  },
  "ultima_descoberta": "2026-12-11",
  "enviados": [
-  {
-   "tipo": "alerta",
-   "ts": "2026-12-06T07:30:43.665881+00:00",
-   "titulo": "Sertã: Comitiva toma contacto com boas práticas de valorização agrícola e sustentabilidade em Granollers - Espanha",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVHlDWmFrY3NnTHpJcTEtNzRQOTNmbXhLbXlkU2o1cUZMQkg3VzhHVUlnWjVzVDNQSnVFQ0N1NzVHWDBFNkQwblEyQWlBNnZESHpZSVBzYURkdklDbHJXSkhEMEFIdUhXR3lTcTdHek4xRzRzY1JyU2Q0NkNmSC1KSTlUR2lNUnZPbWE1dTZhZEhrX0NuR05GRVcyalY5QXQtOHpvaDYzc250cFlLMHpZTk1kM01sSjA4ekRsNTZBLXJlNGFsYzc5aVhoaGVfU0VnLTRES2NqZ0dxRXpHUHJ5MDZGUWFFTjRacC10dHJwdnY1Vzc5U3MzS1gtbw?oc=5",
-   "fonte": "Diario Digital Castelo Branco",
-   "nota": 30.0,
-   "pesquisa": "Sertã"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-06T09:30:46.524784+00:00",
@@ -1515,49 +1466,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T10:00:48.901511+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T09:45:45.408003+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T10:45:54.548708+00:00",
    "pesquisas": [
@@ -3379,12 +3299,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T10:00:48.901511+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T09:00:43.777889+00:00",
-  "contaspoupanca.pt": "2026-12-11T09:00:43.777889+00:00",
-  "centralpress.pt": "2026-12-11T09:00:43.777889+00:00"
+  "cm-serta.pt": "2026-12-11T10:00:48.901511+00:00",
+  "contaspoupanca.pt": "2026-12-11T10:00:48.901511+00:00",
+  "centralpress.pt": "2026-12-11T10:00:48.901511+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3393,8 +3356,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T09:00:43.777889+00:00",
-  "Apoio fundo ambiental": "2026-12-11T09:00:43.777889+00:00"
+  "Sertã": "2026-12-11T10:00:48.901511+00:00",
+  "Apoio fundo ambiental": "2026-12-11T10:00:48.901511+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4057,25 +4020,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T09:00:43.777889+00:00",
+   "verificado": "2026-12-11T10:00:48.901511+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T09:00:43.777889+00:00",
+   "mudou": "2026-12-11T10:00:48.901511+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled",
-     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-     "Ação Social e Transporte Escolar Pedidos Online"
+     "Mandato 2025/2029 EDITAL N.º32/2026",
+     "EDITAL N.º 81/2026",
+     "Visita guiada à Vila de Pedrógão Pequeno"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4100,7 +4061,6 @@
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
     "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
@@ -4133,6 +4093,7 @@
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
+    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4147,6 +4108,7 @@
     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
+    "EDITAL N.º 81/2026",
     "História e Caracterização",
     "Tarifas",
     "Notícias",
@@ -4156,6 +4118,7 @@
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "EDITAL N",
     "Mandato 2025/2529 EDITAL N.º153/2025",
+    "Visita guiada à Vila de Pedrógão Pequeno",
     "EDITAL N.º10/2026",
     "Academia Sénior",
     "Caderno de Encargos.odt",
@@ -4164,7 +4127,6 @@
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
-    "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
@@ -4376,7 +4338,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T09:00:43.777889+00:00",
+   "verificado": "2026-12-11T10:00:48.901511+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4689,7 +4651,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-10T09:45:49.105438+00:00",
+   "verificado": "2026-12-11T10:00:48.901511+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4713,8 +4675,8 @@
     "Contas-Poupança | Dê um aumento a si próprio",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "ATUALIZAÇÃO: Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
-    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Fed sobe juros para 4,25%: o que muda para a prestação da casa e para os seus investimentos",
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
     "Simuladores",
@@ -4735,10 +4697,10 @@
     "Política de Privacidade",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
-    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
+    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
@@ -4810,7 +4772,7 @@
     "Investimento em ouro: quanto estou a ganhar em agosto?",
     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\""
    ],
-   "verificado": "2026-12-11T09:00:43.777889+00:00",
+   "verificado": "2026-12-11T10:00:48.901511+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
