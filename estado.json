@@ -577,24 +577,6 @@
  "ultima_descoberta": "2026-12-11",
  "enviados": [
   {
-   "tipo": "pagina",
-   "ts": "2026-12-06T13:30:47.185647+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T16:30:45.610400+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
    "tipo": "alerta",
    "ts": "2026-12-06T16:30:45.610400+00:00",
    "titulo": "Sertã troca experiências com município espanhol de Granollers sobre valorização agrícola e sustentabilidade",
@@ -1475,53 +1457,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T14:00:46.176654+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T14:00:46.176654+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T13:45:46.681741+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [
-    "não consegui avisar da mudança em cm-serta: falha de rede ao contactar o Telegram"
-   ],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T14:46:00.257948+00:00",
    "pesquisas": [
@@ -3346,12 +3302,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T14:00:46.176654+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 459,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T13:00:46.381766+00:00",
-  "contaspoupanca.pt": "2026-12-11T13:00:46.381766+00:00",
-  "centralpress.pt": "2026-12-11T13:00:46.381766+00:00"
+  "cm-serta.pt": "2026-12-11T14:00:46.176654+00:00",
+  "contaspoupanca.pt": "2026-12-11T14:00:46.176654+00:00",
+  "centralpress.pt": "2026-12-11T14:00:46.176654+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3360,8 +3359,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T13:00:46.381766+00:00",
-  "Apoio fundo ambiental": "2026-12-11T13:00:46.381766+00:00"
+  "Sertã": "2026-12-11T14:00:46.176654+00:00",
+  "Apoio fundo ambiental": "2026-12-11T14:00:46.176654+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4024,9 +4023,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T13:00:46.381766+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-11T14:00:46.176654+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-11T13:00:46.381766+00:00",
@@ -4260,6 +4259,10 @@
     "11-12-2026",
     "Última hora",
     "GNR constitui arguido homem de 50 anos",
+    "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
+    "Oleiros",
+    "Beira Baixa",
+    "11-12-2026",
     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
     "Pampilhosa da Serra",
     "Região",
@@ -4317,11 +4320,6 @@
     "Beira Baixa",
     "Desporto",
     "09-12-2026",
-    "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
-    "Castelo Branco",
-    "Beira Baixa",
-    "Desporto",
-    "09-12-2026",
     "1",
     "2",
     "3",
@@ -4335,27 +4333,24 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T13:00:46.381766+00:00",
+   "verificado": "2026-12-11T14:00:46.176654+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T13:00:46.381766+00:00",
+   "mudou": "2026-12-11T14:00:46.176654+00:00",
    "mudanca": {
     "mais": [
-     "PENAMACOR: Homem furtou e invadiu propriedade",
-     "PENAMACOR: Homem furtou e invadiu propriedade",
-     "Região",
-     "GNR constitui arguido homem de 50 anos"
+     "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
+     "Oleiros"
     ],
     "menos": [
-     "REGIÃO: Autarquias travam prospeção mineira no centro",
-     "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação",
-     "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
-     "Beira Baixa"
+     "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
+     "Castelo Branco",
+     "Desporto"
     ],
-    "n_mais": 4,
-    "n_menos": 4
+    "n_mais": 2,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4675,17 +4670,17 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
-    "Contas-Poupança | Dê um aumento a si próprio",
     "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "ATUALIZAÇÃO: Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
-    "Fed sobe juros para 4,25%: o que muda para a prestação da casa e para os seus investimentos",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
+    "Combustíveis",
     "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
+    "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "PPR",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
@@ -4775,16 +4770,16 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
     "Investimento em ouro: quanto estou a ganhar em agosto?"
    ],
-   "verificado": "2026-12-11T13:00:46.381766+00:00",
+   "verificado": "2026-12-11T14:00:46.176654+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-11T13:00:46.381766+00:00",
+   "mudou": "2026-12-11T14:00:46.176654+00:00",
    "mudanca": {
     "mais": [
-     "Combustível mais barato hoje: veja onde abastecer no seu concelho"
+     "Combustíveis"
     ],
     "menos": [],
     "n_mais": 1,
