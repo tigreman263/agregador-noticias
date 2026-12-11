@@ -578,24 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-06T17:30:44.944667+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T18:30:47.119833+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-06T18:30:47.119833+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1475,49 +1457,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T17:00:50.070939+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T17:00:50.070939+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T16:45:50.299918+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T17:45:49.641408+00:00",
    "pesquisas": [
@@ -3347,12 +3307,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T17:00:50.070939+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T16:00:45.549099+00:00",
-  "contaspoupanca.pt": "2026-12-11T16:00:45.549099+00:00",
-  "centralpress.pt": "2026-12-11T16:00:45.549099+00:00"
+  "cm-serta.pt": "2026-12-11T17:00:50.070939+00:00",
+  "contaspoupanca.pt": "2026-12-11T17:00:50.070939+00:00",
+  "centralpress.pt": "2026-12-11T17:00:50.070939+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3361,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T16:00:45.549099+00:00",
-  "Apoio fundo ambiental": "2026-12-11T16:00:45.549099+00:00"
+  "Sertã": "2026-12-11T17:00:50.070939+00:00",
+  "Apoio fundo ambiental": "2026-12-11T17:00:50.070939+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,21 +4025,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T16:00:45.549099+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-11T17:00:50.070939+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T13:00:46.381766+00:00",
+   "mudou": "2026-12-11T17:00:50.070939+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º 68 / 2026"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4138,8 +4139,7 @@
     "Desporto",
     "Untitled",
     "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória",
-    "EDITAL N"
+    "Sertã celebra o 25 de Abril com música, tradição e memória"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4339,7 +4339,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T16:00:45.549099+00:00",
+   "verificado": "2026-12-11T17:00:50.070939+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4733,8 +4733,8 @@
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
-    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
+    "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
@@ -4783,22 +4783,22 @@
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
-    "Investimento em ouro: quanto estou a ganhar em agosto?"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
    ],
-   "verificado": "2026-12-11T16:00:45.549099+00:00",
+   "verificado": "2026-12-11T17:00:50.070939+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-11T14:00:46.176654+00:00",
+   "mudou": "2026-12-11T17:00:50.070939+00:00",
    "mudanca": {
     "mais": [
-     "Combustíveis"
+     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
     ],
     "menos": [],
     "n_mais": 1,
