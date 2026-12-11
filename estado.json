@@ -578,24 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-06T18:30:47.119833+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T07:30:52.502274+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-07T07:30:52.502274+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
@@ -1475,51 +1457,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T18:00:49.604513+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T18:00:49.604513+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T17:45:49.641408+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T18:45:50.043876+00:00",
    "pesquisas": [
@@ -3347,12 +3305,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T18:00:49.604513+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 563,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 663,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T17:00:50.070939+00:00",
-  "contaspoupanca.pt": "2026-12-11T17:00:50.070939+00:00",
-  "centralpress.pt": "2026-12-11T17:00:50.070939+00:00"
+  "cm-serta.pt": "2026-12-11T18:00:49.604513+00:00",
+  "contaspoupanca.pt": "2026-12-11T18:00:49.604513+00:00",
+  "centralpress.pt": "2026-12-11T18:00:49.604513+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3361,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T17:00:50.070939+00:00",
-  "Apoio fundo ambiental": "2026-12-11T17:00:50.070939+00:00"
+  "Sertã": "2026-12-11T18:00:49.604513+00:00",
+  "Apoio fundo ambiental": "2026-12-11T18:00:49.604513+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,15 +4025,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T17:00:50.070939+00:00",
+   "verificado": "2026-12-11T18:00:49.604513+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T17:00:50.070939+00:00",
+   "mudou": "2026-12-11T18:00:49.604513+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "EDITAL N"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4134,12 +4134,12 @@
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
-    "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
     "Untitled",
     "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Sertã celebra o 25 de Abril com música, tradição e memória",
+    "EDITAL N"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4264,7 +4264,7 @@
     "Região",
     "11-12-2026",
     "Última hora",
-    "O gasóleo desde 8 cêntimos e a gasolina 1.5",
+    "O gasóleo desce 8 cêntimos e a gasolina 1.5",
     "PENAMACOR: Homem furtou e invadiu propriedade",
     "Penamacor",
     "Região",
@@ -4339,37 +4339,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T17:00:50.070939+00:00",
+   "verificado": "2026-12-11T18:00:49.604513+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T16:00:45.549099+00:00",
+   "mudou": "2026-12-11T18:00:49.604513+00:00",
    "mudanca": {
     "mais": [
-     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
-     "Última hora",
-     "Última hora",
-     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
-     "Nacional",
-     "Região",
-     "Última hora",
-     "O gasóleo desde 8 cêntimos e a gasolina 1.5",
-     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-     "Última hora"
+     "O gasóleo desce 8 cêntimos e a gasolina 1.5"
     ],
     "menos": [
-     "GNR constitui arguido homem de 50 anos",
-     "OLEIROS/Mosteiro: Furtos de cobre repetem-se na freguesia",
-     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
-     "Cernache do Bonjardim",
-     "Sertã",
-     "Beira Baixa",
-     "Desporto"
+     "O gasóleo desde 8 cêntimos e a gasolina 1.5"
     ],
-    "n_mais": 11,
-    "n_menos": 7
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4789,7 +4773,7 @@
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
    ],
-   "verificado": "2026-12-11T17:00:50.070939+00:00",
+   "verificado": "2026-12-11T18:00:49.604513+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
