@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "80e3e6fb111106f5": "2026-11-27T21:15:44.126957+00:00",
   "49c1a626639d9560": "2026-11-28T14:15:45.206047+00:00",
   "fa9e3db7f56d8089": "2026-12-01T18:16:07.582019+00:00",
   "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00",
@@ -1478,46 +1477,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T21:46:02.724804+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T22:45:53.625433+00:00",
    "pesquisas": [
@@ -3349,12 +3308,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T22:00:48.437920+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T21:00:49.537870+00:00",
-  "contaspoupanca.pt": "2026-12-11T21:00:49.537870+00:00",
-  "centralpress.pt": "2026-12-11T21:00:49.537870+00:00"
+  "cm-serta.pt": "2026-12-11T22:00:48.437920+00:00",
+  "contaspoupanca.pt": "2026-12-11T22:00:48.437920+00:00",
+  "centralpress.pt": "2026-12-11T22:00:48.437920+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3363,8 +3363,8 @@
   "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T21:00:49.537870+00:00",
-  "Apoio fundo ambiental": "2026-12-11T21:00:49.537870+00:00"
+  "Sertã": "2026-12-11T22:00:48.437920+00:00",
+  "Apoio fundo ambiental": "2026-12-11T22:00:48.437920+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4027,9 +4027,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T21:00:49.537870+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-11T22:00:48.437920+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-11T19:01:01.051701+00:00",
@@ -4346,7 +4346,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T21:00:49.537870+00:00",
+   "verificado": "2026-12-11T22:00:48.437920+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4789,8 +4789,8 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-11T21:00:49.537870+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-11T22:00:48.437920+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
