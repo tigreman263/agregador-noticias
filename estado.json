@@ -578,15 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-06T10:30:43.475890+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-06T11:30:45.333464+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1475,49 +1466,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T12:00:44.807684+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T11:45:44.240453+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T12:45:51.315272+00:00",
    "pesquisas": [
@@ -3342,12 +3302,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T12:00:44.807684+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T11:00:46.947725+00:00",
-  "contaspoupanca.pt": "2026-12-11T11:00:46.947725+00:00",
-  "centralpress.pt": "2026-12-11T11:00:46.947725+00:00"
+  "cm-serta.pt": "2026-12-11T12:00:44.807684+00:00",
+  "contaspoupanca.pt": "2026-12-11T12:00:44.807684+00:00",
+  "centralpress.pt": "2026-12-11T12:00:44.807684+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3356,8 +3358,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T11:00:46.947725+00:00",
-  "Apoio fundo ambiental": "2026-12-11T11:00:46.947725+00:00"
+  "Sertã": "2026-12-11T12:00:44.807684+00:00",
+  "Apoio fundo ambiental": "2026-12-11T12:00:44.807684+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4020,7 +4022,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T11:00:46.947725+00:00",
+   "verificado": "2026-12-11T12:00:44.807684+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4240,31 +4242,30 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
+    "Última hora",
     "SERTÃ: Desconhecidos furtam cabo de cobre",
     "Última hora",
     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
     "Última hora",
     "REGIÃO: Autarquias travam prospeção mineira no centro",
     "Última hora",
-    "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
-    "Última hora",
-    "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
+    "Pampilhosa da Serra",
+    "Região",
+    "11-12-2026",
+    "Última hora",
+    "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação",
     "SERTÃ: Desconhecidos furtam cabo de cobre",
     "Cernache do Bonjardim",
     "Sertã",
     "Beira Baixa",
     "11-12-2026",
     "Última hora",
-    "Numa extensão de 450 metros",
     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
     "Sertã",
     "Cernache do Bonjardim",
@@ -4300,21 +4301,18 @@
     "Ferreira do Zêzere",
     "Médio Tejo",
     "10-12-2026",
-    "Última hora",
     "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
     "Notícias",
     "Cernache do Bonjardim",
     "Sertã",
     "Beira Baixa",
     "09-12-2026",
-    "Última hora",
     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
     "Cernache do Bonjardim",
     "Sertã",
     "Beira Baixa",
     "Desporto",
     "09-12-2026",
-    "Última hora",
     "CASTELO BRANCO: Segurança nos estádios preocupa árbitros e ameaça jogos em janeiro",
     "Castelo Branco",
     "Beira Baixa",
@@ -4323,11 +4321,6 @@
     "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
     "Penamacor",
     "Beira Baixa",
-    "09-12-2026",
-    "Última hora",
-    "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
-    "Mação",
-    "Médio Tejo",
     "09-12-2026",
     "1",
     "2",
@@ -4342,27 +4335,32 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T11:00:46.947725+00:00",
+   "verificado": "2026-12-11T12:00:44.807684+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T11:00:46.947725+00:00",
+   "mudou": "2026-12-11T12:00:44.807684+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Desconhecidos furtam cabo de cobre",
-     "Última hora",
-     "SERTÃ: Desconhecidos furtam cabo de cobre",
-     "Cernache do Bonjardim",
-     "Última hora",
-     "Numa extensão de 450 metros"
+     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
+     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
+     "Pampilhosa da Serra",
+     "Região",
+     "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação"
     ],
     "menos": [
-     "Há atividades diversas até dia 9 de janeiro de 2027",
-     "SERTÃ: Instalação de fibra ótica provoca corte de estradas"
+     "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
+     "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
+     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+     "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
+     "Numa extensão de 450 metros",
+     "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
+     "Mação",
+     "Médio Tejo"
     ],
-    "n_mais": 6,
-    "n_menos": 2
+    "n_mais": 5,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4782,7 +4780,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
     "Investimento em ouro: quanto estou a ganhar em agosto?"
    ],
-   "verificado": "2026-12-11T11:00:46.947725+00:00",
+   "verificado": "2026-12-11T12:00:44.807684+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
