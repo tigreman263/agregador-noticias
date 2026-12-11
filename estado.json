@@ -578,33 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-06T11:30:45.333464+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T12:30:44.489519+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T12:30:44.489519+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-06T13:30:47.185647+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1475,50 +1448,36 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T13:00:46.381766+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T13:00:46.381766+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T13:00:46.381766+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T12:45:51.315272+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T13:45:46.681741+00:00",
    "pesquisas": [
@@ -3344,12 +3303,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T13:00:46.381766+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T12:00:44.807684+00:00",
-  "contaspoupanca.pt": "2026-12-11T12:00:44.807684+00:00",
-  "centralpress.pt": "2026-12-11T12:00:44.807684+00:00"
+  "cm-serta.pt": "2026-12-11T13:00:46.381766+00:00",
+  "contaspoupanca.pt": "2026-12-11T13:00:46.381766+00:00",
+  "centralpress.pt": "2026-12-11T13:00:46.381766+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3358,8 +3360,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T12:00:44.807684+00:00",
-  "Apoio fundo ambiental": "2026-12-11T12:00:44.807684+00:00"
+  "Sertã": "2026-12-11T13:00:46.381766+00:00",
+  "Apoio fundo ambiental": "2026-12-11T13:00:46.381766+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4022,23 +4024,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T12:00:44.807684+00:00",
+   "verificado": "2026-12-11T13:00:46.381766+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T10:00:48.901511+00:00",
+   "mudou": "2026-12-11T13:00:46.381766+00:00",
    "mudanca": {
     "mais": [
-     "Mandato 2025/2029 EDITAL N.º32/2026",
-     "EDITAL N.º 81/2026",
-     "Visita guiada à Vila de Pedrógão Pequeno"
+     "EDITAL N.º 68 / 2026"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4095,7 +4096,6 @@
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4129,9 +4129,9 @@
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
     "clds 5g",
+    "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
-    "Untitled",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
@@ -4242,24 +4242,29 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "PENAMACOR: Homem furtou e invadiu propriedade",
+    "Última hora",
     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
     "Última hora",
     "SERTÃ: Desconhecidos furtam cabo de cobre",
     "Última hora",
     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
     "Última hora",
-    "REGIÃO: Autarquias travam prospeção mineira no centro",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PENAMACOR: Homem furtou e invadiu propriedade",
+    "Penamacor",
+    "Região",
+    "11-12-2026",
+    "Última hora",
+    "GNR constitui arguido homem de 50 anos",
     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
     "Pampilhosa da Serra",
     "Região",
     "11-12-2026",
     "Última hora",
-    "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação",
     "SERTÃ: Desconhecidos furtam cabo de cobre",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4288,7 +4293,6 @@
     "Médio Tejo",
     "Região",
     "10-12-2026",
-    "Última hora",
     "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day",
     "Sertã",
     "Beira Baixa",
@@ -4318,10 +4322,6 @@
     "Beira Baixa",
     "Desporto",
     "09-12-2026",
-    "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
-    "Penamacor",
-    "Beira Baixa",
-    "09-12-2026",
     "1",
     "2",
     "3",
@@ -4335,32 +4335,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T12:00:44.807684+00:00",
+   "verificado": "2026-12-11T13:00:46.381766+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T12:00:44.807684+00:00",
+   "mudou": "2026-12-11T13:00:46.381766+00:00",
    "mudanca": {
     "mais": [
-     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
-     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
-     "Pampilhosa da Serra",
+     "PENAMACOR: Homem furtou e invadiu propriedade",
+     "PENAMACOR: Homem furtou e invadiu propriedade",
      "Região",
-     "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação"
+     "GNR constitui arguido homem de 50 anos"
     ],
     "menos": [
-     "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
-     "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
-     "CERNACHE DO BONJARDIM: Natan já não é treinador do Sernache",
+     "REGIÃO: Autarquias travam prospeção mineira no centro",
+     "Certame decorre até dia 22 e aposta na tradição sem Pai Natal. Abertura contou com a presença da Secretária de Estado da Habitação",
      "PENAMACOR: Espólio de Bertino Cordeiro inspira nova exposição dedicada a Mozart",
-     "Numa extensão de 450 metros",
-     "MAÇÃO: De “Aldeia” a “Vila”, Natal está a crescer no concelho",
-     "Mação",
-     "Médio Tejo"
+     "Beira Baixa"
     ],
-    "n_mais": 5,
-    "n_menos": 8
+    "n_mais": 4,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4691,7 +4686,6 @@
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
-    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Simulador de apoio para os carros elétricos",
     "PPR",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
@@ -4724,6 +4718,7 @@
     "Subscrever Newsletter",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4780,16 +4775,16 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
     "Investimento em ouro: quanto estou a ganhar em agosto?"
    ],
-   "verificado": "2026-12-11T12:00:44.807684+00:00",
+   "verificado": "2026-12-11T13:00:46.381766+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-11T11:00:46.947725+00:00",
+   "mudou": "2026-12-11T13:00:46.381766+00:00",
    "mudanca": {
     "mais": [
-     "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
+     "Combustível mais barato hoje: veja onde abastecer no seu concelho"
     ],
     "menos": [],
     "n_mais": 1,
