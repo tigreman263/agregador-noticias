@@ -578,24 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-06T09:30:46.524784+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T10:30:43.475890+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-06T10:30:43.475890+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1475,49 +1457,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T11:00:46.947725+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T11:00:46.947725+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T10:45:54.548708+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T11:45:44.240453+00:00",
    "pesquisas": [
@@ -3342,12 +3302,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T11:00:46.947725+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T10:00:48.901511+00:00",
-  "contaspoupanca.pt": "2026-12-11T10:00:48.901511+00:00",
-  "centralpress.pt": "2026-12-11T10:00:48.901511+00:00"
+  "cm-serta.pt": "2026-12-11T11:00:46.947725+00:00",
+  "contaspoupanca.pt": "2026-12-11T11:00:46.947725+00:00",
+  "centralpress.pt": "2026-12-11T11:00:46.947725+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3356,8 +3356,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T10:00:48.901511+00:00",
-  "Apoio fundo ambiental": "2026-12-11T10:00:48.901511+00:00"
+  "Sertã": "2026-12-11T11:00:46.947725+00:00",
+  "Apoio fundo ambiental": "2026-12-11T11:00:46.947725+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4020,7 +4020,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T10:00:48.901511+00:00",
+   "verificado": "2026-12-11T11:00:46.947725+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4240,6 +4240,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Desconhecidos furtam cabo de cobre",
+    "Última hora",
     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
     "Última hora",
     "REGIÃO: Autarquias travam prospeção mineira no centro",
@@ -4256,13 +4258,19 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Desconhecidos furtam cabo de cobre",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "11-12-2026",
+    "Última hora",
+    "Numa extensão de 450 metros",
     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
     "Sertã",
     "Cernache do Bonjardim",
     "Beira Baixa",
     "10-12-2026",
     "Última hora",
-    "Há atividades diversas até dia 9 de janeiro de 2027",
     "PAMPILHOSA DA SERRA: Exposições celebram a cultura, a memória e a identidade coletiva",
     "Pampilhosa da Serra",
     "Região",
@@ -4321,10 +4329,6 @@
     "Mação",
     "Médio Tejo",
     "09-12-2026",
-    "SERTÃ: Instalação de fibra ótica provoca corte de estradas",
-    "Sertã",
-    "Beira Baixa",
-    "08-12-2026",
     "1",
     "2",
     "3",
@@ -4338,21 +4342,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T10:00:48.901511+00:00",
+   "verificado": "2026-12-11T11:00:46.947725+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T07:00:47.091581+00:00",
+   "mudou": "2026-12-11T11:00:46.947725+00:00",
    "mudanca": {
     "mais": [
-     "sexta-feira, 11 dezembro 2026"
+     "SERTÃ: Desconhecidos furtam cabo de cobre",
+     "Última hora",
+     "SERTÃ: Desconhecidos furtam cabo de cobre",
+     "Cernache do Bonjardim",
+     "Última hora",
+     "Numa extensão de 450 metros"
     ],
     "menos": [
-     "quinta-feira, 10 dezembro 2026"
+     "Há atividades diversas até dia 9 de janeiro de 2027",
+     "SERTÃ: Instalação de fibra ótica provoca corte de estradas"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 6,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4673,6 +4683,7 @@
    "linhas_google": [
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Contas-Poupança | Dê um aumento a si próprio",
+    "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "ATUALIZAÇÃO: Comprar casa em leilão: vai ter 30 dias para pagar e o preço mínimo pode descer até 65%",
     "Fed sobe juros para 4,25%: o que muda para a prestação da casa e para os seus investimentos",
@@ -4769,19 +4780,18 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026",
-    "Investimento em ouro: quanto estou a ganhar em agosto?",
-    "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\""
+    "Investimento em ouro: quanto estou a ganhar em agosto?"
    ],
-   "verificado": "2026-12-11T10:00:48.901511+00:00",
+   "verificado": "2026-12-11T11:00:46.947725+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-11T09:00:43.777889+00:00",
+   "mudou": "2026-12-11T11:00:46.947725+00:00",
    "mudanca": {
     "mais": [
-     "Fed sobe juros para 4,25%: o que muda para a prestação da casa e para os seus investimentos"
+     "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
     ],
     "menos": [],
     "n_mais": 1,
