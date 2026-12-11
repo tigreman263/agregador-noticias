@@ -578,24 +578,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-07T07:30:52.502274+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T09:30:47.109907+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-07T10:30:47.510843+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1475,49 +1457,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T19:01:01.051701+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T19:01:01.051701+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T18:45:50.043876+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T19:45:45.785652+00:00",
    "pesquisas": [
@@ -3347,12 +3307,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T19:01:01.051701+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T18:00:49.604513+00:00",
-  "contaspoupanca.pt": "2026-12-11T18:00:49.604513+00:00",
-  "centralpress.pt": "2026-12-11T18:00:49.604513+00:00"
+  "cm-serta.pt": "2026-12-11T19:01:01.051701+00:00",
+  "contaspoupanca.pt": "2026-12-11T19:01:01.051701+00:00",
+  "centralpress.pt": "2026-12-11T19:01:01.051701+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3361,8 @@
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T18:00:49.604513+00:00",
-  "Apoio fundo ambiental": "2026-12-11T18:00:49.604513+00:00"
+  "Sertã": "2026-12-11T19:01:01.051701+00:00",
+  "Apoio fundo ambiental": "2026-12-11T19:01:01.051701+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,15 +4025,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T18:00:49.604513+00:00",
+   "verificado": "2026-12-11T19:01:01.051701+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T18:00:49.604513+00:00",
+   "mudou": "2026-12-11T19:01:01.051701+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N"
+     "EDITAL N.º 79 / 2026"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4122,7 +4122,6 @@
     "EDITAL N",
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "Visita guiada à Vila de Pedrógão Pequeno",
-    "EDITAL N.º10/2026",
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
@@ -4133,6 +4132,7 @@
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
+    "EDITAL N.º 79 / 2026",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
@@ -4243,6 +4243,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "CERNACHE DO BONJARDIM: Prevenção da Gripe Aviária chega à União de freguesias",
+    "Última hora",
     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
     "Última hora",
     "PENAMACOR: Homem furtou e invadiu propriedade",
@@ -4259,12 +4261,22 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "VILA DE REI: Freguesias abrangidas por zona de vigilância",
+    "Beira Baixa",
+    "Vila de Rei",
+    "11-12-2026",
+    "Fundada e Vila de Rei",
+    "CERNACHE DO BONJARDIM: Prevenção da Gripe Aviária chega à União de freguesias",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "11-12-2026",
+    "Última hora",
     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
     "Nacional",
     "Região",
     "11-12-2026",
     "Última hora",
-    "O gasóleo desce 8 cêntimos e a gasolina 1.5",
     "PENAMACOR: Homem furtou e invadiu propriedade",
     "Penamacor",
     "Região",
@@ -4316,16 +4328,6 @@
     "Pedrógão Grande",
     "Região",
     "10-12-2026",
-    "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
-    "Ferreira do Zêzere",
-    "Médio Tejo",
-    "10-12-2026",
-    "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
-    "Notícias",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "09-12-2026",
     "1",
     "2",
     "3",
@@ -4339,21 +4341,32 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T18:00:49.604513+00:00",
+   "verificado": "2026-12-11T19:01:01.051701+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-11T18:00:49.604513+00:00",
+   "mudou": "2026-12-11T19:01:01.051701+00:00",
    "mudanca": {
     "mais": [
-     "O gasóleo desce 8 cêntimos e a gasolina 1.5"
+     "CERNACHE DO BONJARDIM: Prevenção da Gripe Aviária chega à União de freguesias",
+     "Última hora",
+     "VILA DE REI: Freguesias abrangidas por zona de vigilância",
+     "Vila de Rei",
+     "Fundada e Vila de Rei",
+     "CERNACHE DO BONJARDIM: Prevenção da Gripe Aviária chega à União de freguesias",
+     "Última hora"
     ],
     "menos": [
-     "O gasóleo desde 8 cêntimos e a gasolina 1.5"
+     "O gasóleo desce 8 cêntimos e a gasolina 1.5",
+     "FERREIRA DO ZÊZERE: Foco de gripe aviária detetada no concelho",
+     "Ferreira do Zêzere",
+     "Médio Tejo",
+     "CERNACHE DO BONJARDIM: Stand de automóveis faz oferta aos bombeiros",
+     "Notícias"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 7,
+    "n_menos": 6
    },
    "via": "site",
    "erro_site": "",
@@ -4773,7 +4786,7 @@
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em abril de 2026"
    ],
-   "verificado": "2026-12-11T18:00:49.604513+00:00",
+   "verificado": "2026-12-11T19:01:01.051701+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
