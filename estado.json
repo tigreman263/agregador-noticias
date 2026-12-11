@@ -17,7 +17,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-10",
+ "ultimo_resumo": "2026-12-11",
  "sugeridas": {
   "avozdoalgarve.pt": {
    "dominio": "avozdoalgarve.pt",
@@ -616,15 +616,6 @@
  },
  "ultima_descoberta": "2026-12-10",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-06T07:30:43.665881+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-06T07:30:43.665881+00:00",
@@ -1515,50 +1506,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-11T08:00:43.270181+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-09T07:45:54.865937+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-09T08:45:53.866531+00:00",
    "pesquisas": [
@@ -3385,22 +3344,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-11T08:00:43.270181+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-11T07:00:47.091581+00:00",
-  "contaspoupanca.pt": "2026-12-11T07:00:47.091581+00:00",
-  "centralpress.pt": "2026-12-11T07:00:47.091581+00:00"
+  "cm-serta.pt": "2026-12-11T08:00:43.270181+00:00",
+  "contaspoupanca.pt": "2026-12-11T08:00:43.270181+00:00",
+  "centralpress.pt": "2026-12-11T08:00:43.270181+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-10T07:45:43.434402+00:00",
-  "contaspoupanca.pt": "2026-12-10T07:45:43.434402+00:00",
+  "cm-serta.pt": "2026-12-11T08:00:43.085320+00:00",
+  "contaspoupanca.pt": "2026-12-11T08:00:43.085320+00:00",
   "centralpress.pt": "2026-12-10T21:00:46.810779+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-11T07:00:47.091581+00:00",
-  "Apoio fundo ambiental": "2026-12-11T07:00:47.091581+00:00"
+  "Sertã": "2026-12-11T08:00:43.270181+00:00",
+  "Apoio fundo ambiental": "2026-12-11T08:00:43.270181+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4063,33 +4062,28 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-11T07:00:47.091581+00:00",
+   "verificado": "2026-12-11T08:00:43.270181+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-11T07:00:47.091581+00:00",
+   "mudou": "2026-12-11T08:00:43.270181+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Bem-vindo à Rede de Bibliotecas da Sertã",
-     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-     "Untitled",
-     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-     "Ação Social e Transporte Escolar Pedidos Online",
-     "EDITAL N.º 68 / 2026",
-     "Untitled"
+     "Atendimento e apoio técnico a empresas e empreendedores",
+     "EDITAL N.º 81/2026",
+     "EDITAL N.º 79 / 2026",
+     "Horários"
     ],
     "menos": [],
-    "n_mais": 8,
+    "n_mais": 4,
     "n_menos": 0
    },
    "linhas_google": [
     "Untitled",
-    "Untitled",
-    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Serviços Online",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4110,7 +4104,6 @@
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
     "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
@@ -4141,7 +4134,6 @@
     "Projetos Cofinanciados",
     "Untitled",
     "Untitled",
-    "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
@@ -4157,6 +4149,7 @@
     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
+    "EDITAL N.º 81/2026",
     "História e Caracterização",
     "Tarifas",
     "Notícias",
@@ -4178,13 +4171,15 @@
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
+    "EDITAL N.º 79 / 2026",
     "Untitled",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
     "Untitled",
     "Vespas",
     "Sertã celebra o 25 de Abril com música, tradição e memória",
-    "EDITAL N"
+    "EDITAL N",
+    "Horários"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4386,7 +4381,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-11T07:00:47.091581+00:00",
+   "verificado": "2026-12-11T08:00:43.270181+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4744,10 +4739,10 @@
     "Política de Privacidade",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
-    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
+    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Contas Poupança 16 Setembro",
@@ -4820,7 +4815,7 @@
     "Vamos a contas: \"Devo esperar por uma queda da bolsa para começar a investir?\"",
     "Entrevista: O seu PPR dá-lhe lucro ou prejuízo? Emília Vieira, da Casa de Investimentos, explica como pode confirmar"
    ],
-   "verificado": "2026-12-11T07:00:47.091581+00:00",
+   "verificado": "2026-12-11T08:00:43.270181+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
