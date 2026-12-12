@@ -278,7 +278,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-12T19:00:47.035734+00:00"
+   "ultima": "2026-12-12T20:00:43.689268+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -1465,48 +1465,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-10T20:00:47.907314+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-10T21:00:47.044964+00:00",
    "pesquisas": [
@@ -3350,12 +3308,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-12T20:00:43.689268+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-12T19:00:47.035734+00:00",
-  "contaspoupanca.pt": "2026-12-12T19:00:47.035734+00:00",
-  "centralpress.pt": "2026-12-12T19:00:47.035734+00:00"
+  "cm-serta.pt": "2026-12-12T20:00:43.689268+00:00",
+  "contaspoupanca.pt": "2026-12-12T20:00:43.689268+00:00",
+  "centralpress.pt": "2026-12-12T20:00:43.689268+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3364,8 +3362,8 @@
   "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-12T19:00:47.035734+00:00",
-  "Apoio fundo ambiental": "2026-12-12T19:00:47.035734+00:00"
+  "Sertã": "2026-12-12T20:00:43.689268+00:00",
+  "Apoio fundo ambiental": "2026-12-12T20:00:43.689268+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4028,9 +4026,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-12T19:00:47.035734+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-12T20:00:43.689268+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-12T18:00:56.778370+00:00",
@@ -4332,7 +4330,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-12T19:00:47.035734+00:00",
+   "verificado": "2026-12-12T20:00:43.689268+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4775,7 +4773,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-12T19:00:47.035734+00:00",
+   "verificado": "2026-12-12T20:00:43.689268+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
