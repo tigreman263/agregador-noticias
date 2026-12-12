@@ -243,18 +243,6 @@
    "exemplo": "Vale Eficiência: família elegíveis que tinham ficado de fora contactadas para confirmar interesse",
    "ultima": "2026-11-28T09:15:46.876495+00:00"
   },
-  "deco.proteste.pt": {
-   "nome": "DECO PROteste",
-   "site": "https://www.deco.proteste.pt",
-   "ids": [
-    "020c80fa520425b4"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Vale Eficiência: 28 mil consumidores elegíveis vão receber apoio a partir de janeiro de 2027",
-   "ultima": "2026-11-12T09:01:03.125620+00:00"
-  },
   "avozdoalgarve.pt": {
    "nome": "A voz do Algarve",
    "site": "https://www.avozdoalgarve.pt",
@@ -267,18 +255,6 @@
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
    "ultima": "2026-11-28T14:15:45.206047+00:00"
-  },
-  "radiohorizonte.com": {
-   "nome": "Rádio Horizonte Algarve",
-   "site": "https://radiohorizonte.com",
-   "ids": [
-    "199d6050e4093dd8"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Ministra do Ambiente presidiu a ato de assinatura de financiamento do ciclo urbano da água através do Fundo Ambiental",
-   "ultima": "2026-11-12T09:01:03.125620+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -575,15 +551,6 @@
  },
  "ultima_descoberta": "2026-12-12",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T15:30:46.678906+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-07T15:30:46.678906+00:00",
@@ -1474,51 +1441,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-12T10:00:44.820328+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-10T09:45:49.105438+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-10T10:45:45.786847+00:00",
    "pesquisas": [
@@ -3350,12 +3284,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-12T10:00:44.820328+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-12T09:00:45.974362+00:00",
-  "contaspoupanca.pt": "2026-12-12T09:00:45.974362+00:00",
-  "centralpress.pt": "2026-12-12T09:00:45.974362+00:00"
+  "cm-serta.pt": "2026-12-12T10:00:44.820328+00:00",
+  "contaspoupanca.pt": "2026-12-12T10:00:44.820328+00:00",
+  "centralpress.pt": "2026-12-12T10:00:44.820328+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3364,8 +3340,8 @@
   "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-12T09:00:45.974362+00:00",
-  "Apoio fundo ambiental": "2026-12-12T09:00:45.974362+00:00"
+  "Sertã": "2026-12-12T10:00:44.820328+00:00",
+  "Apoio fundo ambiental": "2026-12-12T10:00:44.820328+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4028,9 +4004,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-12T09:00:45.974362+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-12T10:00:44.820328+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-12T07:00:48.437227+00:00",
@@ -4347,7 +4323,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-12T09:00:45.974362+00:00",
+   "verificado": "2026-12-12T10:00:44.820328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4660,7 +4636,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-11T10:00:48.901511+00:00",
+   "verificado": "2026-12-12T10:00:44.820328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4681,7 +4657,7 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
-    "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
     "Vamos a contas: \"Sou eu que trato dos investimentos. Se me acontecer alguma coisa, como é que a minha mulher vai saber o que fazer?\"",
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
@@ -4725,8 +4701,8 @@
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Combustível mais barato hoje: veja onde abastecer no seu concelho",
-    "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
+    "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
@@ -4771,6 +4747,7 @@
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
+    "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
     "Quer fazer um Workshop gratuito de finanças pessoais? (Inscrições abertas 2026)",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (14 agosto de 2026)",
@@ -4778,22 +4755,22 @@
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
-    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-12T09:00:45.974362+00:00",
+   "verificado": "2026-12-12T10:00:44.820328+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-12T09:00:45.974362+00:00",
+   "mudou": "2026-12-12T10:00:44.820328+00:00",
    "mudanca": {
     "mais": [
-     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
+     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
