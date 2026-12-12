@@ -16,7 +16,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-11",
+ "ultimo_resumo": "2026-12-12",
  "sugeridas": {
   "avozdoalgarve.pt": {
    "dominio": "avozdoalgarve.pt",
@@ -575,15 +575,6 @@
  },
  "ultima_descoberta": "2026-12-11",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T14:30:45.579674+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-07T15:30:46.678906+00:00",
@@ -1474,51 +1465,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-12T08:00:47.536370+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-10T07:45:43.647987+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-10T08:45:52.601053+00:00",
    "pesquisas": [
@@ -3347,22 +3305,65 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-12T08:00:47.536370+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 459,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-12T07:00:48.437227+00:00",
-  "contaspoupanca.pt": "2026-12-12T07:00:48.437227+00:00",
-  "centralpress.pt": "2026-12-12T07:00:48.437227+00:00"
+  "cm-serta.pt": "2026-12-12T08:00:47.536370+00:00",
+  "contaspoupanca.pt": "2026-12-12T08:00:47.536370+00:00",
+  "centralpress.pt": "2026-12-12T08:00:47.536370+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-11T08:00:43.085320+00:00",
-  "contaspoupanca.pt": "2026-12-11T08:00:43.085320+00:00",
+  "cm-serta.pt": "2026-12-12T08:00:47.258856+00:00",
+  "contaspoupanca.pt": "2026-12-12T08:00:47.258856+00:00",
   "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-12T07:00:48.437227+00:00",
-  "Apoio fundo ambiental": "2026-12-12T07:00:48.437227+00:00"
+  "Sertã": "2026-12-12T08:00:47.536370+00:00",
+  "Apoio fundo ambiental": "2026-12-12T08:00:47.536370+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,7 +4026,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-12T07:00:48.437227+00:00",
+   "verificado": "2026-12-12T08:00:47.536370+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4344,7 +4345,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-12T07:00:48.437227+00:00",
+   "verificado": "2026-12-12T08:00:47.536370+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4689,7 +4690,6 @@
     "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
-    "Simulador de combustíveis: saiba quanto vai gastar a mais ou a menos esta semana",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "PPR",
@@ -4776,23 +4776,22 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
+    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-12T07:00:48.437227+00:00",
+   "verificado": "2026-12-12T08:00:47.536370+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-12T07:00:48.437227+00:00",
+   "mudou": "2026-12-12T08:00:47.536370+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: \"Sou eu que trato dos investimentos. Se me acontecer alguma coisa, como é que a minha mulher vai saber o que fazer?\"",
-     "Comprei um carro elétrico: as contas, os receios e as surpresas",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026"
+     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
