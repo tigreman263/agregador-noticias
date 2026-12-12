@@ -1454,46 +1454,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-10T10:45:45.786847+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-10T11:45:45.189933+00:00",
    "pesquisas": [
     {
@@ -3326,12 +3286,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-12T11:00:44.638589+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-12T10:00:44.820328+00:00",
-  "contaspoupanca.pt": "2026-12-12T10:00:44.820328+00:00",
-  "centralpress.pt": "2026-12-12T10:00:44.820328+00:00"
+  "cm-serta.pt": "2026-12-12T11:00:44.638589+00:00",
+  "contaspoupanca.pt": "2026-12-12T11:00:44.638589+00:00",
+  "centralpress.pt": "2026-12-12T11:00:44.638589+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3340,8 +3342,8 @@
   "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-12T10:00:44.820328+00:00",
-  "Apoio fundo ambiental": "2026-12-12T10:00:44.820328+00:00"
+  "Sertã": "2026-12-12T11:00:44.638589+00:00",
+  "Apoio fundo ambiental": "2026-12-12T11:00:44.638589+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4004,8 +4006,8 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-12T10:00:44.820328+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-12T11:00:44.638589+00:00",
+   "falhas": 2,
    "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
@@ -4323,7 +4325,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-12T10:00:44.820328+00:00",
+   "verificado": "2026-12-12T11:00:44.638589+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4658,13 +4660,13 @@
    "linhas_google": [
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
-    "Vamos a contas: \"Sou eu que trato dos investimentos. Se me acontecer alguma coisa, como é que a minha mulher vai saber o que fazer?\"",
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
+    "Vamos a contas: \"Sou eu que trato dos investimentos. Se me acontecer alguma coisa, como é que a minha mulher vai saber o que fazer?\"",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em dezembro?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Combustíveis",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Preço das casas duplicou em 62 concelhos em cinco anos. Veja o seu",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
     "Simuladores",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4757,7 +4759,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-12T10:00:44.820328+00:00",
+   "verificado": "2026-12-12T11:00:44.638589+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
