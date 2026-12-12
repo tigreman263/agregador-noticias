@@ -278,7 +278,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-12T21:00:48.317893+00:00"
+   "ultima": "2026-12-12T22:00:44.756216+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -563,24 +563,6 @@
  },
  "ultima_descoberta": "2026-12-12",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T18:30:46.932594+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-07T21:46:00.465256+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-07T21:46:00.465256+00:00",
@@ -1462,50 +1444,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-12T22:00:44.756216+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-12T22:00:44.756216+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-10T22:00:51.715500+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-10T23:00:51.627882+00:00",
    "pesquisas": [
@@ -3347,22 +3306,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-12T22:00:44.756216+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-12T21:00:48.317893+00:00",
-  "contaspoupanca.pt": "2026-12-12T21:00:48.317893+00:00",
-  "centralpress.pt": "2026-12-12T21:00:48.317893+00:00"
+  "cm-serta.pt": "2026-12-12T22:00:44.756216+00:00",
+  "contaspoupanca.pt": "2026-12-12T22:00:44.756216+00:00",
+  "centralpress.pt": "2026-12-12T22:00:44.756216+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-12T08:00:47.258856+00:00",
   "contaspoupanca.pt": "2026-12-12T08:00:47.258856+00:00",
-  "centralpress.pt": "2026-12-11T21:00:49.195707+00:00"
+  "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-12T21:00:48.317893+00:00",
-  "Apoio fundo ambiental": "2026-12-12T21:00:48.317893+00:00"
+  "Sertã": "2026-12-12T22:00:44.756216+00:00",
+  "Apoio fundo ambiental": "2026-12-12T22:00:44.756216+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,15 +4024,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-12T21:00:48.317893+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-12T22:00:44.756216+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-12T18:00:56.778370+00:00",
+   "mudou": "2026-12-12T22:00:44.756216+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º74/ 2026"
+     "Quintais nas Praças do Pinhal-Festas e Feiras"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4056,6 +4055,7 @@
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
     "Procedimentos Concursais",
+    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4138,8 +4138,7 @@
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
     "Untitled",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Vespas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4243,6 +4242,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
+    "Última hora",
     "SERTÃ: Futuro da residência de estudantes em análise",
     "Última hora",
     "SERTÃ: \"IAmaginar Sertã\" com foco na sustentabilidade e no património",
@@ -4253,12 +4254,18 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
+    "Sertã",
+    "Beira Baixa",
+    "Saúde",
+    "12-12-2026",
+    "Última hora",
+    "Não há serviço desde as 08:00 e o período noturno também não tem escala assegurada",
     "SERTÃ: Futuro da residência de estudantes em análise",
     "Sertã",
     "Beira Baixa",
     "12-12-2026",
     "Última hora",
-    "Após conclusão das obras na EBPALF, edifício poderá servir várias funções",
     "SERTÃ: \"IAmaginar Sertã\" com foco na sustentabilidade e no património",
     "Sertã",
     "Beira Baixa",
@@ -4308,14 +4315,6 @@
     "Castanheira de Pera",
     "Região",
     "10-12-2026",
-    "REGIÃO: Autarquias travam prospeção mineira no centro",
-    "Vila de Rei",
-    "Ferreira do Zêzere",
-    "Figueiró dos Vinhos",
-    "Beira Baixa",
-    "Médio Tejo",
-    "Região",
-    "10-12-2026",
     "1",
     "2",
     "3",
@@ -4329,30 +4328,33 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-12T21:00:48.317893+00:00",
+   "verificado": "2026-12-12T22:00:44.756216+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-12T18:00:56.778370+00:00",
+   "mudou": "2026-12-12T22:00:44.756216+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Futuro da residência de estudantes em análise",
-     "SERTÃ: Futuro da residência de estudantes em análise",
-     "Após conclusão das obras na EBPALF, edifício poderá servir várias funções"
+     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
+     "Última hora",
+     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
+     "Sertã",
+     "Saúde",
+     "Última hora",
+     "Não há serviço desde as 08:00 e o período noturno também não tem escala assegurada"
     ],
     "menos": [
-     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
-     "PENAMACOR: Homem furtou e invadiu propriedade",
-     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
-     "SERTÃ: Desconhecidos furtam cabo de cobre",
-     "CERNACHE DO BONJARDIM: Agenda de Natal anima união de freguesias",
-     "Concurso premiou propostas que privilegiam a qualidade de vida e a tradição em detrimento de um futuro meramente tecnológico",
-     "SERTÃ: Ginásio Municipal assinala 14 anos com Open Day"
+     "Após conclusão das obras na EBPALF, edifício poderá servir várias funções",
+     "REGIÃO: Autarquias travam prospeção mineira no centro",
+     "Vila de Rei",
+     "Ferreira do Zêzere",
+     "Figueiró dos Vinhos",
+     "Médio Tejo",
+     "Região"
     ],
-    "n_mais": 3,
-    "n_menos": 8
+    "n_mais": 7,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4772,7 +4774,7 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-12T21:00:48.317893+00:00",
+   "verificado": "2026-12-12T22:00:44.756216+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
