@@ -14,33 +14,9 @@
   "f554791e3bf44c2d": "2026-12-06T16:30:45.610400+00:00",
   "49c1a626639d9560": "2026-12-12T17:00:45.086209+00:00"
  },
- "resumo": [
-  {
-   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVRvV2tRUFlmQ0dlNmlPamFfQndBNlZ2YmJ6cjZoUndsZHdyYWN0UkFuRVkxWVl3Nk1DSkV0a1VQNHJpX1VJN0p3Wi1HTzlnbGFodjgxdWt0M0NBeFkwazFlamNGSFBKOVNrVlNPVDY0SmI3blJkaHJybHMwZFk2M2RWQVNYVFRMVUJJam05ZW00Ulp6aXJ3UUVxT2NnNEtyOUQ0TXZMT1BscDBGZkE?oc=5",
-   "dominio": "avozdoalgarve.pt",
-   "fonte": "A voz do Algarve",
-   "confiavel": false,
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Vale Eficiência"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-12T15:07:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "49c1a626639d9560"
-   ],
-   "ts": "2026-12-12T17:00:45.086209+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-12",
+ "ultimo_resumo": "2026-12-13",
  "sugeridas": {
   "avozdoalgarve.pt": {
    "dominio": "avozdoalgarve.pt",
@@ -278,7 +254,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T07:00:52.193734+00:00"
+   "ultima": "2026-12-13T08:00:45.248463+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -563,24 +539,6 @@
  },
  "ultima_descoberta": "2026-12-12",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T07:45:46.171864+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T07:45:46.171864+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-08T08:45:44.819477+00:00",
@@ -1462,49 +1420,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T08:00:45.248463+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-13T08:00:45.248463+00:00",
+   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVRvV2tRUFlmQ0dlNmlPamFfQndBNlZ2YmJ6cjZoUndsZHdyYWN0UkFuRVkxWVl3Nk1DSkV0a1VQNHJpX1VJN0p3Wi1HTzlnbGFodjgxdWt0M0NBeFkwazFlamNGSFBKOVNrVlNPVDY0SmI3blJkaHJybHMwZFk2M2RWQVNYVFRMVUJJam05ZW00Ulp6aXJ3UUVxT2NnNEtyOUQ0TXZMT1BscDBGZkE?oc=5",
+   "fonte": "A voz do Algarve",
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T08:00:43.270181+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T09:00:43.777889+00:00",
    "pesquisas": [
@@ -3344,12 +3280,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T08:00:45.248463+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 550,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 550,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 1,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T07:00:52.193734+00:00",
-  "contaspoupanca.pt": "2026-12-13T07:00:52.193734+00:00",
-  "centralpress.pt": "2026-12-13T07:00:52.193734+00:00"
+  "cm-serta.pt": "2026-12-13T08:00:45.248463+00:00",
+  "contaspoupanca.pt": "2026-12-13T08:00:45.248463+00:00",
+  "centralpress.pt": "2026-12-13T08:00:45.248463+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3358,8 +3337,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T07:00:52.193734+00:00",
-  "Apoio fundo ambiental": "2026-12-13T07:00:52.193734+00:00"
+  "Sertã": "2026-12-13T08:00:45.248463+00:00",
+  "Apoio fundo ambiental": "2026-12-13T08:00:45.248463+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4022,22 +4001,21 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T07:00:52.193734+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-13T08:00:45.248463+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-12T22:00:44.756216+00:00",
+   "mudou": "2026-12-13T08:00:45.248463+00:00",
    "mudanca": {
     "mais": [
-     "Quintais nas Praças do Pinhal-Festas e Feiras"
+     "D. Afonso Henriques : o conquistador"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4061,13 +4039,14 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
+    "D. Afonso Henriques : o conquistador",
     "Contactos",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
-    "EDITAL N.º78/2026",
     "Untitled",
     "Abastecimento de água",
     "Contactos Úteis",
@@ -4091,6 +4070,7 @@
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
@@ -4127,16 +4107,15 @@
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
+    "Untitled",
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "EDITAL N.º 79 / 2026",
     "Untitled",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
-    "Untitled",
-    "Vespas"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4326,7 +4305,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T07:00:52.193734+00:00",
+   "verificado": "2026-12-13T08:00:45.248463+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4760,9 +4739,9 @@
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
    ],
-   "verificado": "2026-12-13T07:00:52.193734+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-13T08:00:45.248463+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
