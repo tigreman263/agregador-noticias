@@ -245,7 +245,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T16:46:08.871181+00:00"
+   "ultima": "2026-12-13T17:46:24.289201+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -518,15 +518,6 @@
  },
  "ultima_descoberta": "2026-12-13",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T16:47:07.199013+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-08T17:45:47.369385+00:00",
@@ -1417,51 +1408,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T17:46:24.289201+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T18:00:49.604513+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 563,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 663,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T19:01:01.051701+00:00",
    "pesquisas": [
@@ -3297,12 +3255,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T17:46:24.289201+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T16:46:08.871181+00:00",
-  "contaspoupanca.pt": "2026-12-13T16:46:08.871181+00:00",
-  "centralpress.pt": "2026-12-13T16:46:08.871181+00:00"
+  "cm-serta.pt": "2026-12-13T17:46:24.289201+00:00",
+  "contaspoupanca.pt": "2026-12-13T17:46:24.289201+00:00",
+  "centralpress.pt": "2026-12-13T17:46:24.289201+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3311,8 +3310,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T16:46:08.871181+00:00",
-  "Apoio fundo ambiental": "2026-12-13T16:46:08.871181+00:00"
+  "Sertã": "2026-12-13T17:46:24.289201+00:00",
+  "Apoio fundo ambiental": "2026-12-13T17:46:24.289201+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3975,7 +3974,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T16:46:08.871181+00:00",
+   "verificado": "2026-12-13T17:46:24.289201+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4215,6 +4214,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "Sertã: Incêndio numa habitação em Verdelhos faz três desalojados",
+    "Última hora",
     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
     "Última hora",
     "SERTÃ: Futuro da residência de estudantes em análise",
@@ -4227,13 +4228,19 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "Sertã: Incêndio numa habitação em Verdelhos faz três desalojados",
+    "Sertã",
+    "Beira Baixa",
+    "Região",
+    "13-12-2026",
+    "Última hora",
+    "Uma salamandra poderá ter estado na origem deste incêndio",
     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
     "Sertã",
     "Beira Baixa",
     "Saúde",
     "12-12-2026",
     "Última hora",
-    "Não há serviço desde as 08:00 e o período noturno também não tem escala assegurada",
     "SERTÃ: Futuro da residência de estudantes em análise",
     "Sertã",
     "Beira Baixa",
@@ -4284,10 +4291,6 @@
     "Pampilhosa da Serra",
     "Região",
     "10-12-2026",
-    "CASTANHEIRA DE PERA: Ceia de Natal Solidária tornou noite especial",
-    "Castanheira de Pera",
-    "Região",
-    "10-12-2026",
     "1",
     "2",
     "3",
@@ -4301,21 +4304,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T16:46:08.871181+00:00",
+   "verificado": "2026-12-13T17:46:24.289201+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-13T07:00:52.193734+00:00",
+   "mudou": "2026-12-13T17:46:24.289201+00:00",
    "mudanca": {
     "mais": [
-     "domingo, 13 dezembro 2026"
+     "Sertã: Incêndio numa habitação em Verdelhos faz três desalojados",
+     "Última hora",
+     "Sertã: Incêndio numa habitação em Verdelhos faz três desalojados",
+     "Sertã",
+     "Beira Baixa",
+     "Última hora",
+     "Uma salamandra poderá ter estado na origem deste incêndio"
     ],
     "menos": [
-     "sábado, 12 dezembro 2026"
+     "Não há serviço desde as 08:00 e o período noturno também não tem escala assegurada",
+     "CASTANHEIRA DE PERA: Ceia de Natal Solidária tornou noite especial",
+     "Castanheira de Pera"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 7,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4652,8 +4663,8 @@
     "Pedro Andersson",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Simulador de amortização crédito à habitação",
+    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "Política de Privacidade",
@@ -4669,7 +4680,6 @@
     "Simulador de IRS: Quanto devolve o seu município?",
     "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
@@ -4706,6 +4716,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
+    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
@@ -4735,7 +4746,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-13T16:46:08.871181+00:00",
+   "verificado": "2026-12-13T17:46:24.289201+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
