@@ -245,7 +245,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T18:45:44.970932+00:00"
+   "ultima": "2026-12-13T19:46:14.027674+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -1420,48 +1420,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T20:01:01.945638+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 839,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 839,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T21:00:49.537870+00:00",
    "pesquisas": [
@@ -3296,12 +3254,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T19:46:14.027674+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T18:45:44.970932+00:00",
-  "contaspoupanca.pt": "2026-12-13T18:45:44.970932+00:00",
-  "centralpress.pt": "2026-12-13T18:45:44.970932+00:00"
+  "cm-serta.pt": "2026-12-13T19:46:14.027674+00:00",
+  "contaspoupanca.pt": "2026-12-13T19:46:14.027674+00:00",
+  "centralpress.pt": "2026-12-13T19:46:14.027674+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3310,8 +3309,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T18:45:44.970932+00:00",
-  "Apoio fundo ambiental": "2026-12-13T18:45:44.970932+00:00"
+  "Sertã": "2026-12-13T19:46:14.027674+00:00",
+  "Apoio fundo ambiental": "2026-12-13T19:46:14.027674+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3974,7 +3973,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T18:45:44.970932+00:00",
+   "verificado": "2026-12-13T19:46:14.027674+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4090,8 +4089,8 @@
     "Untitled",
     "Desporto"
    ],
-   "via": "google",
-   "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   "via": "site",
+   "erro_site": ""
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
@@ -4282,7 +4281,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T18:45:44.970932+00:00",
+   "verificado": "2026-12-13T19:46:14.027674+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4632,13 +4631,13 @@
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
-    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "PPR",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "Pedro Andersson",
+    "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Subscrever Newsletter “Contas-poupança”",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
     "Simulador de amortização crédito à habitação",
@@ -4724,7 +4723,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-13T18:45:44.970932+00:00",
+   "verificado": "2026-12-13T19:46:14.027674+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
