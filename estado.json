@@ -518,15 +518,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-08T11:45:49.607682+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-08T12:45:43.980222+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1415,51 +1406,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T12:00:46.315544+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T12:00:44.807684+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T13:00:46.381766+00:00",
    "pesquisas": [
@@ -3297,12 +3255,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T12:00:46.315544+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 450,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T11:00:44.226153+00:00",
-  "contaspoupanca.pt": "2026-12-13T11:00:44.226153+00:00",
-  "centralpress.pt": "2026-12-13T11:00:44.226153+00:00"
+  "cm-serta.pt": "2026-12-13T12:00:46.315544+00:00",
+  "contaspoupanca.pt": "2026-12-13T12:00:46.315544+00:00",
+  "centralpress.pt": "2026-12-13T12:00:46.315544+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3311,8 +3312,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T11:00:44.226153+00:00",
-  "Apoio fundo ambiental": "2026-12-13T11:00:44.226153+00:00"
+  "Sertã": "2026-12-13T12:00:46.315544+00:00",
+  "Apoio fundo ambiental": "2026-12-13T12:00:46.315544+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3975,9 +3976,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T11:00:44.226153+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-13T12:00:46.315544+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-13T10:00:46.985317+00:00",
@@ -4279,7 +4280,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T11:00:44.226153+00:00",
+   "verificado": "2026-12-13T12:00:46.315544+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4620,7 +4621,6 @@
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de dezembro)",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
     "Eletricidade: Tinha 20% de desconto e acabou sem dar por isso. Veja a sua fatura",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
@@ -4635,7 +4635,6 @@
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "Política de Privacidade",
-    "O que é a liberdade financeira e como a posso alcançar?",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
@@ -4651,16 +4650,17 @@
     "IRS",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Subscrever Newsletter",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
+    "O que é a liberdade financeira e como a posso alcançar?",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Previstas grandes descidas dos combustíveis na semana que vem",
@@ -4689,7 +4689,6 @@
     "Tem o PPR errado? Compare todos os PPR em poucos minutos",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
@@ -4697,11 +4696,11 @@
     "IMI",
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
-    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Agosto 2026)",
@@ -4711,21 +4710,24 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
+    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
+    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?",
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
    ],
-   "verificado": "2026-12-13T11:00:44.226153+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-13T12:00:46.315544+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-13T09:00:48.168993+00:00",
+   "mudou": "2026-12-13T12:00:46.315544+00:00",
    "mudanca": {
     "mais": [
-     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em Julho de 2026",
+     "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
