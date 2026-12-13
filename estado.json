@@ -17,20 +17,7 @@
  "resumo": [],
  "adiados": [],
  "ultimo_resumo": "2026-12-13",
- "sugeridas": {
-  "avozdoalgarve.pt": {
-   "dominio": "avozdoalgarve.pt",
-   "nome": "A voz do Algarve",
-   "n": 2,
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "DECO informa sobre... Vale Eficiência",
-   "site": "https://www.avozdoalgarve.pt",
-   "feed": "https://www.avozdoalgarve.pt/feed/",
-   "em": "2026-11-29T09:15:55.963016+00:00"
-  }
- },
+ "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
   "noticiasaominuto.com",
@@ -44,7 +31,8 @@
   "vietnam.vn",
   "radionovaantena.com",
   "radioelvas.com",
-  "contaspoupanca.pt"
+  "contaspoupanca.pt",
+  "avozdoalgarve.pt"
  ],
  "dominios": {
   "sapo.pt": {
@@ -255,7 +243,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T09:00:48.168993+00:00"
+   "ultima": "2026-12-13T10:00:46.985317+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -269,18 +257,6 @@
    ],
    "exemplo": "Com máxima de 43°C, Floresta, no Sertão de PE, antecipa saída de estudantes das escolas",
    "ultima": "2026-11-15T09:30:58.335070+00:00"
-  },
-  "folhape.com.br": {
-   "nome": "Folha PE",
-   "site": "https://www.folhape.com.br",
-   "ids": [
-    "9ca4203682053f38"
-   ],
-   "pesquisas": [
-    "Sertã"
-   ],
-   "exemplo": "Sertão: com máxima prevista de 43ºC, Floresta reduz horário de escolas e creches",
-   "ultima": "2026-11-13T09:01:01.004976+00:00"
   },
   "idealista.pt": {
    "nome": "Idealista",
@@ -540,15 +516,6 @@
  },
  "ultima_descoberta": "2026-12-13",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T09:45:48.594255+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-08T11:45:49.607682+00:00",
@@ -1439,52 +1406,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T10:00:46.985317+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T10:00:48.901511+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T11:00:46.947725+00:00",
    "pesquisas": [
@@ -3321,12 +3254,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T10:00:46.985317+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 550,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T09:00:48.168993+00:00",
-  "contaspoupanca.pt": "2026-12-13T09:00:48.168993+00:00",
-  "centralpress.pt": "2026-12-13T09:00:48.168993+00:00"
+  "cm-serta.pt": "2026-12-13T10:00:46.985317+00:00",
+  "contaspoupanca.pt": "2026-12-13T10:00:46.985317+00:00",
+  "centralpress.pt": "2026-12-13T10:00:46.985317+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3335,8 +3310,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T09:00:48.168993+00:00",
-  "Apoio fundo ambiental": "2026-12-13T09:00:48.168993+00:00"
+  "Sertã": "2026-12-13T10:00:46.985317+00:00",
+  "Apoio fundo ambiental": "2026-12-13T10:00:46.985317+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3999,21 +3974,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T09:00:48.168993+00:00",
+   "verificado": "2026-12-13T10:00:46.985317+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-13T09:00:48.168993+00:00",
+   "mudou": "2026-12-13T10:00:46.985317+00:00",
    "mudanca": {
     "mais": [
-     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
-     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-     "Vespas",
-     "Sertã celebra o 25 de Abril com música, tradição e memória"
+     "D. Afonso Henriques : o conquistador"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4040,7 +4012,9 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
+    "D. Afonso Henriques : o conquistador",
     "Contactos",
+    "Untitled",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
@@ -4070,6 +4044,7 @@
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
@@ -4106,17 +4081,14 @@
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
+    "Untitled",
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "EDITAL N.º 79 / 2026",
-    "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Desporto",
     "Untitled",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4306,7 +4278,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T09:00:48.168993+00:00",
+   "verificado": "2026-12-13T10:00:46.985317+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4619,7 +4591,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-12T10:00:44.820328+00:00",
+   "verificado": "2026-12-13T10:00:46.985317+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4740,9 +4712,9 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-13T09:00:48.168993+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-13T10:00:46.985317+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
