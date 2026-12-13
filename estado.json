@@ -243,7 +243,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T10:00:46.985317+00:00"
+   "ultima": "2026-12-13T11:00:44.226153+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -1418,46 +1418,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T11:00:46.947725+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T12:00:44.807684+00:00",
    "pesquisas": [
@@ -3296,12 +3256,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T11:00:44.226153+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T10:00:46.985317+00:00",
-  "contaspoupanca.pt": "2026-12-13T10:00:46.985317+00:00",
-  "centralpress.pt": "2026-12-13T10:00:46.985317+00:00"
+  "cm-serta.pt": "2026-12-13T11:00:44.226153+00:00",
+  "contaspoupanca.pt": "2026-12-13T11:00:44.226153+00:00",
+  "centralpress.pt": "2026-12-13T11:00:44.226153+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3310,8 +3311,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T10:00:46.985317+00:00",
-  "Apoio fundo ambiental": "2026-12-13T10:00:46.985317+00:00"
+  "Sertã": "2026-12-13T11:00:44.226153+00:00",
+  "Apoio fundo ambiental": "2026-12-13T11:00:44.226153+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3974,7 +3975,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T10:00:46.985317+00:00",
+   "verificado": "2026-12-13T11:00:44.226153+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4278,7 +4279,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T10:00:46.985317+00:00",
+   "verificado": "2026-12-13T11:00:44.226153+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4712,8 +4713,8 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
     "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-13T10:00:46.985317+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-13T11:00:44.226153+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
