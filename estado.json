@@ -140,7 +140,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-13T14:36:05.396059+00:00"
+   "ultima": "2026-12-13T15:46:14.378711+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -245,7 +245,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T14:36:05.396059+00:00"
+   "ultima": "2026-12-13T15:46:14.378711+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -1420,49 +1420,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T16:00:45.549099+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T17:00:50.070939+00:00",
    "pesquisas": [
@@ -3298,12 +3255,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T15:46:14.378711+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 564,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T14:36:05.396059+00:00",
-  "contaspoupanca.pt": "2026-12-13T14:36:05.396059+00:00",
-  "centralpress.pt": "2026-12-13T14:36:05.396059+00:00"
+  "cm-serta.pt": "2026-12-13T15:46:14.378711+00:00",
+  "contaspoupanca.pt": "2026-12-13T15:46:14.378711+00:00",
+  "centralpress.pt": "2026-12-13T15:46:14.378711+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3312,8 +3310,8 @@
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T14:36:05.396059+00:00",
-  "Apoio fundo ambiental": "2026-12-13T14:36:05.396059+00:00"
+  "Sertã": "2026-12-13T15:46:14.378711+00:00",
+  "Apoio fundo ambiental": "2026-12-13T15:46:14.378711+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3976,7 +3974,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T14:36:05.396059+00:00",
+   "verificado": "2026-12-13T15:46:14.378711+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4302,7 +4300,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T14:36:05.396059+00:00",
+   "verificado": "2026-12-13T15:46:14.378711+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4736,7 +4734,7 @@
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)"
    ],
-   "verificado": "2026-12-13T14:36:05.396059+00:00",
+   "verificado": "2026-12-13T15:46:14.378711+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
