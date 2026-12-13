@@ -77,7 +77,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-12T09:00:45.974362+00:00"
+   "ultima": "2026-12-13T09:00:48.168993+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -122,14 +122,15 @@
     "fbbe50e3738380b8",
     "7ee0c439e77c1dc1",
     "44f1e003e76c154b",
-    "865f04f184654ba5"
+    "865f04f184654ba5",
+    "d656e19894464de8"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "SERTÃ – Lídia Carolina e Ricardo Barbosa apresentam “Portugal: Um país em Canções”",
-   "ultima": "2026-11-25T09:30:45.523126+00:00"
+   "ultima": "2026-12-13T09:00:48.168993+00:00"
   },
   "cm-serta.pt": {
    "nome": "Câmara da Sertã",
@@ -254,7 +255,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "DECO informa sobre... Vale Eficiência",
-   "ultima": "2026-12-13T08:00:45.248463+00:00"
+   "ultima": "2026-12-13T09:00:48.168993+00:00"
   },
   "g1.globo.com": {
    "nome": "G1",
@@ -537,26 +538,8 @@
    "ultima": "2026-12-11T09:00:43.777889+00:00"
   }
  },
- "ultima_descoberta": "2026-12-12",
+ "ultima_descoberta": "2026-12-13",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T08:45:44.819477+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-08T09:45:48.594255+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-08T09:45:48.594255+00:00",
@@ -1438,52 +1421,27 @@
    "fonte": "A voz do Algarve",
    "nota": 20.0,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T09:00:48.168993+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-13T09:00:48.168993+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-11T09:00:43.777889+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 454,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-11T10:00:48.901511+00:00",
    "pesquisas": [
@@ -3323,22 +3281,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-13T09:00:48.168993+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 650,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-13T08:00:45.248463+00:00",
-  "contaspoupanca.pt": "2026-12-13T08:00:45.248463+00:00",
-  "centralpress.pt": "2026-12-13T08:00:45.248463+00:00"
+  "cm-serta.pt": "2026-12-13T09:00:48.168993+00:00",
+  "contaspoupanca.pt": "2026-12-13T09:00:48.168993+00:00",
+  "centralpress.pt": "2026-12-13T09:00:48.168993+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-12T08:00:47.258856+00:00",
-  "contaspoupanca.pt": "2026-12-12T08:00:47.258856+00:00",
+  "cm-serta.pt": "2026-12-13T09:00:47.841088+00:00",
+  "contaspoupanca.pt": "2026-12-13T09:00:47.841088+00:00",
   "centralpress.pt": "2026-12-12T22:00:44.526049+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-13T08:00:45.248463+00:00",
-  "Apoio fundo ambiental": "2026-12-13T08:00:45.248463+00:00"
+  "Sertã": "2026-12-13T09:00:48.168993+00:00",
+  "Apoio fundo ambiental": "2026-12-13T09:00:48.168993+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4001,18 +3999,21 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-13T08:00:45.248463+00:00",
+   "verificado": "2026-12-13T09:00:48.168993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-13T08:00:45.248463+00:00",
+   "mudou": "2026-12-13T09:00:48.168993+00:00",
    "mudanca": {
     "mais": [
-     "D. Afonso Henriques : o conquistador"
+     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
+     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+     "Vespas",
+     "Sertã celebra o 25 de Abril com música, tradição e memória"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 4,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4039,7 +4040,6 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
-    "D. Afonso Henriques : o conquistador",
     "Contactos",
     "Requerimentos",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
@@ -4070,7 +4070,6 @@
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
@@ -4107,15 +4106,17 @@
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Festas e Feiras",
-    "Untitled",
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "EDITAL N.º 79 / 2026",
-    "Untitled",
+    "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Desporto",
-    "Untitled"
+    "Untitled",
+    "Vespas",
+    "Sertã celebra o 25 de Abril com música, tradição e memória"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4305,7 +4306,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-13T08:00:45.248463+00:00",
+   "verificado": "2026-12-13T09:00:48.168993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4677,10 +4678,10 @@
     "IRS",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
+    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Subscrever Newsletter",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
-    "Combustível mais barato hoje: veja onde abastecer no seu concelho",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
@@ -4723,6 +4724,7 @@
     "IMI",
     "COM ATUALIZAÇÃO DO ISP | Preço dos combustíveis na próxima semana (22 a 28 de junho)",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)",
+    "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
@@ -4736,23 +4738,21 @@
     "ELETRICIDADE: Qual é a empresa mais barata este mês? (Julho 2026)",
     "PodTEXT | Como investir para os filhos e pagar menos impostos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (7 a 13 de setembro)",
-    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?",
-    "Crédito à habitação voltou a ficar mais caro em Junho. O que pode fazer agora para pagar menos ao banco?"
+    "Vamos a contas: Vivo de Recibos verdes - Como organizo as minhas finanças?"
    ],
-   "verificado": "2026-12-13T08:00:45.248463+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-13T09:00:48.168993+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-13T07:00:52.193734+00:00",
+   "mudou": "2026-12-13T09:00:48.168993+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
-     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
+     "Eletricidade: Tarifário indexado continua o mais caro de todos (Dezembro 2026)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
