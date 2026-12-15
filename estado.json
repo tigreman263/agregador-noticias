@@ -1396,47 +1396,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-13T13:00:45.377172+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-13T14:00:51.112019+00:00",
    "pesquisas": [
     {
@@ -3240,12 +3199,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T12:45:47.969614+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T11:45:52.243115+00:00",
-  "contaspoupanca.pt": "2026-12-15T11:45:52.243115+00:00",
-  "centralpress.pt": "2026-12-15T11:45:52.243115+00:00"
+  "cm-serta.pt": "2026-12-15T12:45:47.969614+00:00",
+  "contaspoupanca.pt": "2026-12-15T12:45:47.969614+00:00",
+  "centralpress.pt": "2026-12-15T12:45:47.969614+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3254,8 +3253,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T11:45:52.243115+00:00",
-  "Apoio fundo ambiental": "2026-12-15T11:45:52.243115+00:00"
+  "Sertã": "2026-12-15T12:45:47.969614+00:00",
+  "Apoio fundo ambiental": "2026-12-15T12:45:47.969614+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3918,7 +3917,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T11:45:52.243115+00:00",
+   "verificado": "2026-12-15T12:45:47.969614+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4229,7 +4228,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T11:45:52.243115+00:00",
+   "verificado": "2026-12-15T12:45:47.969614+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4575,10 +4574,10 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simuladores",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Vamos a contas: \"Vou liquidar o meu crédito à habitação. Quanto vou ter de pagar em comissões?\"",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
@@ -4671,7 +4670,7 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-15T11:45:52.243115+00:00",
+   "verificado": "2026-12-15T12:45:47.969614+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
