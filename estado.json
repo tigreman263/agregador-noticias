@@ -495,24 +495,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-09T22:45:53.625433+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T07:45:43.647987+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-10T07:45:43.647987+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
@@ -1392,51 +1374,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T13:45:53.199701+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T13:45:53.199701+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T14:00:51.112019+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 2
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T14:36:05.396059+00:00",
    "pesquisas": [
@@ -3239,12 +3197,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T13:45:53.199701+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T12:45:47.969614+00:00",
-  "contaspoupanca.pt": "2026-12-15T12:45:47.969614+00:00",
-  "centralpress.pt": "2026-12-15T12:45:47.969614+00:00"
+  "cm-serta.pt": "2026-12-15T13:45:53.199701+00:00",
+  "contaspoupanca.pt": "2026-12-15T13:45:53.199701+00:00",
+  "centralpress.pt": "2026-12-15T13:45:53.199701+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3253,8 +3252,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T12:45:47.969614+00:00",
-  "Apoio fundo ambiental": "2026-12-15T12:45:47.969614+00:00"
+  "Sertã": "2026-12-15T13:45:53.199701+00:00",
+  "Apoio fundo ambiental": "2026-12-15T13:45:53.199701+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3917,9 +3916,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T12:45:47.969614+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-15T13:45:53.199701+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-15T11:45:52.243115+00:00",
@@ -4135,6 +4134,12 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+    "Última hora",
+    "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
+    "Última hora",
+    "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+    "Última hora",
     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
     "Em atualização",
     "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
@@ -4151,13 +4156,28 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+    "Ferreira do Zêzere",
+    "Médio Tejo",
+    "15-12-2026",
+    "Última hora",
+    "Obra decorreu em três fases sem parar cuidados e autarquia pede mais médicos de medicina geral e familiar para o concelho",
+    "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
+    "Beira Baixa",
+    "Médio Tejo",
+    "15-12-2026",
+    "Última hora",
+    "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+    "Castanheira de Pera",
+    "Região",
+    "15-12-2026",
+    "Última hora",
     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
     "Sertã",
     "Beira Baixa",
     "Região",
     "15-12-2026",
     "Em atualização",
-    "Eventualmente relacionadas com recentes furtos",
     "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
     "Sertã",
     "Beira Baixa",
@@ -4203,18 +4223,6 @@
     "Sertã",
     "Beira Baixa",
     "11-12-2026",
-    "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
-    "Nacional",
-    "Região",
-    "11-12-2026",
-    "PENAMACOR: Homem furtou e invadiu propriedade",
-    "Penamacor",
-    "Região",
-    "11-12-2026",
-    "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-    "Oleiros",
-    "Beira Baixa",
-    "11-12-2026",
     "1",
     "2",
     "3",
@@ -4228,29 +4236,43 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T12:45:47.969614+00:00",
+   "verificado": "2026-12-15T13:45:53.199701+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-15T10:45:44.750530+00:00",
+   "mudou": "2026-12-15T13:45:53.199701+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
-     "Em atualização",
-     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
-     "Sertã",
-     "Beira Baixa",
-     "Em atualização",
-     "Eventualmente relacionadas com recentes furtos"
+     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+     "Última hora",
+     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
+     "Última hora",
+     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+     "Última hora",
+     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+     "Ferreira do Zêzere",
+     "Médio Tejo",
+     "Última hora",
+     "Obra decorreu em três fases sem parar cuidados e autarquia pede mais médicos de medicina geral e familiar para o concelho",
+     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
+     "Médio Tejo",
+     "Última hora",
+     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+     "Castanheira de Pera",
+     "Última hora"
     ],
     "menos": [
-     "Ainda não é conhecido o nome do sucessor",
-     "PAMPILHOSA DA SERRA: O Natal “mais genuíno do país” já abriu",
-     "Pampilhosa da Serra"
+     "Eventualmente relacionadas com recentes furtos",
+     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
+     "Nacional",
+     "PENAMACOR: Homem furtou e invadiu propriedade",
+     "Penamacor",
+     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
+     "Oleiros"
     ],
-    "n_mais": 7,
-    "n_menos": 3
+    "n_mais": 17,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4574,6 +4596,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
+    "Rendas sobem até 2,56% em 2027: se ainda não recebeu a carta, janeiro deverá ficar igual",
     "Simuladores",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Vamos a contas: \"Vou liquidar o meu crédito à habitação. Quanto vou ter de pagar em comissões?\"",
@@ -4595,6 +4618,7 @@
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Simulador de IRS: Quanto devolve o seu município?",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
+    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
@@ -4603,11 +4627,9 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
-    "Subscrevi mais 3 fundos PPR - Porquê e quais?",
     "IRS",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Simulador de Orçamento Familiar",
-    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
@@ -4630,7 +4652,6 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
     "Previstas grandes descidas dos combustíveis na semana que vem",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
-    "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
@@ -4645,6 +4666,7 @@
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
+    "BCE mantém juros e Lagarde anuncia saída: subida em dezembro continua em cima da mesa",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
@@ -4670,21 +4692,20 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-15T12:45:47.969614+00:00",
+   "verificado": "2026-12-15T13:45:53.199701+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-15T11:45:52.243115+00:00",
+   "mudou": "2026-12-15T13:45:53.199701+00:00",
    "mudanca": {
     "mais": [
-     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
-     "Simulador de Orçamento Familiar",
-     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
+     "Rendas sobem até 2,56% em 2027: se ainda não recebeu a carta, janeiro deverá ficar igual",
+     "BCE mantém juros e Lagarde anuncia saída: subida em dezembro continua em cima da mesa"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
