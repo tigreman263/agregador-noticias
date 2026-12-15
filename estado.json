@@ -12,7 +12,8 @@
   "d1deb1fd38515e2a": "2026-12-06T07:30:43.665881+00:00",
   "f554791e3bf44c2d": "2026-12-06T16:30:45.610400+00:00",
   "49c1a626639d9560": "2026-12-12T17:00:45.086209+00:00",
-  "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00"
+  "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
+  "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00"
  },
  "resumo": [],
  "adiados": [],
@@ -488,19 +489,22 @@
    ],
    "exemplo": "Fundo ambiental reserva R$ 50 milhões para Inea desapropriar prédio no Porto do Rio",
    "ultima": "2026-12-11T09:00:43.777889+00:00"
+  },
+  "radiocondestavel.pt": {
+   "nome": "Rádio Condestável",
+   "site": "https://radiocondestavel.pt",
+   "ids": [
+    "e8c24cbcd8ab1e18"
+   ],
+   "pesquisas": [
+    "Sertã"
+   ],
+   "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
+   "ultima": "2026-12-15T20:45:49.651162+00:00"
   }
  },
  "ultima_descoberta": "2026-12-15",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T16:00:53.674919+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-10T17:00:49.741301+00:00",
@@ -1391,50 +1395,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-15T20:45:49.651162+00:00",
+   "titulo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmFvUjhCZlBsUm9Vd2pBRGpoWXM1dUVMWWNzaXNiYk1kQjdwSWtMY3NBZFhPWmotMWFVcXloLU54Y0NNR19UX0Y3SFVROGJxTUpjWTRxMEV6Tm1hTDdxbFB6dkR5bkVKNXQ4WFQxblR3WWw2SVEzV3oxczZ0OEt5UEl2Nnhnd2NUTHJqa1lPNzM?oc=5",
+   "fonte": "Rádio Condestável",
+   "nota": 30.0,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T20:46:07.465279+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T21:45:43.939436+00:00",
    "pesquisas": [
@@ -3242,12 +3214,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T20:45:49.651162+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T19:45:57.252083+00:00",
-  "contaspoupanca.pt": "2026-12-15T19:45:57.252083+00:00",
-  "centralpress.pt": "2026-12-15T19:45:57.252083+00:00"
+  "cm-serta.pt": "2026-12-15T20:45:49.651162+00:00",
+  "contaspoupanca.pt": "2026-12-15T20:45:49.651162+00:00",
+  "centralpress.pt": "2026-12-15T20:45:49.651162+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3256,8 +3271,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T19:45:57.252083+00:00",
-  "Apoio fundo ambiental": "2026-12-15T19:45:57.252083+00:00"
+  "Sertã": "2026-12-15T20:45:49.651162+00:00",
+  "Apoio fundo ambiental": "2026-12-15T20:45:49.651162+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3920,7 +3935,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T19:45:57.252083+00:00",
+   "verificado": "2026-12-15T20:45:49.651162+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4231,7 +4246,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T19:45:57.252083+00:00",
+   "verificado": "2026-12-15T20:45:49.651162+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4669,7 +4684,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
     "Certificados de Aforro vão render taxa de juro máxima em setembro"
    ],
-   "verificado": "2026-12-15T19:45:57.252083+00:00",
+   "verificado": "2026-12-15T20:45:49.651162+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
