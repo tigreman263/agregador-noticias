@@ -495,15 +495,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-10T09:45:49.105438+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-10T10:45:45.786847+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1392,50 +1383,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T15:45:47.079313+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T15:46:14.378711+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T16:46:08.871181+00:00",
    "pesquisas": [
@@ -3241,12 +3200,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T15:45:47.079313+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T14:45:48.713951+00:00",
-  "contaspoupanca.pt": "2026-12-15T14:45:48.713951+00:00",
-  "centralpress.pt": "2026-12-15T14:45:48.713951+00:00"
+  "cm-serta.pt": "2026-12-15T15:45:47.079313+00:00",
+  "contaspoupanca.pt": "2026-12-15T15:45:47.079313+00:00",
+  "centralpress.pt": "2026-12-15T15:45:47.079313+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3255,8 +3256,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T14:45:48.713951+00:00",
-  "Apoio fundo ambiental": "2026-12-15T14:45:48.713951+00:00"
+  "Sertã": "2026-12-15T15:45:47.079313+00:00",
+  "Apoio fundo ambiental": "2026-12-15T15:45:47.079313+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3919,7 +3920,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T14:45:48.713951+00:00",
+   "verificado": "2026-12-15T15:45:47.079313+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4141,7 +4142,7 @@
     "Última hora",
     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
     "Última hora",
-    "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+    "CASTANHEIRA DE PERA: \"Velho Neveiro\" é a grande novidade do \"Natal na Aldeia\"",
     "Última hora",
     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
     "Em atualização",
@@ -4170,7 +4171,7 @@
     "Médio Tejo",
     "15-12-2026",
     "Última hora",
-    "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+    "CASTANHEIRA DE PERA: \"Velho Neveiro\" é a grande novidade do \"Natal na Aldeia\"",
     "Castanheira de Pera",
     "Região",
     "15-12-2026",
@@ -4239,43 +4240,23 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T14:45:48.713951+00:00",
+   "verificado": "2026-12-15T15:45:47.079313+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-15T13:45:53.199701+00:00",
+   "mudou": "2026-12-15T15:45:47.079313+00:00",
    "mudanca": {
     "mais": [
-     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
-     "Última hora",
-     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
-     "Última hora",
-     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
-     "Última hora",
-     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
-     "Ferreira do Zêzere",
-     "Médio Tejo",
-     "Última hora",
-     "Obra decorreu em três fases sem parar cuidados e autarquia pede mais médicos de medicina geral e familiar para o concelho",
-     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
-     "Médio Tejo",
-     "Última hora",
-     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
-     "Castanheira de Pera",
-     "Última hora"
+     "CASTANHEIRA DE PERA: \"Velho Neveiro\" é a grande novidade do \"Natal na Aldeia\"",
+     "CASTANHEIRA DE PERA: \"Velho Neveiro\" é a grande novidade do \"Natal na Aldeia\""
     ],
     "menos": [
-     "Eventualmente relacionadas com recentes furtos",
-     "COMBUSTÍVEIS: Preço dos combustíveis desce com queda acentuada no gasóleo",
-     "Nacional",
-     "PENAMACOR: Homem furtou e invadiu propriedade",
-     "Penamacor",
-     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-     "Oleiros"
+     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\"",
+     "CASTANHEIRA DE PERA: Velho Neveiro é a grande novidade do \"Natal na Aldeia\""
     ],
-    "n_mais": 17,
-    "n_menos": 7
+    "n_mais": 2,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4695,7 +4676,7 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar",
     "GÁS - Qual é a empresa mais barata este mês? (Agosto 2026)"
    ],
-   "verificado": "2026-12-15T14:45:48.713951+00:00",
+   "verificado": "2026-12-15T15:45:47.079313+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
