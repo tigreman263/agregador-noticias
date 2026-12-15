@@ -1421,38 +1421,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-13T05:00:58.749470+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 650,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 650,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
-  {
    "ts": "2026-12-13T06:00:54.240795+00:00",
    "pesquisas": [
     {
@@ -3271,24 +3239,58 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T04:45:53.477650+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 731,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 831,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T03:45:45.693119+00:00",
+  "cm-serta.pt": "2026-12-15T04:45:53.477650+00:00",
   "contaspoupanca.pt": "2026-12-14T22:45:46.101556+00:00",
-  "centralpress.pt": "2026-12-15T03:45:45.693119+00:00"
+  "centralpress.pt": "2026-12-15T04:45:53.477650+00:00"
  },
- "lentos": {
-  "mediotejo.net": 1
- },
+ "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-14T09:45:52.080099+00:00",
   "contaspoupanca.pt": "2026-12-14T09:45:52.080099+00:00",
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T03:45:45.693119+00:00",
-  "Apoio fundo ambiental": "2026-12-15T03:45:45.693119+00:00"
+  "Sertã": "2026-12-15T04:45:53.477650+00:00",
+  "Apoio fundo ambiental": "2026-12-15T04:45:53.477650+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
