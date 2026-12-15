@@ -494,24 +494,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-10T13:45:53.324167+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T13:45:53.324167+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-10T16:00:53.674919+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1391,50 +1373,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T19:45:57.252083+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T19:45:57.252083+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T19:46:14.027674+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T20:46:07.465279+00:00",
    "pesquisas": [
@@ -3243,12 +3202,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T19:45:57.252083+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T18:45:53.979044+00:00",
-  "contaspoupanca.pt": "2026-12-15T18:45:53.979044+00:00",
-  "centralpress.pt": "2026-12-15T18:45:53.979044+00:00"
+  "cm-serta.pt": "2026-12-15T19:45:57.252083+00:00",
+  "contaspoupanca.pt": "2026-12-15T19:45:57.252083+00:00",
+  "centralpress.pt": "2026-12-15T19:45:57.252083+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3257,8 +3256,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T18:45:53.979044+00:00",
-  "Apoio fundo ambiental": "2026-12-15T18:45:53.979044+00:00"
+  "Sertã": "2026-12-15T19:45:57.252083+00:00",
+  "Apoio fundo ambiental": "2026-12-15T19:45:57.252083+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3921,24 +3920,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T18:45:53.979044+00:00",
+   "verificado": "2026-12-15T19:45:57.252083+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-15T18:45:53.979044+00:00",
+   "mudou": "2026-12-15T19:45:57.252083+00:00",
    "mudanca": {
     "mais": [
-     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
-     "Informação Geográfica Urbanismo"
+     "Vespas",
+     "EDITAL N"
     ],
     "menos": [],
     "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
-    "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -3970,6 +3967,7 @@
     "Espaços Museológicos",
     "Untitled",
     "Abastecimento de água",
+    "Contactos Úteis",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "EDITAL N.º84/2026",
     "Regulamentos",
@@ -3984,7 +3982,6 @@
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
     "Editais / Avisos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
@@ -3995,7 +3992,6 @@
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Untitled",
-    "Contactos Úteis",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4036,7 +4032,10 @@
     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
     "EDITAL N.º 79 / 2026",
     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
-    "Desporto"
+    "Desporto",
+    "Untitled",
+    "Vespas",
+    "EDITAL N"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4232,7 +4231,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T18:45:53.979044+00:00",
+   "verificado": "2026-12-15T19:45:57.252083+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4573,6 +4572,7 @@
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
+    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
     "Simuladores",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
@@ -4667,23 +4667,21 @@
     "IMI",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
-    "Certificados de Aforro vão render taxa de juro máxima em setembro",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+    "Certificados de Aforro vão render taxa de juro máxima em setembro"
    ],
-   "verificado": "2026-12-15T18:45:53.979044+00:00",
+   "verificado": "2026-12-15T19:45:57.252083+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-15T17:45:48.872260+00:00",
+   "mudou": "2026-12-15T19:45:57.252083+00:00",
    "mudanca": {
     "mais": [
-     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
-     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?"
+     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
