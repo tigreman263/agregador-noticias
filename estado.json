@@ -140,7 +140,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-13T16:46:08.871181+00:00"
+   "ultima": "2026-12-15T22:45:49.809993+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -500,29 +500,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-15T20:45:49.651162+00:00"
+   "ultima": "2026-12-15T22:45:49.809993+00:00"
   }
  },
  "ultima_descoberta": "2026-12-15",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T18:00:52.765643+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T18:00:52.765643+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-10T18:00:52.765643+00:00",
@@ -1404,49 +1386,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T22:45:49.809993+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T22:45:49.809993+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T22:45:53.298693+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 663,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 663,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T23:45:53.387563+00:00",
    "pesquisas": [
@@ -3256,12 +3216,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T22:45:49.809993+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T21:45:49.000990+00:00",
-  "contaspoupanca.pt": "2026-12-15T21:45:49.000990+00:00",
-  "centralpress.pt": "2026-12-15T21:45:49.000990+00:00"
+  "cm-serta.pt": "2026-12-15T22:45:49.809993+00:00",
+  "contaspoupanca.pt": "2026-12-15T22:45:49.809993+00:00",
+  "centralpress.pt": "2026-12-15T22:45:49.809993+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3270,8 +3270,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T21:45:49.000990+00:00",
-  "Apoio fundo ambiental": "2026-12-15T21:45:49.000990+00:00"
+  "Sertã": "2026-12-15T22:45:49.809993+00:00",
+  "Apoio fundo ambiental": "2026-12-15T22:45:49.809993+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3934,16 +3934,16 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T21:45:49.000990+00:00",
+   "verificado": "2026-12-15T22:45:49.809993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-15T21:45:49.000990+00:00",
+   "mudou": "2026-12-15T22:45:49.809993+00:00",
    "mudanca": {
     "mais": [
-     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
-     "Informação Geográfica Urbanismo"
+     "Atendimento e apoio técnico a empresas e empreendedores",
+     "Formação / Atelier / Oficinas"
     ],
     "menos": [],
     "n_mais": 2,
@@ -3962,6 +3962,7 @@
     "XIV Rali Histórico Vila da Sertã",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
@@ -3996,6 +3997,7 @@
     "Casa de Espetáculos e Cultura da Sertã",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
+    "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
     "Editais / Avisos",
@@ -4047,9 +4049,7 @@
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-    "EDITAL N.º 79 / 2026",
-    "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
-    "Desporto"
+    "EDITAL N.º 79 / 2026"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4245,7 +4245,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T21:45:49.000990+00:00",
+   "verificado": "2026-12-15T22:45:49.809993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4636,7 +4636,6 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
-    "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
@@ -4656,6 +4655,7 @@
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
+    "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
     "Vamos a contas: \"O meu PPR não rende nada - Faço um novo ou reforço os que já tenho?\"",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
@@ -4683,20 +4683,19 @@
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
    ],
-   "verificado": "2026-12-15T21:45:49.000990+00:00",
+   "verificado": "2026-12-15T22:45:49.809993+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-15T21:45:49.000990+00:00",
+   "mudou": "2026-12-15T22:45:49.809993+00:00",
    "mudanca": {
     "mais": [
-     "Subsídio de Natal: 5 formas de o usar antes que desapareça em poucos dias",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)"
+     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
