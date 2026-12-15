@@ -495,33 +495,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-10T10:45:45.786847+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T11:45:45.189933+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T12:45:48.053199+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-10T12:45:48.053199+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
@@ -1392,50 +1365,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T17:45:48.872260+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T17:45:48.872260+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T17:45:48.872260+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T17:46:24.289201+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 564,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T18:45:44.970932+00:00",
    "pesquisas": [
@@ -3243,12 +3202,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T17:45:48.872260+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T16:45:58.445148+00:00",
-  "contaspoupanca.pt": "2026-12-15T16:45:58.445148+00:00",
-  "centralpress.pt": "2026-12-15T16:45:58.445148+00:00"
+  "cm-serta.pt": "2026-12-15T17:45:48.872260+00:00",
+  "contaspoupanca.pt": "2026-12-15T17:45:48.872260+00:00",
+  "centralpress.pt": "2026-12-15T17:45:48.872260+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3257,8 +3256,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T16:45:58.445148+00:00",
-  "Apoio fundo ambiental": "2026-12-15T16:45:58.445148+00:00"
+  "Sertã": "2026-12-15T17:45:48.872260+00:00",
+  "Apoio fundo ambiental": "2026-12-15T17:45:48.872260+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3921,22 +3920,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T16:45:58.445148+00:00",
+   "verificado": "2026-12-15T17:45:48.872260+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-15T14:45:48.713951+00:00",
+   "mudou": "2026-12-15T17:45:48.872260+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "Vespas",
+     "EDITAL N"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -3983,7 +3982,6 @@
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
     "Editais / Avisos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
@@ -4035,7 +4033,9 @@
     "EDITAL N.º 79 / 2026",
     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
     "Desporto",
-    "Untitled"
+    "Untitled",
+    "Vespas",
+    "EDITAL N"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4139,6 +4139,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
+    "Última hora",
     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
     "Em atualização",
     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
@@ -4163,12 +4165,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
+    "Sertã",
+    "Beira Baixa",
+    "15-12-2026",
+    "Última hora",
+    "Executivo Municipal aprovou Regulamento de Apoio aos Bombeiros do concelho",
     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
     "Cernache do Bonjardim",
     "Beira Baixa",
     "15-12-2026",
     "Em atualização",
-    "Esta tarde",
     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
     "Ferreira do Zêzere",
     "Médio Tejo",
@@ -4226,10 +4233,6 @@
     "Sertã",
     "Beira Baixa",
     "11-12-2026",
-    "VILA DE REI: Freguesias abrangidas por zona de vigilância",
-    "Beira Baixa",
-    "Vila de Rei",
-    "11-12-2026",
     "1",
     "2",
     "3",
@@ -4243,26 +4246,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T16:45:58.445148+00:00",
+   "verificado": "2026-12-15T17:45:48.872260+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-15T16:45:58.445148+00:00",
+   "mudou": "2026-12-15T17:45:48.872260+00:00",
    "mudanca": {
     "mais": [
-     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
-     "Em atualização",
-     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
-     "Em atualização",
-     "Esta tarde"
+     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
+     "Última hora",
+     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
+     "Sertã",
+     "Última hora",
+     "Executivo Municipal aprovou Regulamento de Apoio aos Bombeiros do concelho"
     ],
     "menos": [
-     "Obra decorreu em três fases sem parar cuidados e autarquia pede mais médicos de medicina geral e familiar para o concelho",
-     "CERNACHE DO BONJARDIM: Prevenção da Gripe Aviária chega à União de freguesias",
-     "Sertã"
+     "Esta tarde",
+     "VILA DE REI: Freguesias abrangidas por zona de vigilância",
+     "Vila de Rei"
     ],
-    "n_mais": 5,
+    "n_mais": 6,
     "n_menos": 3
    },
    "via": "site",
@@ -4583,11 +4587,10 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
-    "Simulador de amortização crédito à habitação",
+    "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
-    "Rendas sobem até 2,56% em 2027: se ainda não recebeu a carta, janeiro deverá ficar igual",
     "Simuladores",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
@@ -4615,11 +4618,11 @@
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
+    "Simulador de amortização crédito à habitação",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "IRS",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
-    "Simulador de Orçamento Familiar",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
@@ -4628,6 +4631,7 @@
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (19 a 25 de outubro)",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
@@ -4637,6 +4641,7 @@
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
+    "Simulador de Orçamento Familiar",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
@@ -4680,22 +4685,22 @@
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-    "Apoio até 17 mil euros para comprar um carro elétrico: novas regras, quem tem direito e quanto vai pagar"
+    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-15T16:45:58.445148+00:00",
+   "verificado": "2026-12-15T17:45:48.872260+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-15T16:45:58.445148+00:00",
+   "mudou": "2026-12-15T17:45:48.872260+00:00",
    "mudanca": {
     "mais": [
-     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações"
+     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
+     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
