@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "fa9e3db7f56d8089": "2026-12-01T18:16:07.582019+00:00",
   "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00",
   "2adf5602eda8e79b": "2026-12-02T22:31:16.433191+00:00",
   "4f9856aec231d680": "2026-12-03T22:31:22.902833+00:00",
@@ -493,24 +492,6 @@
  },
  "ultima_descoberta": "2026-12-15",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T12:45:48.053199+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T12:45:48.053199+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-10T13:45:53.324167+00:00",
@@ -1392,49 +1373,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T18:45:53.979044+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-15T18:45:53.979044+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-13T18:45:44.970932+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-13T19:46:14.027674+00:00",
    "pesquisas": [
@@ -3242,12 +3201,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-15T18:45:53.979044+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-15T17:45:48.872260+00:00",
-  "contaspoupanca.pt": "2026-12-15T17:45:48.872260+00:00",
-  "centralpress.pt": "2026-12-15T17:45:48.872260+00:00"
+  "cm-serta.pt": "2026-12-15T18:45:53.979044+00:00",
+  "contaspoupanca.pt": "2026-12-15T18:45:53.979044+00:00",
+  "centralpress.pt": "2026-12-15T18:45:53.979044+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3256,8 +3257,8 @@
   "centralpress.pt": "2026-12-14T23:45:47.615989+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-15T17:45:48.872260+00:00",
-  "Apoio fundo ambiental": "2026-12-15T17:45:48.872260+00:00"
+  "Sertã": "2026-12-15T18:45:53.979044+00:00",
+  "Apoio fundo ambiental": "2026-12-15T18:45:53.979044+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3920,22 +3921,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T17:45:48.872260+00:00",
+   "verificado": "2026-12-15T18:45:53.979044+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-15T17:45:48.872260+00:00",
+   "mudou": "2026-12-15T18:45:53.979044+00:00",
    "mudanca": {
     "mais": [
-     "Vespas",
-     "EDITAL N"
+     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+     "Informação Geográfica Urbanismo"
     ],
     "menos": [],
     "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
+    "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -3967,7 +3970,6 @@
     "Espaços Museológicos",
     "Untitled",
     "Abastecimento de água",
-    "Contactos Úteis",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "EDITAL N.º84/2026",
     "Regulamentos",
@@ -3982,6 +3984,7 @@
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
+    "Informação Geográfica Urbanismo",
     "Editais / Avisos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
@@ -3992,6 +3995,7 @@
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Untitled",
+    "Contactos Úteis",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4032,10 +4036,7 @@
     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
     "EDITAL N.º 79 / 2026",
     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
-    "Desporto",
-    "Untitled",
-    "Vespas",
-    "EDITAL N"
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4142,7 +4143,7 @@
     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
     "Última hora",
     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
-    "Em atualização",
+    "Última hora",
     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
     "Última hora",
     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
@@ -4151,16 +4152,6 @@
     "Última hora",
     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
     "Em atualização",
-    "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
-    "Última hora",
-    "SERTÃ: Aldeia Natal responde aos desejos de miúdos e graúdos",
-    "Última hora",
-    "SERTÃ/Castelo: Festa de Natal reúne gerações e anuncia novos projetos",
-    "Última hora",
-    "SERTÃ: Incêndio numa habitação em Verdelhos faz três desalojados",
-    "Última hora",
-    "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
@@ -4175,7 +4166,7 @@
     "Cernache do Bonjardim",
     "Beira Baixa",
     "15-12-2026",
-    "Em atualização",
+    "Última hora",
     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
     "Ferreira do Zêzere",
     "Médio Tejo",
@@ -4202,29 +4193,24 @@
     "Beira Baixa",
     "Desporto",
     "14-12-2026",
-    "Última hora",
     "SERTÃ: Aldeia Natal responde aos desejos de miúdos e graúdos",
     "Cernache do Bonjardim",
     "Sertã",
     "14-12-2026",
-    "Última hora",
     "SERTÃ/Castelo: Festa de Natal reúne gerações e anuncia novos projetos",
     "Sertã",
     "Beira Baixa",
     "14-12-2026",
-    "Última hora",
     "SERTÃ: Incêndio numa habitação em Verdelhos faz três desalojados",
     "Sertã",
     "Beira Baixa",
     "Região",
     "13-12-2026",
-    "Última hora",
     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
     "Sertã",
     "Beira Baixa",
     "Saúde",
     "12-12-2026",
-    "Última hora",
     "SERTÃ: Futuro da residência de estudantes em análise",
     "Sertã",
     "Beira Baixa",
@@ -4246,28 +4232,25 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T17:45:48.872260+00:00",
+   "verificado": "2026-12-15T18:45:53.979044+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-15T17:45:48.872260+00:00",
+   "mudou": "2026-12-15T18:45:53.979044+00:00",
    "mudanca": {
-    "mais": [
-     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
-     "Última hora",
-     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
-     "Sertã",
-     "Última hora",
-     "Executivo Municipal aprovou Regulamento de Apoio aos Bombeiros do concelho"
-    ],
+    "mais": [],
     "menos": [
-     "Esta tarde",
-     "VILA DE REI: Freguesias abrangidas por zona de vigilância",
-     "Vila de Rei"
+     "Em atualização",
+     "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
+     "SERTÃ: Aldeia Natal responde aos desejos de miúdos e graúdos",
+     "SERTÃ/Castelo: Festa de Natal reúne gerações e anuncia novos projetos",
+     "SERTÃ: Incêndio numa habitação em Verdelhos faz três desalojados",
+     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
+     "Em atualização"
     ],
-    "n_mais": 6,
-    "n_menos": 3
+    "n_mais": 0,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4592,8 +4575,8 @@
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
     "Simuladores",
-    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
+    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
@@ -4687,7 +4670,7 @@
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-15T17:45:48.872260+00:00",
+   "verificado": "2026-12-15T18:45:53.979044+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
