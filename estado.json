@@ -17,7 +17,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-15",
+ "ultimo_resumo": "2026-12-16",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -500,20 +500,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-16T07:45:47.017130+00:00"
+   "ultima": "2026-12-16T08:45:51.091654+00:00"
   }
  },
  "ultima_descoberta": "2026-12-15",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T22:00:51.715500+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-11T07:00:47.091581+00:00",
@@ -1404,51 +1395,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T08:45:51.091654+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-14T08:45:53.005511+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 652,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 552,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-14T09:45:52.312318+00:00",
    "pesquisas": [
@@ -3253,12 +3211,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-16T08:45:51.091654+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-16T07:45:47.017130+00:00",
-  "contaspoupanca.pt": "2026-12-16T07:45:47.017130+00:00",
-  "centralpress.pt": "2026-12-16T07:45:47.017130+00:00"
+  "cm-serta.pt": "2026-12-16T08:45:51.091654+00:00",
+  "contaspoupanca.pt": "2026-12-16T08:45:51.091654+00:00",
+  "centralpress.pt": "2026-12-16T08:45:51.091654+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3267,8 +3267,8 @@
   "centralpress.pt": "2026-12-15T23:45:56.945857+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-16T07:45:47.017130+00:00",
-  "Apoio fundo ambiental": "2026-12-16T07:45:47.017130+00:00"
+  "Sertã": "2026-12-16T08:45:51.091654+00:00",
+  "Apoio fundo ambiental": "2026-12-16T08:45:51.091654+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3931,24 +3931,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-16T07:45:47.017130+00:00",
+   "verificado": "2026-12-16T08:45:51.091654+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-15T22:45:49.809993+00:00",
+   "mudou": "2026-12-16T08:45:51.091654+00:00",
    "mudanca": {
     "mais": [
-     "Atendimento e apoio técnico a empresas e empreendedores",
-     "Formação / Atelier / Oficinas"
+     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
+     "Desporto"
     ],
     "menos": [],
     "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
-    "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Untitled",
+    "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -3959,7 +3959,6 @@
     "XIV Rali Histórico Vila da Sertã",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
-    "Atendimento e apoio técnico a empresas e empreendedores",
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
@@ -3994,7 +3993,6 @@
     "Casa de Espetáculos e Cultura da Sertã",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
-    "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
     "Editais / Avisos",
@@ -4006,6 +4004,7 @@
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
+    "Untitled",
     "Untitled",
     "Contactos Úteis",
     "Espaços de Cowork e Incubação",
@@ -4032,7 +4031,6 @@
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "EDITAL N",
-    "Mandato 2025/2529 EDITAL N.º153/2025",
     "Visita guiada à Vila de Pedrógão Pequeno",
     "Academia Sénior",
     "Caderno de Encargos.odt",
@@ -4046,7 +4044,9 @@
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-    "EDITAL N.º 79 / 2026"
+    "EDITAL N.º 79 / 2026",
+    "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ",
+    "Desporto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4242,7 +4242,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-16T07:45:47.017130+00:00",
+   "verificado": "2026-12-16T08:45:51.091654+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4582,8 +4582,8 @@
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
-    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Simuladores",
+    "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
@@ -4676,7 +4676,7 @@
     "IMI",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-16T07:45:47.017130+00:00",
+   "verificado": "2026-12-16T08:45:51.091654+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
