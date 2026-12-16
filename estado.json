@@ -140,7 +140,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-16T13:45:45.424433+00:00"
+   "ultima": "2026-12-16T14:45:58.228270+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -500,29 +500,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-16T13:45:45.424433+00:00"
+   "ultima": "2026-12-16T14:45:58.228270+00:00"
   }
  },
  "ultima_descoberta": "2026-12-16",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-11T13:00:46.381766+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-11T13:00:46.381766+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-11T14:00:46.176654+00:00",
@@ -1404,49 +1386,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T14:45:58.228270+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T14:45:58.228270+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-14T14:45:47.066538+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-14T15:45:47.781361+00:00",
    "pesquisas": [
@@ -3258,12 +3218,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-16T14:45:58.228270+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 831,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 831,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-16T13:45:45.424433+00:00",
-  "contaspoupanca.pt": "2026-12-16T13:45:45.424433+00:00",
-  "centralpress.pt": "2026-12-16T13:45:45.424433+00:00"
+  "cm-serta.pt": "2026-12-16T14:45:58.228270+00:00",
+  "contaspoupanca.pt": "2026-12-16T14:45:58.228270+00:00",
+  "centralpress.pt": "2026-12-16T14:45:58.228270+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3272,8 +3274,8 @@
   "centralpress.pt": "2026-12-15T23:45:56.945857+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-16T13:45:45.424433+00:00",
-  "Apoio fundo ambiental": "2026-12-16T13:45:45.424433+00:00"
+  "Sertã": "2026-12-16T14:45:58.228270+00:00",
+  "Apoio fundo ambiental": "2026-12-16T14:45:58.228270+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3936,31 +3938,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-16T13:45:45.424433+00:00",
+   "verificado": "2026-12-16T14:45:58.228270+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-16T13:45:45.424433+00:00",
+   "mudou": "2026-12-16T14:45:58.228270+00:00",
    "mudanca": {
     "mais": [
-     "Formação / Atelier / Oficinas",
-     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "EDITAL N.º 81/2026",
-     "EDITAL N.º74/ 2026",
-     "Mandato 2025/2529 EDITAL N.º153/2025",
-     "Caderno de Encargos.odt",
-     "DESPACHO",
-     "EDITAL N.º 68 / 2026"
+     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
     ],
     "menos": [],
-    "n_mais": 9,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4046,7 +4040,6 @@
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "EDITAL N",
-    "Mandato 2025/2529 EDITAL N.º153/2025",
     "Visita guiada à Vila de Pedrógão Pequeno",
     "Academia Sénior",
     "Caderno de Encargos.odt",
@@ -4058,7 +4051,8 @@
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
-    "ASA (Área de Serviço para Autocaravanas)"
+    "ASA (Área de Serviço para Autocaravanas)",
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4251,7 +4245,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-16T13:45:45.424433+00:00",
+   "verificado": "2026-12-16T14:45:58.228270+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4582,7 +4576,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-15T14:45:48.713951+00:00",
+   "verificado": "2026-12-16T14:45:58.228270+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4607,7 +4601,6 @@
     "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
-    "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simuladores",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
@@ -4644,6 +4637,7 @@
     "Subscrever Newsletter",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
+    "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (23 a 29 de novembro)",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
@@ -4655,7 +4649,6 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
-    "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
@@ -4671,8 +4664,8 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
-    "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4684,6 +4677,7 @@
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
+    "Saúde",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (9 a 15 de novembro)",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
@@ -4703,19 +4697,21 @@
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
    ],
-   "verificado": "2026-12-16T13:45:45.424433+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-16T14:45:58.228270+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-16T12:45:50.773828+00:00",
+   "mudou": "2026-12-16T14:45:58.228270+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
+     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
+     "Saúde"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
