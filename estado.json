@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "1c596c04950f5a4c": "2026-12-02T18:30:52.032695+00:00",
   "2adf5602eda8e79b": "2026-12-02T22:31:16.433191+00:00",
   "4f9856aec231d680": "2026-12-03T22:31:22.902833+00:00",
   "4bd794736badc78a": "2026-12-04T07:31:15.034500+00:00",
@@ -140,7 +139,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-16T17:45:49.540914+00:00"
+   "ultima": "2026-12-16T18:45:45.056009+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -500,20 +499,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-16T17:45:49.540914+00:00"
+   "ultima": "2026-12-16T18:45:45.056009+00:00"
   }
  },
  "ultima_descoberta": "2026-12-16",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-11T19:01:01.051701+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-11T19:01:01.051701+00:00",
@@ -1404,49 +1394,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T18:45:45.056009+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-14T18:45:50.711860+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-14T19:45:55.119427+00:00",
    "pesquisas": [
@@ -3262,12 +3221,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-16T18:45:45.056009+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-16T17:45:49.540914+00:00",
-  "contaspoupanca.pt": "2026-12-16T17:45:49.540914+00:00",
-  "centralpress.pt": "2026-12-16T17:45:49.540914+00:00"
+  "cm-serta.pt": "2026-12-16T18:45:45.056009+00:00",
+  "contaspoupanca.pt": "2026-12-16T18:45:45.056009+00:00",
+  "centralpress.pt": "2026-12-16T18:45:45.056009+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3276,8 +3275,8 @@
   "centralpress.pt": "2026-12-15T23:45:56.945857+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-16T17:45:49.540914+00:00",
-  "Apoio fundo ambiental": "2026-12-16T17:45:49.540914+00:00"
+  "Sertã": "2026-12-16T18:45:45.056009+00:00",
+  "Apoio fundo ambiental": "2026-12-16T18:45:45.056009+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3940,7 +3939,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-16T17:45:49.540914+00:00",
+   "verificado": "2026-12-16T18:45:45.056009+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4250,7 +4249,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-16T17:45:49.540914+00:00",
+   "verificado": "2026-12-16T18:45:45.056009+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4642,6 +4641,7 @@
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
+    "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "O que é a liberdade financeira e como a posso alcançar?",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
@@ -4670,7 +4670,6 @@
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Saúde",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (9 a 15 de novembro)",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
@@ -4689,16 +4688,16 @@
     "IMI",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-16T17:45:49.540914+00:00",
+   "verificado": "2026-12-16T18:45:45.056009+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-16T15:45:47.124048+00:00",
+   "mudou": "2026-12-16T18:45:45.056009+00:00",
    "mudanca": {
     "mais": [
-     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado"
+     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?"
     ],
     "menos": [],
     "n_mais": 1,
