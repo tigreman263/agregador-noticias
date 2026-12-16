@@ -140,7 +140,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-16T05:45:45.672477+00:00"
+   "ultima": "2026-12-16T07:45:47.017130+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -500,29 +500,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-16T06:45:52.985775+00:00"
+   "ultima": "2026-12-16T07:45:47.017130+00:00"
   }
  },
  "ultima_descoberta": "2026-12-15",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T18:00:52.765643+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-10T21:00:47.044964+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-10T22:00:51.715500+00:00",
@@ -1404,51 +1386,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T07:45:47.017130+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T07:45:47.017130+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-14T07:45:45.791353+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-14T08:45:53.005511+00:00",
    "pesquisas": [
@@ -3255,12 +3213,52 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-16T07:45:47.017130+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-16T06:45:52.985775+00:00",
-  "contaspoupanca.pt": "2026-12-15T22:45:49.809993+00:00",
-  "centralpress.pt": "2026-12-16T06:45:52.985775+00:00"
+  "cm-serta.pt": "2026-12-16T07:45:47.017130+00:00",
+  "contaspoupanca.pt": "2026-12-16T07:45:47.017130+00:00",
+  "centralpress.pt": "2026-12-16T07:45:47.017130+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3269,8 +3267,8 @@
   "centralpress.pt": "2026-12-15T23:45:56.945857+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-16T06:45:52.985775+00:00",
-  "Apoio fundo ambiental": "2026-12-16T06:45:52.985775+00:00"
+  "Sertã": "2026-12-16T07:45:47.017130+00:00",
+  "Apoio fundo ambiental": "2026-12-16T07:45:47.017130+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3933,7 +3931,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-15T22:45:49.809993+00:00",
+   "verificado": "2026-12-16T07:45:47.017130+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -3949,8 +3947,8 @@
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4055,7 +4053,7 @@
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "terça-feira, 15 dezembro 2026",
+    "quarta-feira, 16 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4244,25 +4242,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-15T22:45:49.809993+00:00",
+   "verificado": "2026-12-16T07:45:47.017130+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-15T18:45:53.979044+00:00",
+   "mudou": "2026-12-16T07:45:47.017130+00:00",
    "mudanca": {
-    "mais": [],
-    "menos": [
-     "Em atualização",
-     "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
-     "SERTÃ: Aldeia Natal responde aos desejos de miúdos e graúdos",
-     "SERTÃ/Castelo: Festa de Natal reúne gerações e anuncia novos projetos",
-     "SERTÃ: Incêndio numa habitação em Verdelhos faz três desalojados",
-     "SERTÃ/Saúde: SAP volta a estar encerrado durante 24 horas",
-     "Em atualização"
+    "mais": [
+     "quarta-feira, 16 dezembro 2026"
     ],
-    "n_mais": 0,
-    "n_menos": 7
+    "menos": [
+     "terça-feira, 15 dezembro 2026"
+    ],
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4583,14 +4577,13 @@
    "linhas_google": [
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
     "Perguntas e Respostas: O que acontece às suas ações e ETF se morrer? Há corretoras que vendem tudo",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
+    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Telecomunicações | Qual é a operadora mais barata este mês? (Dezembro 2026)",
     "Wall Street cai 3% num só dia e o PPR perde 5%",
-    "Subsídio de Natal: 5 formas de o usar antes que desapareça em poucos dias",
-    "Simuladores",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Combustíveis | Comparação de postos de combustíveis desta semana. Qual o mais barato?",
+    "Simuladores",
     "Depósitos a prazo já pagam 3,25%, mas a inflação subiu para 3,8%: onde estão os melhores juros em novembro",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
@@ -4620,6 +4613,7 @@
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
+    "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
     "Simulador de Orçamento Familiar",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
@@ -4631,13 +4625,13 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (19 a 25 de outubro)",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "O que é a liberdade financeira e como a posso alcançar?",
-    "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
@@ -4648,14 +4642,15 @@
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
     "Há pelo menos 44 lojas online falsas a preparar-se para enganar portugueses na Black Friday (e até o ChatGPT as recomenda)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
-    "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
     "Vamos a contas: \"O meu PPR não rende nada - Faço um novo ou reforço os que já tenho?\"",
+    "ELETRICIDADE | Qual é a empresa mais barata este mês? (Fevereiro 2026)",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
@@ -4679,22 +4674,24 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "IMI",
-    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)"
+    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-15T22:45:49.809993+00:00",
+   "verificado": "2026-12-16T07:45:47.017130+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-15T22:45:49.809993+00:00",
+   "mudou": "2026-12-16T07:45:47.017130+00:00",
    "mudanca": {
     "mais": [
-     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?"
+     "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
+     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
+     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
+     "ELETRICIDADE | Qual é a empresa mais barata este mês? (Fevereiro 2026)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 4,
     "n_menos": 0
    }
   }
