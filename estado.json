@@ -500,29 +500,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-16T15:45:47.124048+00:00"
+   "ultima": "2026-12-16T16:45:50.329120+00:00"
   }
  },
  "ultima_descoberta": "2026-12-16",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-11T17:00:50.070939+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-11T17:00:50.070939+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-11T18:00:49.604513+00:00",
@@ -1404,50 +1386,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T16:45:50.329120+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-16T16:45:50.329120+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-14T16:45:46.625931+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-14T17:45:46.442199+00:00",
    "pesquisas": [
@@ -3263,12 +3222,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-16T16:45:50.329120+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-16T15:45:47.124048+00:00",
-  "contaspoupanca.pt": "2026-12-16T15:45:47.124048+00:00",
-  "centralpress.pt": "2026-12-16T15:45:47.124048+00:00"
+  "cm-serta.pt": "2026-12-16T16:45:50.329120+00:00",
+  "contaspoupanca.pt": "2026-12-16T16:45:50.329120+00:00",
+  "centralpress.pt": "2026-12-16T16:45:50.329120+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3277,8 +3276,8 @@
   "centralpress.pt": "2026-12-15T23:45:56.945857+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-16T15:45:47.124048+00:00",
-  "Apoio fundo ambiental": "2026-12-16T15:45:47.124048+00:00"
+  "Sertã": "2026-12-16T16:45:50.329120+00:00",
+  "Apoio fundo ambiental": "2026-12-16T16:45:50.329120+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3941,15 +3940,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-16T15:45:47.124048+00:00",
+   "verificado": "2026-12-16T16:45:50.329120+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-16T15:45:47.124048+00:00",
+   "mudou": "2026-12-16T16:45:50.329120+00:00",
    "mudanca": {
     "mais": [
-     "Mandato 2025/2529 EDITAL N.º153/2025"
+     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
     ],
     "menos": [],
     "n_mais": 1,
@@ -3968,7 +3967,6 @@
     "XIV Rali Histórico Vila da Sertã",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
-    "Atendimento e apoio técnico a empresas e empreendedores",
     "Águas Residuais",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Percursos Pedestres",
@@ -4055,7 +4053,8 @@
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
-    "ASA (Área de Serviço para Autocaravanas)"
+    "ASA (Área de Serviço para Autocaravanas)",
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4175,11 +4174,20 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: José Luís Peixoto apresenta livro na biblioteca",
+    "Sertã",
+    "Beira Baixa",
+    "16-12-2026",
+    "No próximo dia 18 de dezembro",
+    "MAÇÃO: Nova edição do Curso de Treinador de Natação – Grau I",
+    "Mação",
+    "Médio Tejo",
+    "Desporto",
+    "16-12-2026",
     "VILA DE REI: Passeio de Natal em Motos reuniu perto de 100 participantes",
     "Beira Baixa",
     "Vila de Rei",
     "16-12-2026",
-    "Quinta edição realizou-se no passado dia 13 deste mês",
     "CERNACHE DO BONJARDIM: Festa de Natal do IVS celebra união da comunidade educativa",
     "Cernache do Bonjardim",
     "Beira Baixa",
@@ -4227,15 +4235,6 @@
     "Beira Baixa",
     "15-12-2026",
     "Última hora",
-    "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
-    "Ferreira do Zêzere",
-    "Médio Tejo",
-    "15-12-2026",
-    "Última hora",
-    "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro",
-    "Beira Baixa",
-    "Médio Tejo",
-    "15-12-2026",
     "1",
     "2",
     "3",
@@ -4249,37 +4248,30 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-16T15:45:47.124048+00:00",
+   "verificado": "2026-12-16T16:45:50.329120+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-16T15:45:47.124048+00:00",
+   "mudou": "2026-12-16T16:45:50.329120+00:00",
    "mudanca": {
     "mais": [
-     "CERNACHE DO BONJARDIM: Festa de Natal do IVS celebra união da comunidade educativa",
-     "Última hora",
-     "VILA DE REI: Passeio de Natal em Motos reuniu perto de 100 participantes",
-     "Vila de Rei",
-     "Quinta edição realizou-se no passado dia 13 deste mês",
-     "CERNACHE DO BONJARDIM: Festa de Natal do IVS celebra união da comunidade educativa",
-     "Cernache do Bonjardim",
-     "Última hora",
-     "GÓIS: Município assegura terreno para reforçar meios de combate a incêndios",
-     "Góis"
-    ],
-    "menos": [
-     "Há vários focos em explorações deste concelho e também no de Tomar",
-     "CASTANHEIRA DE PERA: \"Velho Neveiro\" é a grande novidade do \"Natal na Aldeia\"",
-     "Castanheira de Pera",
-     "SERTÃ/Concelho: GNR realiza buscas em vários locais",
+     "SERTÃ: José Luís Peixoto apresenta livro na biblioteca",
      "Sertã",
-     "SERTÃ: SFC rescinde contrato com Gonçalo Cruz",
-     "Sertã",
+     "No próximo dia 18 de dezembro",
+     "MAÇÃO: Nova edição do Curso de Treinador de Natação – Grau I",
+     "Mação",
      "Desporto"
     ],
-    "n_mais": 10,
-    "n_menos": 8
+    "menos": [
+     "Quinta edição realizou-se no passado dia 13 deste mês",
+     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+     "Ferreira do Zêzere",
+     "Última hora",
+     "REGIÃO: Manual reforça prevenção de incêndios junto às habitações no Centro"
+    ],
+    "n_mais": 6,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
@@ -4699,7 +4691,7 @@
     "IMI",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
    ],
-   "verificado": "2026-12-16T15:45:47.124048+00:00",
+   "verificado": "2026-12-16T16:45:50.329120+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
