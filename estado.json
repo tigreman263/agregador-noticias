@@ -15,7 +15,7 @@
  },
  "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-16",
+ "ultimo_resumo": "2026-12-17",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -138,7 +138,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T07:46:06.764183+00:00"
+   "ultima": "2026-12-17T08:45:58.296774+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -503,24 +503,6 @@
  },
  "ultima_descoberta": "2026-12-16",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T08:00:47.536370+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T09:00:45.974362+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-12T10:00:44.820328+00:00",
@@ -1402,49 +1384,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T08:45:58.296774+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T08:45:58.296774+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T08:45:52.977257+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T09:45:59.140380+00:00",
    "pesquisas": [
@@ -3257,12 +3217,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T08:45:58.296774+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T07:46:06.764183+00:00",
-  "contaspoupanca.pt": "2026-12-17T07:46:06.764183+00:00",
-  "centralpress.pt": "2026-12-17T07:46:06.764183+00:00"
+  "cm-serta.pt": "2026-12-17T08:45:58.296774+00:00",
+  "contaspoupanca.pt": "2026-12-17T08:45:58.296774+00:00",
+  "centralpress.pt": "2026-12-17T08:45:58.296774+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3271,8 +3273,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T07:46:06.764183+00:00",
-  "Apoio fundo ambiental": "2026-12-17T07:46:06.764183+00:00"
+  "Sertã": "2026-12-17T08:45:58.296774+00:00",
+  "Apoio fundo ambiental": "2026-12-17T08:45:58.296774+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3935,20 +3937,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T07:46:06.764183+00:00",
+   "verificado": "2026-12-17T08:45:58.296774+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T07:46:06.764183+00:00",
+   "mudou": "2026-12-17T08:45:58.296774+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled",
-     "Contratação Pública"
+     "EDITAL N.º 15 / 2026",
+     "Ficha técnica"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -3988,8 +3989,8 @@
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
-    "Untitled",
     "Abastecimento de água",
+    "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "EDITAL N.º84/2026",
     "Regulamentos",
@@ -4035,6 +4036,7 @@
     "Equipamentos Desportivos",
     "Tarifas",
     "Notícias",
+    "Ficha técnica",
     "EDITAL N.º74/ 2026",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
@@ -4046,7 +4048,6 @@
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
-    "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Untitled",
     "clds 5g",
@@ -4247,7 +4248,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T07:46:06.764183+00:00",
+   "verificado": "2026-12-17T08:45:58.296774+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4663,6 +4664,7 @@
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
+    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
@@ -4678,30 +4680,21 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\""
+    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?"
    ],
-   "verificado": "2026-12-17T07:46:06.764183+00:00",
+   "verificado": "2026-12-17T08:45:58.296774+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T07:46:06.764183+00:00",
+   "mudou": "2026-12-17T08:45:58.296774+00:00",
    "mudanca": {
     "mais": [
-     "Podcast",
-     "Crédito à habitação",
-     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
-     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
-     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
-     "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?",
-     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
-     "Certificados de Aforro vão render taxa de juro máxima em setembro",
-     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
+     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
     ],
     "menos": [],
-    "n_mais": 9,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
