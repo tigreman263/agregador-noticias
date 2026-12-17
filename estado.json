@@ -13,7 +13,8 @@
   "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
   "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
   "de971222c109e038": "2026-12-17T11:45:43.656844+00:00",
-  "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00"
+  "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00",
+  "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00"
  },
  "resumo": [
   {
@@ -61,6 +62,29 @@
     "7b3f315ea67583a0"
    ],
    "ts": "2026-12-17T13:45:51.116924+00:00"
+  },
+  {
+   "titulo": "NELAS: 23 municípios recebem apoio de 6,8 milhões de euros para recuperar rios e ribeiras",
+   "link": "https://sapo.pt/artigo/nelas-23-municipios-recebem-apoio-de-6-8-milhoes-de-euros-para-recuperar-rios-e-ribeiras-6b2400a2f3c67605f05bc0d8",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-17T15:32:25+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "7d8ea148f8274df8"
+   ],
+   "ts": "2026-12-17T15:45:54.051998+00:00"
   }
  ],
  "adiados": [],
@@ -87,7 +111,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "75b91fb5a492f648",
     "9523fbf672fbaac5",
     "9e3ed9592a66279a",
     "262b6d4a3e5cf6a9",
@@ -106,14 +129,15 @@
     "434411504fcb9fb2",
     "d656e19894464de8",
     "bbc95a2c90fc7dd6",
-    "f554791e3bf44c2d"
+    "f554791e3bf44c2d",
+    "7d8ea148f8274df8"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-13T09:00:48.168993+00:00"
+   "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -187,7 +211,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T14:45:53.835036+00:00"
+   "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -535,7 +559,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T14:45:53.835036+00:00"
+   "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
   "lisboa.pt": {
    "nome": "Municipio de Lisboa",
@@ -547,7 +571,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-17T13:45:51.116924+00:00"
+   "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -559,29 +583,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-17T13:45:51.116924+00:00"
+   "ultima": "2026-12-17T15:45:54.051998+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T09:00:48.168993+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T09:00:48.168993+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-13T10:00:46.985317+00:00",
@@ -1463,51 +1469,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T15:45:54.051998+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T15:45:54.051998+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T15:45:47.079313+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T16:45:58.445148+00:00",
    "pesquisas": [
@@ -3321,12 +3303,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T15:45:54.051998+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 641,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Médio Tejo: ReadTimeout: HTTPSConnectionPool(host='mediotejo.net', port=443): Read timed out. (read timeout=20)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T14:45:53.835036+00:00",
-  "contaspoupanca.pt": "2026-12-17T14:45:53.835036+00:00",
-  "centralpress.pt": "2026-12-17T14:45:53.835036+00:00"
+  "cm-serta.pt": "2026-12-17T15:45:54.051998+00:00",
+  "contaspoupanca.pt": "2026-12-17T15:45:54.051998+00:00",
+  "centralpress.pt": "2026-12-17T15:45:54.051998+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3335,8 +3359,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T14:45:53.835036+00:00",
-  "Apoio fundo ambiental": "2026-12-17T14:45:53.835036+00:00"
+  "Sertã": "2026-12-17T15:45:54.051998+00:00",
+  "Apoio fundo ambiental": "2026-12-17T15:45:54.051998+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3999,15 +4023,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T14:45:53.835036+00:00",
+   "verificado": "2026-12-17T15:45:54.051998+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T12:45:45.551201+00:00",
+   "mudou": "2026-12-17T15:45:54.051998+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "clds 5g"
     ],
     "menos": [],
     "n_mais": 1,
@@ -4015,7 +4039,6 @@
    },
    "linhas_google": [
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4113,7 +4136,8 @@
     "DESPACHO",
     "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Untitled"
+    "Untitled",
+    "clds 5g"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4224,18 +4248,6 @@
     "Última hora",
     "SERTÃ: Bombeiros querem ampliar quartel",
     "Última hora",
-    "CERNACHE DO BONJARDIM: Festa de Natal do IVS celebra união da comunidade educativa",
-    "Última hora",
-    "FERREIRA DO ZÊZERE: Gripe das aves pode atingir um milhão de aves",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Passeio Trilhos do Condestável juntou 400 participantes",
-    "Última hora",
-    "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
-    "Última hora",
-    "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
@@ -4277,7 +4289,6 @@
     "Cernache do Bonjardim",
     "Beira Baixa",
     "16-12-2026",
-    "Última hora",
     "GÓIS: Município assegura terreno para reforçar meios de combate a incêndios",
     "Góis",
     "Região",
@@ -4286,7 +4297,6 @@
     "Ferreira do Zêzere",
     "Médio Tejo",
     "16-12-2026",
-    "Última hora",
     "VILA DE REI: Festival de Natal reuniu escolas de natação",
     "Vila de Rei",
     "Beira Baixa",
@@ -4297,7 +4307,6 @@
     "Beira Baixa",
     "Sertã",
     "16-12-2026",
-    "Última hora",
     "OLEIROS: Dia Internacional das Pessoas com Deficiência foi assinalado",
     "Oleiros",
     "Beira Baixa",
@@ -4319,21 +4328,33 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T14:45:53.835036+00:00",
+   "verificado": "2026-12-17T15:45:54.051998+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-17T13:45:51.116924+00:00",
+   "mudou": "2026-12-17T15:45:54.051998+00:00",
    "mudanca": {
-    "mais": [
-     "Vereador do Chega, José Nunes, também pediu pontos de situação sobre estado de estradas"
-    ],
+    "mais": [],
     "menos": [
-     "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas"
+     "CERNACHE DO BONJARDIM: Festa de Natal do IVS celebra união da comunidade educativa",
+     "Última hora",
+     "FERREIRA DO ZÊZERE: Gripe das aves pode atingir um milhão de aves",
+     "Última hora",
+     "CERNACHE DO BONJARDIM: Passeio Trilhos do Condestável juntou 400 participantes",
+     "Última hora",
+     "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
+     "Última hora",
+     "CERNACHE DO BONJARDIM: Queima descontrolada provoca incêndio",
+     "Última hora",
+     "FERREIRA DO ZÊZERE: Após inauguração do Centro de Saúde o foco vai para o reforço de equipas",
+     "Última hora",
+     "Última hora",
+     "Última hora",
+     "Última hora"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 0,
+    "n_menos": 15
    },
    "via": "site",
    "erro_site": "",
@@ -4753,7 +4774,7 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-17T14:45:53.835036+00:00",
+   "verificado": "2026-12-17T15:45:54.051998+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
