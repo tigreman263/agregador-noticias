@@ -163,7 +163,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T11:45:43.656844+00:00"
+   "ultima": "2026-12-17T12:45:45.551201+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -511,7 +511,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T11:45:43.656844+00:00"
+   "ultima": "2026-12-17T12:45:45.551201+00:00"
   },
   "lisboa.pt": {
    "nome": "Municipio de Lisboa",
@@ -523,38 +523,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-17T11:45:43.656844+00:00"
+   "ultima": "2026-12-17T12:45:45.551201+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T22:00:44.756216+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T22:00:44.756216+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T07:00:52.193734+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-13T07:00:52.193734+00:00",
@@ -1427,49 +1400,36 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T12:45:45.551201+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T12:45:45.551201+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T12:45:45.551201+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T12:45:47.969614+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T13:45:53.199701+00:00",
    "pesquisas": [
@@ -3288,12 +3248,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T12:45:45.551201+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T11:45:43.656844+00:00",
-  "contaspoupanca.pt": "2026-12-17T11:45:43.656844+00:00",
-  "centralpress.pt": "2026-12-17T11:45:43.656844+00:00"
+  "cm-serta.pt": "2026-12-17T12:45:45.551201+00:00",
+  "contaspoupanca.pt": "2026-12-17T12:45:45.551201+00:00",
+  "centralpress.pt": "2026-12-17T12:45:45.551201+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3302,8 +3302,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T11:45:43.656844+00:00",
-  "Apoio fundo ambiental": "2026-12-17T11:45:43.656844+00:00"
+  "Sertã": "2026-12-17T12:45:45.551201+00:00",
+  "Apoio fundo ambiental": "2026-12-17T12:45:45.551201+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3966,15 +3966,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T11:45:43.656844+00:00",
+   "verificado": "2026-12-17T12:45:45.551201+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T11:45:43.656844+00:00",
+   "mudou": "2026-12-17T12:45:45.551201+00:00",
    "mudanca": {
     "mais": [
-     "clds 5g"
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 1,
@@ -3982,6 +3982,7 @@
    },
    "linhas_google": [
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4079,8 +4080,7 @@
     "DESPACHO",
     "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Untitled",
-    "clds 5g"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4185,6 +4185,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
+    "Última hora",
     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
     "Última hora",
     "SERTÃ: Bombeiros querem ampliar quartel",
@@ -4205,6 +4207,14 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
+    "Notícias",
+    "Beira Baixa",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "17-12-2026",
+    "Última hora",
+    "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas",
     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4212,7 +4222,6 @@
     "Pedrógão Grande",
     "17-12-2026",
     "Última hora",
-    "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal",
     "SERTÃ: Bombeiros querem ampliar quartel",
     "Sertã",
     "Beira Baixa",
@@ -4264,10 +4273,6 @@
     "Figueiró dos Vinhos",
     "Região",
     "16-12-2026",
-    "OLEIROS: Concelho recebeu simulacro de incêndio",
-    "Oleiros",
-    "Beira Baixa",
-    "16-12-2026",
     "1",
     "2",
     "3",
@@ -4281,27 +4286,30 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T11:45:43.656844+00:00",
+   "verificado": "2026-12-17T12:45:45.551201+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-17T11:45:43.656844+00:00",
+   "mudou": "2026-12-17T12:45:45.551201+00:00",
    "mudanca": {
     "mais": [
-     "PEDRÓGÃO GRANDE: Entre balanços e reivindicações para o futuro",
-     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
-     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
+     "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
+     "Última hora",
+     "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
+     "Notícias",
      "Cernache do Bonjardim",
-     "Pedrógão Grande",
-     "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal"
+     "Sertã",
+     "Última hora",
+     "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas"
     ],
     "menos": [
-     "Cerimónia dos 110 anos ficou marcada por promoções e bênção de viaturas",
-     "SERTÃ: Bombeiros vão beneficiar de apoios diversos"
+     "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal",
+     "OLEIROS: Concelho recebeu simulacro de incêndio",
+     "Oleiros"
     ],
-    "n_mais": 6,
-    "n_menos": 2
+    "n_mais": 8,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4625,12 +4633,13 @@
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
+    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens",
     "Podcast",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
     "Simulador de amortização crédito à habitação",
@@ -4647,7 +4656,6 @@
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
-    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
@@ -4657,6 +4665,7 @@
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Crédito à habitação",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
+    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Subscrever Newsletter",
     "Simulador de IRS: Quanto devolve o seu município?",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
@@ -4703,7 +4712,6 @@
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
-    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
@@ -4712,28 +4720,29 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
+    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "PodTEXT | A minha vida não está estável, devo fazer um PPR ou ETF para ter mais equilíbrio?",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-17T11:45:43.656844+00:00",
+   "verificado": "2026-12-17T12:45:45.551201+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T09:45:54.533307+00:00",
+   "mudou": "2026-12-17T12:45:45.551201+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\""
+     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
+     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
