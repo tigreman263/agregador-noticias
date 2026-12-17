@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "4f9856aec231d680": "2026-12-03T22:31:22.902833+00:00",
   "4bd794736badc78a": "2026-12-04T07:31:15.034500+00:00",
   "434411504fcb9fb2": "2026-12-04T10:30:46.040013+00:00",
   "d656e19894464de8": "2026-12-04T12:30:46.086239+00:00",
@@ -571,7 +570,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-17T21:41:43.634799+00:00"
+   "ultima": "2026-12-17T22:45:51.461409+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -583,7 +582,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-17T21:41:43.634799+00:00"
+   "ultima": "2026-12-17T22:45:51.461409+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
@@ -1490,46 +1489,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T22:45:49.809993+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T23:45:57.189332+00:00",
    "pesquisas": [
@@ -3347,12 +3306,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T22:45:51.461409+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T21:41:43.634799+00:00",
-  "contaspoupanca.pt": "2026-12-17T21:41:43.634799+00:00",
-  "centralpress.pt": "2026-12-17T21:41:43.634799+00:00"
+  "cm-serta.pt": "2026-12-17T22:45:51.461409+00:00",
+  "contaspoupanca.pt": "2026-12-17T22:45:51.461409+00:00",
+  "centralpress.pt": "2026-12-17T22:45:51.461409+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3360,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T21:41:43.634799+00:00",
-  "Apoio fundo ambiental": "2026-12-17T21:41:43.634799+00:00"
+  "Sertã": "2026-12-17T22:45:51.461409+00:00",
+  "Apoio fundo ambiental": "2026-12-17T22:45:51.461409+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,7 +4024,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T21:41:43.634799+00:00",
+   "verificado": "2026-12-17T22:45:51.461409+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4333,7 +4332,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T21:41:43.634799+00:00",
+   "verificado": "2026-12-17T22:45:51.461409+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4679,6 +4678,7 @@
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
+    "Simulador de amortização crédito à habitação",
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "Pedro Andersson",
     "PPR",
@@ -4688,7 +4688,6 @@
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "Política de Privacidade",
-    "Simulador de amortização crédito à habitação",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
@@ -4765,7 +4764,7 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-17T21:41:43.634799+00:00",
+   "verificado": "2026-12-17T22:45:51.461409+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
