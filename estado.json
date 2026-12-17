@@ -187,7 +187,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T13:45:51.116924+00:00"
+   "ultima": "2026-12-17T14:45:53.835036+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -535,7 +535,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T13:45:51.116924+00:00"
+   "ultima": "2026-12-17T14:45:53.835036+00:00"
   },
   "lisboa.pt": {
    "nome": "Municipio de Lisboa",
@@ -564,15 +564,6 @@
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-13T08:00:45.248463+00:00",
-   "titulo": "OE2027: Governo alarga tarifa social de energia e reforça Vale Eficiência",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVRvV2tRUFlmQ0dlNmlPamFfQndBNlZ2YmJ6cjZoUndsZHdyYWN0UkFuRVkxWVl3Nk1DSkV0a1VQNHJpX1VJN0p3Wi1HTzlnbGFodjgxdWt0M0NBeFkwazFlamNGSFBKOVNrVlNPVDY0SmI3blJkaHJybHMwZFk2M2RWQVNYVFRMVUJJam05ZW00Ulp6aXJ3UUVxT2NnNEtyOUQ0TXZMT1BscDBGZkE?oc=5",
-   "fonte": "A voz do Algarve",
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-13T09:00:48.168993+00:00",
@@ -1463,53 +1454,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T14:45:53.835036+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T14:45:48.713951+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T15:45:47.079313+00:00",
    "pesquisas": [
@@ -3323,12 +3279,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T14:45:53.835036+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 554,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T13:45:51.116924+00:00",
-  "contaspoupanca.pt": "2026-12-17T13:45:51.116924+00:00",
-  "centralpress.pt": "2026-12-17T13:45:51.116924+00:00"
+  "cm-serta.pt": "2026-12-17T14:45:53.835036+00:00",
+  "contaspoupanca.pt": "2026-12-17T14:45:53.835036+00:00",
+  "centralpress.pt": "2026-12-17T14:45:53.835036+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3337,8 +3335,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T13:45:51.116924+00:00",
-  "Apoio fundo ambiental": "2026-12-17T13:45:51.116924+00:00"
+  "Sertã": "2026-12-17T14:45:53.835036+00:00",
+  "Apoio fundo ambiental": "2026-12-17T14:45:53.835036+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4001,7 +3999,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T13:45:51.116924+00:00",
+   "verificado": "2026-12-17T14:45:53.835036+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4321,7 +4319,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T13:45:51.116924+00:00",
+   "verificado": "2026-12-17T14:45:53.835036+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4634,7 +4632,7 @@
     "Esses cookies nos ajudam a entender como os visitantes interagem com nosso site, obter estatísticas de acessos e utilizadores para fornecer uma melhor análise geral.",
     "Aceitar"
    ],
-   "verificado": "2026-12-16T14:45:58.228270+00:00",
+   "verificado": "2026-12-17T14:45:53.835036+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4657,6 +4655,7 @@
     "Contas-Poupança | Dê um aumento a si próprio",
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
+    "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
@@ -4752,19 +4751,18 @@
     "PodTEXT | A minha vida não está estável, devo fazer um PPR ou ETF para ter mais equilíbrio?",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-17T13:45:51.116924+00:00",
+   "verificado": "2026-12-17T14:45:53.835036+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T13:45:51.116924+00:00",
+   "mudou": "2026-12-17T14:45:53.835036+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
+     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças"
     ],
     "menos": [],
     "n_mais": 1,
