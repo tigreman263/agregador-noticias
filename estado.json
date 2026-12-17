@@ -11,9 +11,34 @@
   "f554791e3bf44c2d": "2026-12-06T16:30:45.610400+00:00",
   "49c1a626639d9560": "2026-12-12T17:00:45.086209+00:00",
   "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
-  "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00"
+  "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
+  "de971222c109e038": "2026-12-17T11:45:43.656844+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREppbHN1Ni0tNnFsYnJQN2hVaXBJOTJoVDZ5LXlMU0F0YzBWa1hPUXFyWjFLeGl3YmpYc1hETnJJZXVCZU9oakpFOUJaMlpsY2NfbmtKUWJnemNsakNyZGtDVTQxNTdHMldJR0FxRzRJSHRGcVBDUldhbjhWZmd4dmdER0JNaXJxM284MUEyTWswb3VlbUk5U1N4SjRNOVVSZTFQSnFGblFIcU1INnJUN3ZaSXRmX2tpR0pBaU9jeG9tZw?oc=5",
+   "dominio": "lisboa.pt",
+   "fonte": "Municipio de Lisboa",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-17T08:56:16+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "de971222c109e038"
+   ],
+   "ts": "2026-12-17T11:45:43.656844+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-17",
  "sugeridas": {},
@@ -138,7 +163,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T10:45:45.495503+00:00"
+   "ultima": "2026-12-17T11:45:43.656844+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -486,29 +511,23 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T10:45:45.495503+00:00"
+   "ultima": "2026-12-17T11:45:43.656844+00:00"
+  },
+  "lisboa.pt": {
+   "nome": "Municipio de Lisboa",
+   "site": "https://www.lisboa.pt",
+   "ids": [
+    "de971222c109e038"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
+   "ultima": "2026-12-17T11:45:43.656844+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T18:00:56.778370+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T19:00:47.035734+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-12T22:00:44.756216+00:00",
@@ -1390,49 +1409,27 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T11:45:43.656844+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T11:45:43.656844+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T11:45:52.243115+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T12:45:47.969614+00:00",
    "pesquisas": [
@@ -3249,22 +3246,64 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T11:45:43.656844+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 658,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 558,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T10:45:45.495503+00:00",
-  "contaspoupanca.pt": "2026-12-17T10:45:45.495503+00:00",
-  "centralpress.pt": "2026-12-17T10:45:45.495503+00:00"
+  "cm-serta.pt": "2026-12-17T11:45:43.656844+00:00",
+  "contaspoupanca.pt": "2026-12-17T11:45:43.656844+00:00",
+  "centralpress.pt": "2026-12-17T11:45:43.656844+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-16T10:45:50.720658+00:00",
-  "contaspoupanca.pt": "2026-12-16T10:45:50.720658+00:00",
+  "cm-serta.pt": "2026-12-17T11:45:43.468239+00:00",
+  "contaspoupanca.pt": "2026-12-17T11:45:43.468239+00:00",
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T10:45:45.495503+00:00",
-  "Apoio fundo ambiental": "2026-12-17T10:45:45.495503+00:00"
+  "Sertã": "2026-12-17T11:45:43.656844+00:00",
+  "Apoio fundo ambiental": "2026-12-17T11:45:43.656844+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3927,15 +3966,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T10:45:45.495503+00:00",
+   "verificado": "2026-12-17T11:45:43.656844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T10:45:45.495503+00:00",
+   "mudou": "2026-12-17T11:45:43.656844+00:00",
    "mudanca": {
     "mais": [
-     "Contratação Pública"
+     "clds 5g"
     ],
     "menos": [],
     "n_mais": 1,
@@ -3943,7 +3982,6 @@
    },
    "linhas_google": [
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4041,7 +4079,8 @@
     "DESPACHO",
     "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Untitled"
+    "Untitled",
+    "clds 5g"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4127,6 +4166,7 @@
     "SERTÃ: AM destaca louvor aos combatentes e valores democráticos e humanos",
     "CERNACHE DO BONJARDIM/Avinharte: Quando uma boa história vende um vinho",
     "CERNACHE DO BONJARDIM: O impacto dos produtores de vinho no desenvolvimento local",
+    "PEDRÓGÃO GRANDE: Entre balanços e reivindicações para o futuro",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4144,6 +4184,8 @@
     "SINGULARES: Julieta Coelho – “Vou correr até que as pernas o permitam”",
     "Agenda Cultural",
     "Ouvir online",
+    "Última hora",
+    "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
     "Última hora",
     "SERTÃ: Bombeiros querem ampliar quartel",
     "Última hora",
@@ -4163,12 +4205,19 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "Pedrógão Grande",
+    "17-12-2026",
+    "Última hora",
+    "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal",
     "SERTÃ: Bombeiros querem ampliar quartel",
     "Sertã",
     "Beira Baixa",
     "16-12-2026",
     "Última hora",
-    "Cerimónia dos 110 anos ficou marcada por promoções e bênção de viaturas",
     "SERTÃ: José Luís Peixoto apresenta livro na biblioteca",
     "Sertã",
     "Beira Baixa",
@@ -4219,11 +4268,6 @@
     "Oleiros",
     "Beira Baixa",
     "16-12-2026",
-    "SERTÃ: Bombeiros vão beneficiar de apoios diversos",
-    "Sertã",
-    "Beira Baixa",
-    "15-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4237,21 +4281,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T10:45:45.495503+00:00",
+   "verificado": "2026-12-17T11:45:43.656844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-17T07:46:06.764183+00:00",
+   "mudou": "2026-12-17T11:45:43.656844+00:00",
    "mudanca": {
     "mais": [
-     "quinta-feira, 17 dezembro 2026"
+     "PEDRÓGÃO GRANDE: Entre balanços e reivindicações para o futuro",
+     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
+     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
+     "Cernache do Bonjardim",
+     "Pedrógão Grande",
+     "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal"
     ],
     "menos": [
-     "quarta-feira, 16 dezembro 2026"
+     "Cerimónia dos 110 anos ficou marcada por promoções e bênção de viaturas",
+     "SERTÃ: Bombeiros vão beneficiar de apoios diversos"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 6,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4671,7 +4721,7 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-17T10:45:45.495503+00:00",
+   "verificado": "2026-12-17T11:45:43.656844+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
