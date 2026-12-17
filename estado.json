@@ -138,7 +138,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T08:45:58.296774+00:00"
+   "ultima": "2026-12-17T09:45:54.533307+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -256,7 +256,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência: famílias elegíveis já estão a ser contactadas",
-   "ultima": "2026-12-16T09:45:46.419837+00:00"
+   "ultima": "2026-12-17T09:45:54.533307+00:00"
   },
   "tribunadoagreste.com.br": {
    "nome": "Tribuna do Agreste",
@@ -281,18 +281,6 @@
    ],
    "exemplo": "Canadá destina US$ 400 milhões a fundo ambiental criado por Lula",
    "ultima": "2026-11-21T09:30:59.051467+00:00"
-  },
-  "sertaodaparaiba.com.br": {
-   "nome": "Portal Sertão da Paraíba",
-   "site": "https://www.sertaodaparaiba.com.br",
-   "ids": [
-    "d9402e01ccfba120"
-   ],
-   "pesquisas": [
-    "Sertã"
-   ],
-   "exemplo": "Câmara aprova proposta para fortalecer a agricultura urbana e a segurança alimentar",
-   "ultima": "2026-11-17T09:30:54.172564+00:00"
   },
   "jornalptgreen.pt": {
    "nome": "Jornal PT Green",
@@ -498,29 +486,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T07:46:06.764183+00:00"
+   "ultima": "2026-12-17T09:45:54.533307+00:00"
   }
  },
- "ultima_descoberta": "2026-12-16",
+ "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T10:00:44.820328+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T16:00:46.755108+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-12T18:00:56.778370+00:00",
@@ -1402,51 +1372,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T09:45:54.533307+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T09:45:54.533307+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T09:45:59.140380+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T10:45:44.750530+00:00",
    "pesquisas": [
@@ -3259,12 +3205,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T09:45:54.533307+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 652,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T08:45:58.296774+00:00",
-  "contaspoupanca.pt": "2026-12-17T08:45:58.296774+00:00",
-  "centralpress.pt": "2026-12-17T08:45:58.296774+00:00"
+  "cm-serta.pt": "2026-12-17T09:45:54.533307+00:00",
+  "contaspoupanca.pt": "2026-12-17T09:45:54.533307+00:00",
+  "centralpress.pt": "2026-12-17T09:45:54.533307+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3273,8 +3259,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T08:45:58.296774+00:00",
-  "Apoio fundo ambiental": "2026-12-17T08:45:58.296774+00:00"
+  "Sertã": "2026-12-17T09:45:54.533307+00:00",
+  "Apoio fundo ambiental": "2026-12-17T09:45:54.533307+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3937,16 +3923,16 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T08:45:58.296774+00:00",
+   "verificado": "2026-12-17T09:45:54.533307+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T08:45:58.296774+00:00",
+   "mudou": "2026-12-17T09:45:54.533307+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º 15 / 2026",
-     "Ficha técnica"
+     "Untitled",
+     "Untitled"
     ],
     "menos": [],
     "n_mais": 2,
@@ -3989,7 +3975,9 @@
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
+    "Untitled",
     "Abastecimento de água",
+    "Untitled",
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "EDITAL N.º84/2026",
@@ -4050,9 +4038,7 @@
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "Untitled",
-    "clds 5g",
-    "EDITAL N.º 68 / 2026",
-    "Junta de Freguesia do Troviscal"
+    "clds 5g"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4248,7 +4234,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T08:45:58.296774+00:00",
+   "verificado": "2026-12-17T09:45:54.533307+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4584,9 +4570,9 @@
     "Contas-Poupança | Dê um aumento a si próprio",
     "Comprei um carro elétrico: as contas, os receios e as surpresas",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
+    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
@@ -4615,11 +4601,11 @@
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
-    "Simulador de IRS: Quanto devolve o seu município?",
+    "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Crédito à habitação",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
-    "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Subscrever Newsletter",
+    "Simulador de IRS: Quanto devolve o seu município?",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
@@ -4637,7 +4623,6 @@
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "O que é a liberdade financeira e como a posso alcançar?",
-    "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
@@ -4652,6 +4637,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (11 a 17 de maio)",
     "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
+    "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4668,6 +4654,7 @@
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
+    "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
@@ -4679,19 +4666,18 @@
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?"
+    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-17T08:45:58.296774+00:00",
+   "verificado": "2026-12-17T09:45:54.533307+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T08:45:58.296774+00:00",
+   "mudou": "2026-12-17T09:45:54.533307+00:00",
    "mudanca": {
     "mais": [
-     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
+     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\""
     ],
     "menos": [],
     "n_mais": 1,
