@@ -138,7 +138,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T09:45:54.533307+00:00"
+   "ultima": "2026-12-17T10:45:45.495503+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -486,20 +486,11 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T09:45:54.533307+00:00"
+   "ultima": "2026-12-17T10:45:45.495503+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-12T18:00:56.778370+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-12T18:00:56.778370+00:00",
@@ -1390,49 +1381,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T10:45:45.495503+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T10:45:44.750530+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T11:45:52.243115+00:00",
    "pesquisas": [
@@ -3245,12 +3205,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T10:45:45.495503+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 835,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 735,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T09:45:54.533307+00:00",
-  "contaspoupanca.pt": "2026-12-17T09:45:54.533307+00:00",
-  "centralpress.pt": "2026-12-17T09:45:54.533307+00:00"
+  "cm-serta.pt": "2026-12-17T10:45:45.495503+00:00",
+  "contaspoupanca.pt": "2026-12-17T10:45:45.495503+00:00",
+  "centralpress.pt": "2026-12-17T10:45:45.495503+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3259,8 +3263,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T09:45:54.533307+00:00",
-  "Apoio fundo ambiental": "2026-12-17T09:45:54.533307+00:00"
+  "Sertã": "2026-12-17T10:45:45.495503+00:00",
+  "Apoio fundo ambiental": "2026-12-17T10:45:45.495503+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3923,19 +3927,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T09:45:54.533307+00:00",
+   "verificado": "2026-12-17T10:45:45.495503+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-17T09:45:54.533307+00:00",
+   "mudou": "2026-12-17T10:45:45.495503+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled"
+     "Contratação Pública"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4036,9 +4039,9 @@
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
+    "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Untitled",
-    "clds 5g"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4234,7 +4237,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T09:45:54.533307+00:00",
+   "verificado": "2026-12-17T10:45:45.495503+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4668,7 +4671,7 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-17T09:45:54.533307+00:00",
+   "verificado": "2026-12-17T10:45:45.495503+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
