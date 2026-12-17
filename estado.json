@@ -12,7 +12,8 @@
   "49c1a626639d9560": "2026-12-12T17:00:45.086209+00:00",
   "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
   "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
-  "de971222c109e038": "2026-12-17T11:45:43.656844+00:00"
+  "de971222c109e038": "2026-12-17T11:45:43.656844+00:00",
+  "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00"
  },
  "resumo": [
   {
@@ -37,6 +38,29 @@
     "de971222c109e038"
    ],
    "ts": "2026-12-17T11:45:43.656844+00:00"
+  },
+  {
+   "titulo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1FRRFo5RGdueTJ0ZWZzZi1nWmtNY0t6MXdZTDNMdFBhUnJrdmVMZEtyLWh5RVNHRElWR2hXS2tZcnVlSVR0bGhwaTZfaTFMV1AyUGc4SXpVdEdFNXdfTVhndjFyUVdFbVRFdURjaUtpU2dQN293ek1hamZzYW9LSVEwYzlKb1FPSGdVYUhQMnRob0syV3BqR1BJWl9Hb0xBUnRhMDNMektGVDN2Nzk1LVlwTkxDZjNvVnc?oc=5",
+   "dominio": "expresso.pt",
+   "fonte": "Expresso",
+   "confiavel": false,
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Vale Eficiência"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-17T13:00:00+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "7b3f315ea67583a0"
+   ],
+   "ts": "2026-12-17T13:45:51.116924+00:00"
   }
  ],
  "adiados": [],
@@ -163,7 +187,7 @@
     "Sertã"
    ],
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
-   "ultima": "2026-12-17T12:45:45.551201+00:00"
+   "ultima": "2026-12-17T13:45:51.116924+00:00"
   },
   "radionovaantena.com": {
    "nome": "Rádio Nova Antena",
@@ -511,7 +535,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T12:45:45.551201+00:00"
+   "ultima": "2026-12-17T13:45:51.116924+00:00"
   },
   "lisboa.pt": {
    "nome": "Municipio de Lisboa",
@@ -523,29 +547,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-17T12:45:45.551201+00:00"
+   "ultima": "2026-12-17T13:45:51.116924+00:00"
+  },
+  "expresso.pt": {
+   "nome": "Expresso",
+   "site": "https://expresso.pt",
+   "ids": [
+    "7b3f315ea67583a0"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
+   "ultima": "2026-12-17T13:45:51.116924+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T07:00:52.193734+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T08:00:45.248463+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-13T08:00:45.248463+00:00",
@@ -1427,50 +1445,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T13:45:51.116924+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T13:45:51.116924+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T13:45:53.199701+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T14:45:48.713951+00:00",
    "pesquisas": [
@@ -3288,12 +3283,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T13:45:51.116924+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T12:45:45.551201+00:00",
-  "contaspoupanca.pt": "2026-12-17T12:45:45.551201+00:00",
-  "centralpress.pt": "2026-12-17T12:45:45.551201+00:00"
+  "cm-serta.pt": "2026-12-17T13:45:51.116924+00:00",
+  "contaspoupanca.pt": "2026-12-17T13:45:51.116924+00:00",
+  "centralpress.pt": "2026-12-17T13:45:51.116924+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3302,8 +3337,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T12:45:45.551201+00:00",
-  "Apoio fundo ambiental": "2026-12-17T12:45:45.551201+00:00"
+  "Sertã": "2026-12-17T13:45:51.116924+00:00",
+  "Apoio fundo ambiental": "2026-12-17T13:45:51.116924+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3966,7 +4001,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T12:45:45.551201+00:00",
+   "verificado": "2026-12-17T13:45:51.116924+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4214,7 +4249,7 @@
     "Sertã",
     "17-12-2026",
     "Última hora",
-    "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas",
+    "Vereador do Chega, José Nunes, também pediu pontos de situação sobre estado de estradas",
     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4286,30 +4321,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T12:45:45.551201+00:00",
+   "verificado": "2026-12-17T13:45:51.116924+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-17T12:45:45.551201+00:00",
+   "mudou": "2026-12-17T13:45:51.116924+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
-     "Última hora",
-     "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
-     "Notícias",
-     "Cernache do Bonjardim",
-     "Sertã",
-     "Última hora",
-     "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas"
+     "Vereador do Chega, José Nunes, também pediu pontos de situação sobre estado de estradas"
     ],
     "menos": [
-     "Foram apreendidas armas, viaturas, droga e cinco toneladas de cobre em operação especial de prevenção criminal",
-     "OLEIROS: Concelho recebeu simulacro de incêndio",
-     "Oleiros"
+     "Vereador do Chega, José Nunes, também pede pontos de situação sobre estado de estradas"
     ],
-    "n_mais": 8,
-    "n_menos": 3
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4636,7 +4662,6 @@
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
-    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens",
     "Podcast",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
@@ -4646,9 +4671,9 @@
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "Pedro Andersson",
     "PPR",
-    "Subscrever Newsletter “Contas-poupança”",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Subscrever Newsletter “Contas-poupança”",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "Política de Privacidade",
@@ -4692,6 +4717,7 @@
     "Previstas grandes descidas dos combustíveis na semana que vem",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
+    "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "Potência contratada: veja em 5 minutos se está a pagar a mais na eletricidade",
@@ -4710,7 +4736,6 @@
     "Simulador de Orçamento Familiar",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
-    "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
@@ -4727,22 +4752,22 @@
     "PodTEXT | A minha vida não está estável, devo fazer um PPR ou ETF para ter mais equilíbrio?",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
+    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-17T12:45:45.551201+00:00",
+   "verificado": "2026-12-17T13:45:51.116924+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T12:45:45.551201+00:00",
+   "mudou": "2026-12-17T13:45:51.116924+00:00",
    "mudanca": {
     "mais": [
-     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
-     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar"
+     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
