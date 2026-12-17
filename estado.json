@@ -571,7 +571,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-17T17:45:50.696166+00:00"
+   "ultima": "2026-12-17T18:45:43.036250+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -583,29 +583,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-17T17:45:50.696166+00:00"
+   "ultima": "2026-12-17T18:45:43.036250+00:00"
   }
  },
  "ultima_descoberta": "2026-12-17",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T17:46:24.289201+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-13T18:45:44.970932+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-13T21:45:43.939436+00:00",
@@ -1487,51 +1469,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T18:45:43.036250+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-17T18:45:43.036250+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-15T18:45:53.979044+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-15T19:45:57.252083+00:00",
    "pesquisas": [
@@ -3348,12 +3306,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-17T18:45:43.036250+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-17T17:45:50.696166+00:00",
-  "contaspoupanca.pt": "2026-12-17T17:45:50.696166+00:00",
-  "centralpress.pt": "2026-12-17T17:45:50.696166+00:00"
+  "cm-serta.pt": "2026-12-17T18:45:43.036250+00:00",
+  "contaspoupanca.pt": "2026-12-17T18:45:43.036250+00:00",
+  "centralpress.pt": "2026-12-17T18:45:43.036250+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3362,8 +3360,8 @@
   "centralpress.pt": "2026-12-17T00:45:46.043244+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-17T17:45:50.696166+00:00",
-  "Apoio fundo ambiental": "2026-12-17T17:45:50.696166+00:00"
+  "Sertã": "2026-12-17T18:45:43.036250+00:00",
+  "Apoio fundo ambiental": "2026-12-17T18:45:43.036250+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4026,7 +4024,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-17T17:45:50.696166+00:00",
+   "verificado": "2026-12-17T18:45:43.036250+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4231,6 +4229,7 @@
     "CERNACHE DO BONJARDIM/Avinharte: Quando uma boa história vende um vinho",
     "CERNACHE DO BONJARDIM: O impacto dos produtores de vinho no desenvolvimento local",
     "PEDRÓGÃO GRANDE: Entre balanços e reivindicações para o futuro",
+    "SERTÃ: Da água canalizada aos desafios do interior",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4334,29 +4333,19 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-17T17:45:50.696166+00:00",
+   "verificado": "2026-12-17T18:45:43.036250+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-17T17:45:50.696166+00:00",
+   "mudou": "2026-12-17T18:45:43.036250+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Produtos da Terra com edição especial de Natal",
-     "Sertã",
-     "Beira Baixa",
-     "Mercado regressa à Alameda da Carvalha",
-     "FERREIRA DO ZÊZERE: “Fisioterapia e Animação de Mãos Dadas” já está no terreno"
+     "SERTÃ: Da água canalizada aos desafios do interior"
     ],
-    "menos": [
-     "Força de segurança fiscalizou um veículo e detetou irregularidades",
-     "FERREIRA DO ZÊZERE: “Fisioterapia e Animação de Mão Dadas” já está no terreno",
-     "FERREIRA DO ZÊZERE: Gripe das aves pode atingir um milhão de aves",
-     "Ferreira do Zêzere",
-     "Médio Tejo"
-    ],
-    "n_mais": 5,
-    "n_menos": 5
+    "menos": [],
+    "n_mais": 1,
+    "n_menos": 0
    },
    "via": "site",
    "erro_site": "",
@@ -4682,7 +4671,6 @@
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
-    "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
@@ -4696,9 +4684,9 @@
     "Conversão de certificados de aforro em papel para digital arranca hoje",
     "Pedro Andersson",
     "PPR",
-    "Subscrever Newsletter “Contas-poupança”",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Subscrever Newsletter “Contas-poupança”",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "Política de Privacidade",
@@ -4756,6 +4744,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "Simulador de Orçamento Familiar",
+    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
@@ -4766,31 +4755,29 @@
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
+    "PodTEXT | A minha vida não está estável, devo fazer um PPR ou ETF para ter mais equilíbrio?",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "PodTEXT | A minha vida não está estável, devo fazer um PPR ou ETF para ter mais equilíbrio?",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-17T17:45:50.696166+00:00",
+   "verificado": "2026-12-17T18:45:43.036250+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-17T17:45:50.696166+00:00",
+   "mudou": "2026-12-17T18:45:43.036250+00:00",
    "mudanca": {
     "mais": [
-     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
-     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
-     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
+     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
