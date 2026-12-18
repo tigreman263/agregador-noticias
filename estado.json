@@ -10,9 +10,58 @@
   "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
   "de971222c109e038": "2026-12-17T11:45:43.656844+00:00",
   "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00",
-  "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00"
+  "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00",
+  "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
+  "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVZpRjUxeWl5T2RWcmdqYm14YmVVbTlBOUY0WG0tZHhwMGhQLXF3b2VJMDdPTkhrZGhQeDVkZUxaWFhmMzV3R0RrRVIwWGpQQ0JkT2VKbENYTjBKRlRzaTJjQ05FR0pBZzlaUEh1WDlpa3U5anJrcHdERHNURUd6dE9FUHZ4Rjc0Qzg5RFRxNENkQ3dxMkE1VnA1UjZJenB2MTJMd2U1YUJkcGtEYnRzbUdvdEc2WUFDbS1KTnc2QmNuMTAyUEUxN3QzREk1Z0RuUDdUVWlCVVZOM3Zw?oc=5",
+   "dominio": "jornaleconomico.sapo.pt",
+   "fonte": "Jornal Económico",
+   "confiavel": true,
+   "nota": 34.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-18T15:30:00+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "c67f3ad0f58e05b8"
+   ],
+   "ts": "2026-12-18T15:46:17.421735+00:00"
+  },
+  {
+   "titulo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3p6QlNuQ1FQV0kxbGl1MDRXT3F6MHg0NFRYY1VVREREeHBmYU5veUJoVW4taXVwRmplT1U5ZmJqeEFZSTZZaGtiMTJhWmpyQkNqODBMT1MyeFJJelB1N3JUdmpNb0h2dXlBRWRJb0djOWg4bFl0UVpnN0xMcTVVdU92NHIzVGFWdjZRTnBjSjNNU0xJQ3hxLTlGTUpNV2E1RHM3MmRPekZudnBYQWt3NnI3TXF2emVZ?oc=5",
+   "dominio": "968.fm",
+   "fonte": "Estação Diária, Viseu",
+   "confiavel": false,
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-18T15:22:33+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "0e54bd9f0d028a36"
+   ],
+   "ts": "2026-12-18T15:46:17.421735+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-18",
  "sugeridas": {},
@@ -497,7 +546,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T14:46:07.856140+00:00"
+   "ultima": "2026-12-18T15:46:17.421735+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -509,29 +558,35 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T14:46:07.856140+00:00"
+   "ultima": "2026-12-18T15:46:17.421735+00:00"
+  },
+  "jornaleconomico.sapo.pt": {
+   "nome": "Jornal Económico",
+   "site": "https://jornaleconomico.sapo.pt",
+   "ids": [
+    "c67f3ad0f58e05b8"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
+   "ultima": "2026-12-18T15:46:17.421735+00:00"
+  },
+  "968.fm": {
+   "nome": "Estação Diária, Viseu",
+   "site": "https://www.968.fm",
+   "ids": [
+    "0e54bd9f0d028a36"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
+   "ultima": "2026-12-18T15:46:17.421735+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T07:46:00.980667+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T08:45:52.977257+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T08:45:52.977257+00:00",
@@ -1413,52 +1468,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T15:46:17.421735+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T15:46:17.421735+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T15:45:47.124048+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 451,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T16:45:50.329120+00:00",
    "pesquisas": [
@@ -3262,12 +3292,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T15:46:17.421735+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 2,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-18T14:46:07.856140+00:00",
-  "contaspoupanca.pt": "2026-12-18T14:46:07.856140+00:00",
-  "centralpress.pt": "2026-12-18T14:46:07.856140+00:00"
+  "cm-serta.pt": "2026-12-18T15:46:17.421735+00:00",
+  "contaspoupanca.pt": "2026-12-18T15:46:17.421735+00:00",
+  "centralpress.pt": "2026-12-18T15:46:17.421735+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3276,8 +3346,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T14:46:07.856140+00:00",
-  "Apoio fundo ambiental": "2026-12-18T14:46:07.856140+00:00"
+  "Sertã": "2026-12-18T15:46:17.421735+00:00",
+  "Apoio fundo ambiental": "2026-12-18T15:46:17.421735+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3940,7 +4010,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T14:46:07.856140+00:00",
+   "verificado": "2026-12-18T15:46:17.421735+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4142,6 +4212,7 @@
     "CERNACHE DO BONJARDIM: O impacto dos produtores de vinho no desenvolvimento local",
     "PEDRÓGÃO GRANDE: Entre balanços e reivindicações para o futuro",
     "SERTÃ: Da água canalizada aos desafios do interior",
+    "VILA VELHA DE RÓDÃO: Investimento empresarial ajuda a fixar população e a atrair novos residentes",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4259,31 +4330,19 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T14:46:07.856140+00:00",
+   "verificado": "2026-12-18T15:46:17.421735+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-18T13:46:08.432325+00:00",
+   "mudou": "2026-12-18T15:46:17.421735+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Rotura de água condiciona abastecimento na vila",
-     "Última hora",
-     "SERTÃ: Rotura de água condiciona abastecimento na vila",
-     "Sertã",
-     "Beira Baixa",
-     "Última hora",
-     "Avaria foi detetada no subsistema do Cabril. A EPAL já está no terreno para reparar a situação"
+     "VILA VELHA DE RÓDÃO: Investimento empresarial ajuda a fixar população e a atrair novos residentes"
     ],
-    "menos": [
-     "CIMBB tem orçamento de 12,8 milhões para 2027 e quase quatro milhões são para transportes",
-     "MAÇÃO: Nova edição do Curso de Treinador de Natação – Grau I",
-     "Mação",
-     "Médio Tejo",
-     "Desporto"
-    ],
-    "n_mais": 7,
-    "n_menos": 5
+    "menos": [],
+    "n_mais": 1,
+    "n_menos": 0
    },
    "via": "site",
    "erro_site": "",
@@ -4611,7 +4670,6 @@
     "Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
-    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
@@ -4651,7 +4709,6 @@
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
-    "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
@@ -4701,21 +4758,24 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Termos e Condições",
-    "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\""
+    "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
+    "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
+    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2026-12-18T14:46:07.856140+00:00",
+   "verificado": "2026-12-18T15:46:17.421735+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-18T14:46:07.856140+00:00",
+   "mudou": "2026-12-18T15:46:17.421735+00:00",
    "mudanca": {
     "mais": [
-     "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs"
+     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
+     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
