@@ -497,7 +497,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T12:46:12.506717+00:00"
+   "ultima": "2026-12-18T13:46:08.432325+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -509,29 +509,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T12:46:12.506717+00:00"
+   "ultima": "2026-12-18T13:46:08.432325+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-14T22:45:46.101556+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T07:46:00.980667+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T07:46:00.980667+00:00",
@@ -1413,50 +1395,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T13:46:08.432325+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T13:46:08.432325+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T13:45:45.424433+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T14:45:58.228270+00:00",
    "pesquisas": [
@@ -3261,12 +3220,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T13:46:08.432325+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-18T12:46:12.506717+00:00",
-  "contaspoupanca.pt": "2026-12-18T12:46:12.506717+00:00",
-  "centralpress.pt": "2026-12-18T12:46:12.506717+00:00"
+  "cm-serta.pt": "2026-12-18T13:46:08.432325+00:00",
+  "contaspoupanca.pt": "2026-12-18T13:46:08.432325+00:00",
+  "centralpress.pt": "2026-12-18T13:46:08.432325+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3275,8 +3276,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T12:46:12.506717+00:00",
-  "Apoio fundo ambiental": "2026-12-18T12:46:12.506717+00:00"
+  "Sertã": "2026-12-18T13:46:08.432325+00:00",
+  "Apoio fundo ambiental": "2026-12-18T13:46:08.432325+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3939,15 +3940,15 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T12:46:12.506717+00:00",
+   "verificado": "2026-12-18T13:46:08.432325+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-18T09:45:51.537404+00:00",
+   "mudou": "2026-12-18T13:46:08.432325+00:00",
    "mudanca": {
     "mais": [
-     "Untitled"
+     "ASA (Área de Serviço para Autocaravanas)"
     ],
     "menos": [],
     "n_mais": 1,
@@ -3999,7 +4000,6 @@
     "Conselho Municipal de Educação",
     "Untitled",
     "Estrutura Orgânica",
-    "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "Casa de Espetáculos e Cultura da Sertã",
@@ -4053,7 +4053,8 @@
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "clds 5g",
     "EDITAL N.º 68 / 2026",
-    "Junta de Freguesia do Troviscal"
+    "Junta de Freguesia do Troviscal",
+    "ASA (Área de Serviço para Autocaravanas)"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4159,6 +4160,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Rotura de água condiciona abastecimento na vila",
+    "Última hora",
     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
     "Última hora",
     "PROENÇA-A-NOVA/Incêndio: Dois homens e uma entidade do setor florestal são arguidos",
@@ -4173,6 +4176,12 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Rotura de água condiciona abastecimento na vila",
+    "Sertã",
+    "Beira Baixa",
+    "18-12-2026",
+    "Última hora",
+    "Avaria foi detetada no subsistema do Cabril. A EPAL já está no terreno para reparar a situação",
     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
     "Vila de Rei",
     "Sertã",
@@ -4184,7 +4193,6 @@
     "Vila Velha de Ródão",
     "18-12-2026",
     "Última hora",
-    "CIMBB tem orçamento de 12,8 milhões para 2027 e quase quatro milhões são para transportes",
     "PROENÇA-A-NOVA/Incêndio: Dois homens e uma entidade do setor florestal são arguidos",
     "Proença-a-Nova",
     "Beira Baixa",
@@ -4238,11 +4246,6 @@
     "Sertã",
     "Beira Baixa",
     "16-12-2026",
-    "MAÇÃO: Nova edição do Curso de Treinador de Natação – Grau I",
-    "Mação",
-    "Médio Tejo",
-    "Desporto",
-    "16-12-2026",
     "1",
     "2",
     "3",
@@ -4256,32 +4259,31 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T12:46:12.506717+00:00",
+   "verificado": "2026-12-18T13:46:08.432325+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-18T12:46:12.506717+00:00",
+   "mudou": "2026-12-18T13:46:08.432325+00:00",
    "mudanca": {
     "mais": [
-     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
+     "SERTÃ: Rotura de água condiciona abastecimento na vila",
      "Última hora",
-     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
+     "SERTÃ: Rotura de água condiciona abastecimento na vila",
      "Sertã",
-     "Penamacor",
-     "Proença-a-Nova",
-     "Oleiros",
-     "Castelo Branco",
-     "Vila Velha de Ródão",
+     "Beira Baixa",
      "Última hora",
-     "CIMBB tem orçamento de 12,8 milhões para 2027 e quase quatro milhões são para transportes"
+     "Avaria foi detetada no subsistema do Cabril. A EPAL já está no terreno para reparar a situação"
     ],
     "menos": [
-     "Incêndio de 16 de julho consumiu cerca de 222 hectares e terá tido origem em motorroçadora",
-     "VILA DE REI: Passeio de Natal em Motos reuniu perto de 100 participantes"
+     "CIMBB tem orçamento de 12,8 milhões para 2027 e quase quatro milhões são para transportes",
+     "MAÇÃO: Nova edição do Curso de Treinador de Natação – Grau I",
+     "Mação",
+     "Médio Tejo",
+     "Desporto"
     ],
-    "n_mais": 11,
-    "n_menos": 2
+    "n_mais": 7,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
@@ -4701,9 +4703,9 @@
     "Termos e Condições",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\""
    ],
-   "verificado": "2026-12-18T12:46:12.506717+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-18T13:46:08.432325+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
