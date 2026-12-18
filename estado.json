@@ -13,7 +13,8 @@
   "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
   "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00",
   "6d62f3e87d230e6e": "2026-12-18T16:45:53.763492+00:00",
-  "845c56bc20d44b22": "2026-12-18T16:45:53.763492+00:00"
+  "845c56bc20d44b22": "2026-12-18T16:45:53.763492+00:00",
+  "b364877c2fd644cc": "2026-12-18T20:45:54.796614+00:00"
  },
  "resumo": [
   {
@@ -108,6 +109,29 @@
     "845c56bc20d44b22"
    ],
    "ts": "2026-12-18T16:45:53.763492+00:00"
+  },
+  {
+   "titulo": "Fundo Ambiental: apoios para instalar um carregador",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uYzNfWUxWVnBJdlRidkhjQ1FKVnpiLUNSU0JmUUJYRmU1OVg1a09PTWRSaFhuNVlCSFBZQnRrNnI5eHRrbVRyYTFmOXprQnhHdXJFLWdBekt1RXJJNUV2ekJIT0dGYzJnRG9tbkNsS0c1UQ?oc=5",
+   "dominio": "go-tohmo.com",
+   "fonte": "go-tohmo.com",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-18T12:15:43+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "b364877c2fd644cc"
+   ],
+   "ts": "2026-12-18T20:45:54.796614+00:00"
   }
  ],
  "adiados": [],
@@ -390,7 +414,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -595,7 +619,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -607,7 +631,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   },
   "jornaleconomico.sapo.pt": {
    "nome": "Jornal Económico",
@@ -619,7 +643,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -631,7 +655,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -643,20 +667,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-18T19:46:16.749269+00:00"
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
+  },
+  "go-tohmo.com": {
+   "nome": "go-tohmo.com",
+   "site": "https://go-tohmo.com",
+   "ids": [
+    "b364877c2fd644cc"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
+   "ultima": "2026-12-18T20:45:54.796614+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T11:45:52.243115+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T13:45:53.199701+00:00",
@@ -1547,49 +1574,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T20:45:54.796614+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T20:45:49.243647+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T21:45:49.303738+00:00",
    "pesquisas": [
@@ -3390,12 +3386,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T20:45:54.796614+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-18T19:46:16.749269+00:00",
-  "centralpress.pt": "2026-12-18T19:46:16.749269+00:00",
-  "cm-serta.pt": "2026-12-18T19:46:16.749269+00:00"
+  "contaspoupanca.pt": "2026-12-18T20:45:54.796614+00:00",
+  "centralpress.pt": "2026-12-18T20:45:54.796614+00:00",
+  "cm-serta.pt": "2026-12-18T20:45:54.796614+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3404,8 +3440,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T19:46:16.749269+00:00",
-  "Apoio fundo ambiental": "2026-12-18T19:46:16.749269+00:00"
+  "Sertã": "2026-12-18T20:45:54.796614+00:00",
+  "Apoio fundo ambiental": "2026-12-18T20:45:54.796614+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4068,16 +4104,16 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T19:46:16.749269+00:00",
+   "verificado": "2026-12-18T20:45:54.796614+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-18T17:45:56.257176+00:00",
+   "mudou": "2026-12-18T20:45:54.796614+00:00",
    "mudanca": {
     "mais": [
-     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-     "EDITAL N.º 79 / 2026"
+     "Biblioteca Municipal recebe espetáculo infantil “Descobrir a Cantar”",
+     "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ"
     ],
     "menos": [],
     "n_mais": 2,
@@ -4127,7 +4163,6 @@
     "Regulamentos",
     "BUPi",
     "Conselho Municipal de Educação",
-    "Untitled",
     "Estrutura Orgânica",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
@@ -4148,7 +4183,6 @@
     "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Untitled",
-    "Contratação Pública",
     "Untitled",
     "Contactos Úteis",
     "Espaços de Cowork e Incubação",
@@ -4158,7 +4192,6 @@
     "Ficha técnica",
     "Calendário de Reuniões",
     "Eventos Literários",
-    "Desporto",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
@@ -4170,6 +4203,7 @@
     "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
+    "Biblioteca Municipal recebe espetáculo infantil “Descobrir a Cantar”",
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Visita guiada à Vila de Pedrógão Pequeno",
@@ -4177,13 +4211,15 @@
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
+    "Contratação Pública",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
     "clds 5g",
     "EDITAL N.º 68 / 2026",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-    "EDITAL N.º 79 / 2026"
+    "EDITAL N.º 79 / 2026",
+    "ATRIBUIÇÃO DE INCENTIVOS À FIXAÇÃO E CAPTAÇÃO DE MÉDICOS NO CONCELHO DA SERTÃ"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4389,7 +4425,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T19:46:16.749269+00:00",
+   "verificado": "2026-12-18T20:45:54.796614+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4829,7 +4865,7 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
    ],
-   "verificado": "2026-12-18T19:46:16.749269+00:00",
+   "verificado": "2026-12-18T20:45:54.796614+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
