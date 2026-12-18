@@ -487,7 +487,7 @@
     "Sertã"
    ],
    "exemplo": "SERTÃ: Bombeiros vão beneficiar de apoios diversos (🎤 Áudio)",
-   "ultima": "2026-12-17T16:45:46.699280+00:00"
+   "ultima": "2026-12-18T09:45:51.537404+00:00"
   },
   "lisboa.pt": {
    "nome": "Municipio de Lisboa",
@@ -499,7 +499,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T08:45:43.719811+00:00"
+   "ultima": "2026-12-18T09:45:51.537404+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -511,29 +511,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T08:45:43.719811+00:00"
+   "ultima": "2026-12-18T09:45:51.537404+00:00"
   }
  },
- "ultima_descoberta": "2026-12-17",
+ "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-14T16:45:46.625931+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-14T17:45:46.442199+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-14T18:45:50.711860+00:00",
@@ -1415,49 +1397,27 @@
    "fonte": "SAPO",
    "nota": 19.5,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T09:45:51.537404+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T09:45:51.537404+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T09:45:46.419837+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T10:45:51.004237+00:00",
    "pesquisas": [
@@ -3267,12 +3227,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T09:45:51.537404+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-18T08:45:43.719811+00:00",
-  "contaspoupanca.pt": "2026-12-18T08:45:43.719811+00:00",
-  "centralpress.pt": "2026-12-18T08:45:43.719811+00:00"
+  "cm-serta.pt": "2026-12-18T09:45:51.537404+00:00",
+  "contaspoupanca.pt": "2026-12-18T09:45:51.537404+00:00",
+  "centralpress.pt": "2026-12-18T09:45:51.537404+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3281,8 +3281,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T08:45:43.719811+00:00",
-  "Apoio fundo ambiental": "2026-12-18T08:45:43.719811+00:00"
+  "Sertã": "2026-12-18T09:45:51.537404+00:00",
+  "Apoio fundo ambiental": "2026-12-18T09:45:51.537404+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3945,19 +3945,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T08:45:43.719811+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-18T09:45:51.537404+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-18T07:46:03.077955+00:00",
+   "mudou": "2026-12-18T09:45:51.537404+00:00",
    "mudanca": {
     "mais": [
-     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-     "Junta de Freguesia do Troviscal"
+     "Untitled"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -3980,7 +3979,6 @@
     "Mercados e Feiras",
     "Percursos Pedestres",
     "Procedimentos Concursais",
-    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Bolsas de Estudo",
     "Junta de Freguesia de Pedrógão Pequeno",
     "Turismo",
@@ -4007,6 +4005,7 @@
     "Conselho Municipal de Educação",
     "Untitled",
     "Estrutura Orgânica",
+    "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "Casa de Espetáculos e Cultura da Sertã",
@@ -4251,7 +4250,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T08:45:43.719811+00:00",
+   "verificado": "2026-12-18T09:45:51.537404+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4590,13 +4589,15 @@
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Simulador de Orçamento Familiar",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
+    "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
+    "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
+    "Entrevista: Crédito à habitação - como poupar milhares de euros com as novas regras (Nuno Rico, DECO Proteste)",
     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
-    "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens",
     "Podcast",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simulador de apoio para os carros elétricos",
@@ -4642,6 +4643,7 @@
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "O que é a liberdade financeira e como a posso alcançar?",
@@ -4653,7 +4655,6 @@
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
@@ -4681,26 +4682,23 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Termos e Condições",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
-    "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
-    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
+    "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
    ],
-   "verificado": "2026-12-18T08:45:43.719811+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-18T09:45:51.537404+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-18T07:46:03.077955+00:00",
+   "mudou": "2026-12-18T09:45:51.537404+00:00",
    "mudanca": {
     "mais": [
-     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
-     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
-     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
-     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
+     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
+     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
+     "Entrevista: Crédito à habitação - como poupar milhares de euros com as novas regras (Nuno Rico, DECO Proteste)"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
