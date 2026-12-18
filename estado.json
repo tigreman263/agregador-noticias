@@ -497,7 +497,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T13:46:08.432325+00:00"
+   "ultima": "2026-12-18T14:46:07.856140+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -509,20 +509,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T13:46:08.432325+00:00"
+   "ultima": "2026-12-18T14:46:07.856140+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T07:46:00.980667+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T07:46:00.980667+00:00",
@@ -1413,51 +1404,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T14:46:07.856140+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T14:45:58.228270+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T15:45:47.124048+00:00",
    "pesquisas": [
@@ -3262,12 +3220,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T14:46:07.856140+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 836,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 836,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-18T13:46:08.432325+00:00",
-  "contaspoupanca.pt": "2026-12-18T13:46:08.432325+00:00",
-  "centralpress.pt": "2026-12-18T13:46:08.432325+00:00"
+  "cm-serta.pt": "2026-12-18T14:46:07.856140+00:00",
+  "contaspoupanca.pt": "2026-12-18T14:46:07.856140+00:00",
+  "centralpress.pt": "2026-12-18T14:46:07.856140+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3276,8 +3276,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T13:46:08.432325+00:00",
-  "Apoio fundo ambiental": "2026-12-18T13:46:08.432325+00:00"
+  "Sertã": "2026-12-18T14:46:07.856140+00:00",
+  "Apoio fundo ambiental": "2026-12-18T14:46:07.856140+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3940,7 +3940,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T13:46:08.432325+00:00",
+   "verificado": "2026-12-18T14:46:07.856140+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4259,7 +4259,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T13:46:08.432325+00:00",
+   "verificado": "2026-12-18T14:46:07.856140+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4651,6 +4651,7 @@
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
+    "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
@@ -4661,15 +4662,14 @@
     "Política de Privacidade",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "O que é a liberdade financeira e como a posso alcançar?",
-    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
-    "Previstas grandes descidas dos combustíveis na semana que vem",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
@@ -4703,16 +4703,16 @@
     "Termos e Condições",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\""
    ],
-   "verificado": "2026-12-18T13:46:08.432325+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-18T14:46:07.856140+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-18T11:46:17.553882+00:00",
+   "mudou": "2026-12-18T14:46:07.856140+00:00",
    "mudanca": {
     "mais": [
-     "Preço dos combustíveis na próxima semana (21 a 27 de dezembro)"
+     "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs"
     ],
     "menos": [],
     "n_mais": 1,
