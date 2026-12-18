@@ -414,7 +414,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -619,7 +619,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -631,7 +631,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "jornaleconomico.sapo.pt": {
    "nome": "Jornal Económico",
@@ -643,7 +643,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -655,7 +655,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -667,7 +667,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -679,20 +679,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-18T21:45:52.007588+00:00"
+   "ultima": "2026-12-18T22:44:13.509973+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T13:45:53.199701+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T14:45:48.713951+00:00",
@@ -1583,49 +1574,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T22:44:13.509973+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T22:45:52.029026+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T23:45:42.887272+00:00",
    "pesquisas": [
@@ -3425,12 +3385,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T22:44:13.509973+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-18T21:45:52.007588+00:00",
-  "centralpress.pt": "2026-12-18T21:45:52.007588+00:00",
-  "cm-serta.pt": "2026-12-18T21:45:52.007588+00:00"
+  "contaspoupanca.pt": "2026-12-18T22:44:13.509973+00:00",
+  "centralpress.pt": "2026-12-18T22:44:13.509973+00:00",
+  "cm-serta.pt": "2026-12-18T22:44:13.509973+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3439,8 +3439,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T21:45:52.007588+00:00",
-  "Apoio fundo ambiental": "2026-12-18T21:45:52.007588+00:00"
+  "Sertã": "2026-12-18T22:44:13.509973+00:00",
+  "Apoio fundo ambiental": "2026-12-18T22:44:13.509973+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4103,7 +4103,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T21:45:52.007588+00:00",
+   "verificado": "2026-12-18T22:44:13.509973+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4423,7 +4423,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T21:45:52.007588+00:00",
+   "verificado": "2026-12-18T22:44:13.509973+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4771,10 +4771,10 @@
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
-    "Revista de imprensa de 18 de dezembro: Juros do BCE, IRS e burla bancária",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
+    "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens",
     "Podcast",
     "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4863,16 +4863,16 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
    ],
-   "verificado": "2026-12-18T21:45:52.007588+00:00",
+   "verificado": "2026-12-18T22:44:13.509973+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-18T19:46:16.749269+00:00",
+   "mudou": "2026-12-18T22:44:13.509973+00:00",
    "mudanca": {
     "mais": [
-     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
+     "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens"
     ],
     "menos": [],
     "n_mais": 1,
