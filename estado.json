@@ -12,7 +12,9 @@
   "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00",
   "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00",
   "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
-  "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00"
+  "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00",
+  "6d62f3e87d230e6e": "2026-12-18T16:45:53.763492+00:00",
+  "845c56bc20d44b22": "2026-12-18T16:45:53.763492+00:00"
  },
  "resumo": [
   {
@@ -60,6 +62,53 @@
     "0e54bd9f0d028a36"
    ],
    "ts": "2026-12-18T15:46:17.421735+00:00"
+  },
+  {
+   "titulo": "Fundo Ambiental reforça para 38 milhões de euros verba para gestão de resíduos",
+   "link": "https://sapo.pt/artigo/fundo-ambiental-reforca-para-38-milhoes-de-euros-verba-para-gestao-de-residuos-6b255e113decd983fb702250",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 42.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 2,
+   "data": "2026-12-18T16:13:41+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "6d62f3e87d230e6e",
+    "6d62f3e87d230e6e"
+   ],
+   "ts": "2026-12-18T16:45:53.763492+00:00"
+  },
+  {
+   "titulo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMWE4TGZPajNNX3BoWFY4d1EwclVzRjBOQnB4blJUVVpzeklBUmNDek5lUmEtLTliZHhGWVFMUXJLZGJGeFpRZ19QWVFSU0RrSHhraDlsd051ZlZNWjYxZ1dQYlhSRHpBbzd2c1BQc1gzRG4taEJsU2o5RXlWaFBzOUVudkFlZHE2am1lclBEY25hZmUySW15OTFGLXhBY3BRcmsxVUI5RGVlTlNiSXJGdy05Nkp6Rkd2QWh5WW4zRFFVamhhMi1EV3RWRDFKZWVvd01BOGFjSGhzQl9UUUpmamVTVHItdUx3RXhpVzlKV2EwRzRHdzhfWU9kaGdJM0VlUmo4bF9XT253SURpRnBUZnhaY1pIcHc0Mk1SRw?oc=5",
+   "dominio": "ruadireita.pt",
+   "fonte": "Rua Direita",
+   "confiavel": false,
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-18T15:55:18+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "845c56bc20d44b22"
+   ],
+   "ts": "2026-12-18T16:45:53.763492+00:00"
   }
  ],
  "adiados": [],
@@ -86,7 +135,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "9523fbf672fbaac5",
     "9e3ed9592a66279a",
     "262b6d4a3e5cf6a9",
     "3dd133dba22282ca",
@@ -105,14 +153,15 @@
     "d656e19894464de8",
     "bbc95a2c90fc7dd6",
     "f554791e3bf44c2d",
-    "7d8ea148f8274df8"
+    "7d8ea148f8274df8",
+    "6d62f3e87d230e6e"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-17T15:45:54.051998+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -335,13 +384,14 @@
    "site": "https://jornalptgreen.pt",
    "ids": [
     "7607f0d295b56dbb",
-    "434411504fcb9fb2"
+    "434411504fcb9fb2",
+    "6d62f3e87d230e6e"
    ],
    "pesquisas": [
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-07T09:30:47.109907+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -546,7 +596,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental financia ciclovias intermunicipais na região de Lisboa",
-   "ultima": "2026-12-18T15:46:17.421735+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   },
   "expresso.pt": {
    "nome": "Expresso",
@@ -558,7 +608,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-18T15:46:17.421735+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   },
   "jornaleconomico.sapo.pt": {
    "nome": "Jornal Económico",
@@ -570,7 +620,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-18T15:46:17.421735+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -582,20 +632,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-18T15:46:17.421735+00:00"
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
+  },
+  "ruadireita.pt": {
+   "nome": "Rua Direita",
+   "site": "https://www.ruadireita.pt",
+   "ids": [
+    "845c56bc20d44b22"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
+   "ultima": "2026-12-18T16:45:53.763492+00:00"
   }
  },
  "ultima_descoberta": "2026-12-18",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-15T08:45:52.977257+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-15T09:45:59.140380+00:00",
@@ -1486,49 +1539,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-18T16:45:53.763492+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-16T16:45:50.329120+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-16T17:45:49.540914+00:00",
    "pesquisas": [
@@ -3332,12 +3354,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-18T16:45:53.763492+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 656,
+     "relevantes": 2,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "cm-serta.pt": "2026-12-18T15:46:17.421735+00:00",
-  "contaspoupanca.pt": "2026-12-18T15:46:17.421735+00:00",
-  "centralpress.pt": "2026-12-18T15:46:17.421735+00:00"
+  "cm-serta.pt": "2026-12-18T16:45:53.763492+00:00",
+  "contaspoupanca.pt": "2026-12-18T16:45:53.763492+00:00",
+  "centralpress.pt": "2026-12-18T16:45:53.763492+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3346,8 +3408,8 @@
   "centralpress.pt": "2026-12-18T00:46:13.973173+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-18T15:46:17.421735+00:00",
-  "Apoio fundo ambiental": "2026-12-18T15:46:17.421735+00:00"
+  "Sertã": "2026-12-18T16:45:53.763492+00:00",
+  "Apoio fundo ambiental": "2026-12-18T16:45:53.763492+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4010,7 +4072,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-18T15:46:17.421735+00:00",
+   "verificado": "2026-12-18T16:45:53.763492+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4231,6 +4293,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "CASTELO BRANCO: GNR identificou indivíduo que furtou associação",
+    "Última hora",
     "SERTÃ: Rotura de água condiciona abastecimento na vila",
     "Última hora",
     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
@@ -4247,12 +4311,33 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "REGIÃO/Futebol: Rádio Condestável entra em campo com seis partidas",
+    "Cernache do Bonjardim",
+    "Proença-a-Nova",
+    "Sertã",
+    "Beira Baixa",
+    "Desporto",
+    "18-12-2026",
+    "Sábado e domingo",
+    "MAU TEMPO: Proteção Civil alerta para agravamento do estado do tempo",
+    "Nacional",
+    "Beira Baixa",
+    "Médio Tejo",
+    "18-12-2026",
+    "CASTELO BRANCO: GNR identificou indivíduo que furtou associação",
+    "Castelo Branco",
+    "Beira Baixa",
+    "18-12-2026",
+    "Última hora",
+    "FERREIRA DO ZÊZERE: Cantar os reis convida concelho a manter a tradição",
+    "Ferreira do Zêzere",
+    "Médio Tejo",
+    "18-12-2026",
     "SERTÃ: Rotura de água condiciona abastecimento na vila",
     "Sertã",
     "Beira Baixa",
     "18-12-2026",
     "Última hora",
-    "Avaria foi detetada no subsistema do Cabril. A EPAL já está no terreno para reparar a situação",
     "BEIRA BAIXA: Impasse com o IHRU mantém 65 casas concluídas fora do mercado",
     "Vila de Rei",
     "Sertã",
@@ -4294,29 +4379,6 @@
     "Mação",
     "Médio Tejo",
     "17-12-2026",
-    "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
-    "Notícias",
-    "Beira Baixa",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "17-12-2026",
-    "Última hora",
-    "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "Pedrógão Grande",
-    "17-12-2026",
-    "Última hora",
-    "SERTÃ: Bombeiros querem ampliar quartel",
-    "Sertã",
-    "Beira Baixa",
-    "16-12-2026",
-    "Última hora",
-    "SERTÃ: José Luís Peixoto apresenta livro na biblioteca",
-    "Sertã",
-    "Beira Baixa",
-    "16-12-2026",
     "1",
     "2",
     "3",
@@ -4330,19 +4392,39 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-18T15:46:17.421735+00:00",
+   "verificado": "2026-12-18T16:45:53.763492+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-18T15:46:17.421735+00:00",
+   "mudou": "2026-12-18T16:45:53.763492+00:00",
    "mudanca": {
     "mais": [
-     "VILA VELHA DE RÓDÃO: Investimento empresarial ajuda a fixar população e a atrair novos residentes"
+     "CASTELO BRANCO: GNR identificou indivíduo que furtou associação",
+     "REGIÃO/Futebol: Rádio Condestável entra em campo com seis partidas",
+     "Proença-a-Nova",
+     "Desporto",
+     "Sábado e domingo",
+     "MAU TEMPO: Proteção Civil alerta para agravamento do estado do tempo",
+     "Nacional",
+     "Médio Tejo",
+     "CASTELO BRANCO: GNR identificou indivíduo que furtou associação",
+     "Castelo Branco",
+     "FERREIRA DO ZÊZERE: Cantar os reis convida concelho a manter a tradição",
+     "Ferreira do Zêzere",
+     "Médio Tejo"
     ],
-    "menos": [],
-    "n_mais": 1,
-    "n_menos": 0
+    "menos": [
+     "Avaria foi detetada no subsistema do Cabril. A EPAL já está no terreno para reparar a situação",
+     "SERTÃ: Lixeira na ZI e estacionamento em Cernache em análise",
+     "Notícias",
+     "REGIÃO: GNR detém nove pessoas em quatro concelhos incluindo a Sertã",
+     "Pedrógão Grande",
+     "SERTÃ: Bombeiros querem ampliar quartel",
+     "SERTÃ: José Luís Peixoto apresenta livro na biblioteca"
+    ],
+    "n_mais": 13,
+    "n_menos": 7
    },
    "via": "site",
    "erro_site": "",
@@ -4762,7 +4844,7 @@
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2026-12-18T15:46:17.421735+00:00",
+   "verificado": "2026-12-18T16:45:53.763492+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
