@@ -140,7 +140,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -333,7 +333,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -443,7 +443,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -563,7 +563,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -575,7 +575,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -587,7 +587,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -599,7 +599,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-19T18:46:08.947567+00:00"
+   "ultima": "2026-12-19T19:46:06.803671+00:00"
   }
  },
  "ultima_descoberta": "2026-12-19",
@@ -1506,48 +1506,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-17T19:46:17.603277+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-17T20:46:13.910051+00:00",
    "pesquisas": [
@@ -3323,12 +3281,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-19T19:46:06.803671+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 838,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 838,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-19T18:46:08.947567+00:00",
-  "centralpress.pt": "2026-12-19T18:46:08.947567+00:00",
-  "cm-serta.pt": "2026-12-19T18:46:08.947567+00:00"
+  "contaspoupanca.pt": "2026-12-19T19:46:06.803671+00:00",
+  "centralpress.pt": "2026-12-19T19:46:06.803671+00:00",
+  "cm-serta.pt": "2026-12-19T19:46:06.803671+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3337,8 +3337,8 @@
   "centralpress.pt": "2026-12-19T01:45:56.170356+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-19T18:46:08.947567+00:00",
-  "Apoio fundo ambiental": "2026-12-19T18:46:08.947567+00:00"
+  "Sertã": "2026-12-19T19:46:06.803671+00:00",
+  "Apoio fundo ambiental": "2026-12-19T19:46:06.803671+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4001,7 +4001,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-19T18:46:08.947567+00:00",
+   "verificado": "2026-12-19T19:46:06.803671+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4332,7 +4332,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-19T18:46:08.947567+00:00",
+   "verificado": "2026-12-19T19:46:06.803671+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4774,7 +4774,7 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano"
    ],
-   "verificado": "2026-12-19T18:46:08.947567+00:00",
+   "verificado": "2026-12-19T19:46:06.803671+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
