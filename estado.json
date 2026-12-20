@@ -164,7 +164,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -357,7 +357,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -467,7 +467,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -587,7 +587,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -599,7 +599,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -611,7 +611,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -623,7 +623,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   },
   "portugal.gov.pt": {
    "nome": "XXV Governo Constitucional",
@@ -635,7 +635,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T05:46:17.827836+00:00"
+   "ultima": "2026-12-20T06:46:21.311633+00:00"
   }
  },
  "ultima_descoberta": "2026-12-19",
@@ -1542,38 +1542,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T06:46:00.038963+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-18T07:46:03.077955+00:00",
    "pesquisas": [
@@ -3363,12 +3331,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T06:46:21.311633+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 838,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 838,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-19T22:45:51.549297+00:00",
-  "centralpress.pt": "2026-12-20T05:46:17.827836+00:00",
-  "cm-serta.pt": "2026-12-20T05:46:17.827836+00:00"
+  "centralpress.pt": "2026-12-20T06:46:21.311633+00:00",
+  "cm-serta.pt": "2026-12-20T06:46:21.311633+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3377,8 +3379,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T05:46:17.827836+00:00",
-  "Apoio fundo ambiental": "2026-12-20T05:46:17.827836+00:00"
+  "Sertã": "2026-12-20T06:46:21.311633+00:00",
+  "Apoio fundo ambiental": "2026-12-20T06:46:21.311633+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
