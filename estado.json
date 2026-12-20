@@ -16,79 +16,9 @@
   "8bb3dd81217ad136": "2026-12-19T16:45:55.696590+00:00",
   "df208460a174a76e": "2026-12-19T20:45:53.208227+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Fundo Ambiental vai financiar com 1,49 ME projetos de erradicação de espécies invasoras",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlllV3ZENHVORENEWjNXYU5JQlR3Q1N5cGE5XzZnMm16OTRCZTZjQ0I2b2x6WjB4YjlqcU93OGVMVGstTXBtTHQyYUwxd0JfYVVkYnlBZ21WMVVPLWlWbVVfMndpTU9qLWNCODZ2NVZ6UDduN2NKOTBOSG01RmgxV3gzV1NVTXNHVl8zUEFlazltcHlaRmlpUWk0UHY2VU5JeVhReHdvekM0VThxOUVIdFBJMnFHR3BEaXllUGR1YXZ1ZlF3NF9Ydg?oc=5",
-   "dominio": "rtp.pt",
-   "fonte": "RTP",
-   "confiavel": true,
-   "nota": 30.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-19T11:35:51+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "ef3055b4336f9223"
-   ],
-   "ts": "2026-12-19T13:46:09.579526+00:00"
-  },
-  {
-   "titulo": "Mau tempo | Abrantes e Sardoal garantem 1,25 ME para recuperação de rios e ribeiras",
-   "link": "https://mediotejo.net/mau-tempo-abrantes-e-sardoal-garantem-125-me-para-recuperacao-de-rios-e-ribeiras/",
-   "dominio": "mediotejo.net",
-   "fonte": "Médio Tejo",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-19T15:58:05+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "8bb3dd81217ad136"
-   ],
-   "ts": "2026-12-19T16:45:55.696590+00:00"
-  },
-  {
-   "titulo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlNtbnRFOUtZTGJueHFsNWR2UDZkNFNHWUVLamQ0Y2Q5TkpINncwa09kc2Q2enJ3S1NoUWtlZW0wcTBER1lZNWZkcmlDaGdEX1dwTndyQ2FTT09TZC1tcUQ4MlNtd3FUMjRIRHZHeUJmZDk4U25VRzhMb2RjRHpXV2E0V1RvaDBBUnhXZVQzeU1SSWxSUkNtWHhtMWQwUTZZRlhuV1NPNGdVQQ?oc=5",
-   "dominio": "portugal.gov.pt",
-   "fonte": "XXV Governo Constitucional",
-   "confiavel": false,
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-19T14:01:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "df208460a174a76e"
-   ],
-   "ts": "2026-12-19T20:45:53.208227+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-19",
+ "ultimo_resumo": "2026-12-20",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -163,7 +93,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -356,7 +286,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -466,7 +396,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -586,7 +516,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -598,7 +528,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -610,7 +540,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -622,7 +552,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   },
   "portugal.gov.pt": {
    "nome": "XXV Governo Constitucional",
@@ -634,38 +564,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T07:45:50.611742+00:00"
+   "ultima": "2026-12-20T08:45:51.922844+00:00"
   }
  },
  "ultima_descoberta": "2026-12-19",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-16T10:45:51.004237+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-16T11:45:54.693546+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-16T11:45:54.693546+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-16T12:45:50.773828+00:00",
@@ -1538,51 +1441,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-20T08:45:51.922844+00:00",
+   "titulo": "Fundo Ambiental vai financiar com 1,49 ME projetos de erradicação de espécies invasoras",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlllV3ZENHVORENEWjNXYU5JQlR3Q1N5cGE5XzZnMm16OTRCZTZjQ0I2b2x6WjB4YjlqcU93OGVMVGstTXBtTHQyYUwxd0JfYVVkYnlBZ21WMVVPLWlWbVVfMndpTU9qLWNCODZ2NVZ6UDduN2NKOTBOSG01RmgxV3gzV1NVTXNHVl8zUEFlazltcHlaRmlpUWk0UHY2VU5JeVhReHdvekM0VThxOUVIdFBJMnFHR3BEaXllUGR1YXZ1ZlF3NF9Ydg?oc=5",
+   "fonte": "RTP",
+   "nota": 30.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-20T08:45:51.922844+00:00",
+   "titulo": "Reprogramação do Fundo Ambiental garante novos apoios",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlNtbnRFOUtZTGJueHFsNWR2UDZkNFNHWUVLamQ0Y2Q5TkpINncwa09kc2Q2enJ3S1NoUWtlZW0wcTBER1lZNWZkcmlDaGdEX1dwTndyQ2FTT09TZC1tcUQ4MlNtd3FUMjRIRHZHeUJmZDk4U25VRzhMb2RjRHpXV2E0V1RvaDBBUnhXZVQzeU1SSWxSUkNtWHhtMWQwUTZZRlhuV1NPNGdVQQ?oc=5",
+   "fonte": "XXV Governo Constitucional",
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-20T08:45:51.922844+00:00",
+   "titulo": "Mau tempo | Abrantes e Sardoal garantem 1,25 ME para recuperação de rios e ribeiras",
+   "link": "https://mediotejo.net/mau-tempo-abrantes-e-sardoal-garantem-125-me-para-recuperacao-de-rios-e-ribeiras/",
+   "fonte": "Médio Tejo",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T08:45:43.719811+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 556,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 3,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 2
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-18T09:45:51.537404+00:00",
    "pesquisas": [
@@ -3364,12 +3252,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T08:45:51.922844+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 738,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 838,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 3,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-20T07:45:50.611742+00:00",
-  "centralpress.pt": "2026-12-20T07:45:50.611742+00:00",
-  "cm-serta.pt": "2026-12-20T07:45:50.611742+00:00"
+  "contaspoupanca.pt": "2026-12-20T08:45:51.922844+00:00",
+  "centralpress.pt": "2026-12-20T08:45:51.922844+00:00",
+  "cm-serta.pt": "2026-12-20T08:45:51.922844+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3378,8 +3310,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T07:45:50.611742+00:00",
-  "Apoio fundo ambiental": "2026-12-20T07:45:50.611742+00:00"
+  "Sertã": "2026-12-20T08:45:51.922844+00:00",
+  "Apoio fundo ambiental": "2026-12-20T08:45:51.922844+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4042,7 +3974,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-20T07:45:50.611742+00:00",
+   "verificado": "2026-12-20T08:45:51.922844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4372,7 +4304,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-20T07:45:50.611742+00:00",
+   "verificado": "2026-12-20T08:45:51.922844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4731,8 +4663,8 @@
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
     "Subscrever Newsletter “Contas-poupança”",
     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
@@ -4806,7 +4738,7 @@
     "Termos e Condições",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\""
    ],
-   "verificado": "2026-12-20T07:45:50.611742+00:00",
+   "verificado": "2026-12-20T08:45:51.922844+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
