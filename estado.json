@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "f554791e3bf44c2d": "2026-12-06T16:30:45.610400+00:00",
   "49c1a626639d9560": "2026-12-12T17:00:45.086209+00:00",
   "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
   "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
@@ -396,7 +395,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T13:50:45.036976+00:00"
+   "ultima": "2026-12-20T17:00:52.710821+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -564,29 +563,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T13:50:45.036976+00:00"
+   "ultima": "2026-12-20T17:00:52.710821+00:00"
   }
  },
  "ultima_descoberta": "2026-12-20",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-16T16:45:50.329120+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-16T16:45:50.329120+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-16T17:45:49.540914+00:00",
@@ -1468,49 +1449,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-20T17:00:52.710821+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-20T17:00:52.710821+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T16:45:53.763492+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 2,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-18T17:45:56.257176+00:00",
    "pesquisas": [
@@ -3303,12 +3262,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T17:00:52.710821+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-20T16:01:06.950446+00:00",
-  "centralpress.pt": "2026-12-20T16:01:06.950446+00:00",
-  "cm-serta.pt": "2026-12-20T16:01:06.950446+00:00"
+  "contaspoupanca.pt": "2026-12-20T17:00:52.710821+00:00",
+  "centralpress.pt": "2026-12-20T17:00:52.710821+00:00",
+  "cm-serta.pt": "2026-12-20T17:00:52.710821+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3317,8 +3316,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T16:01:06.950446+00:00",
-  "Apoio fundo ambiental": "2026-12-20T16:01:06.950446+00:00"
+  "Sertã": "2026-12-20T17:00:52.710821+00:00",
+  "Apoio fundo ambiental": "2026-12-20T17:00:52.710821+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3981,26 +3980,25 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-20T16:01:06.950446+00:00",
+   "verificado": "2026-12-20T17:00:52.710821+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-20T13:50:45.036976+00:00",
+   "mudou": "2026-12-20T17:00:52.710821+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº940 05-12-1953",
-     "A Comarca da Sertã nº938 25-11-1953",
-     "A Comarca da Sertã nº920 20-08-1953",
-     "A Comarca da Sertã nº939 30-11-1953",
-     "A Comarca da Sertã nº930 15-10-1953",
-     "A Comarca da Sertã nº926 25-09-1953",
-     "A Comarcada Sertã nº899 25-04-1953",
-     "A Comarca da Sertã nº923 10-09-1953",
-     "Neurotalks aborda a atenção em tempos de telas"
+     "A Comarca da Sertã nº927 30-09-1953",
+     "A Comarca da Sertã nº943 25-12-1953",
+     "A Comarca da Sertã nº902 10-05-1953",
+     "A Comarca da Sertã nº909 15-06-1953",
+     "A Comarca da Sertã nº922 05-09-1953",
+     "A Comarca da Sertã nº924 15-09-1953",
+     "A Comarca da Sertã nº903 15-05-1953",
+     "Câmara Municipal"
     ],
     "menos": [],
-    "n_mais": 9,
+    "n_mais": 8,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4043,25 +4041,28 @@
     "A Comarca da Sertã nº920 20-08-1953",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
+    "A Comarca da Sertã nº927 30-09-1953",
+    "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
+    "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "A Comarca da Sertã nº909 15-06-1953",
+    "A Comarca da Sertã nº922 05-09-1953",
+    "A Comarca da Sertã nº924 15-09-1953",
+    "A Comarca da Sertã nº903 15-05-1953",
     "Regulamentos",
     "BUPi",
+    "Câmara Municipal",
     "Conselho Municipal de Educação",
     "Estrutura Orgânica",
-    "A Comarca da Sertã nº939 30-11-1953",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
-    "A Comarca da Sertã nº930 15-10-1953",
-    "A Comarca da Sertã nº926 25-09-1953",
     "Casa de Espetáculos e Cultura da Sertã",
-    "A Comarcada Sertã nº899 25-04-1953",
     "Tarifas",
     "Mandato 2025/2029 EDITAL N.º156/2025",
-    "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
     "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
@@ -4084,7 +4085,6 @@
     "Ficha técnica",
     "Calendário de Reuniões",
     "Eventos Literários",
-    "Neurotalks aborda a atenção em tempos de telas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
@@ -4101,9 +4101,7 @@
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "EDITAL N.º10/2026",
     "Academia Sénior",
-    "Caderno de Encargos.odt",
-    "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO"
+    "Caderno de Encargos.odt"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4318,7 +4316,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-20T16:01:06.950446+00:00",
+   "verificado": "2026-12-20T17:00:52.710821+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4696,15 +4694,14 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Subscrever Newsletter",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simulador de IRS: Quanto devolve o seu município?",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
-    "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs",
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
@@ -4723,6 +4720,7 @@
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
+    "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
@@ -4756,20 +4754,19 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
    ],
-   "verificado": "2026-12-20T16:01:06.950446+00:00",
+   "verificado": "2026-12-20T17:00:52.710821+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-20T15:00:53.022007+00:00",
+   "mudou": "2026-12-20T17:00:52.710821+00:00",
    "mudanca": {
     "mais": [
-     "Episódios do podcast desta semana – O que o apagão me ensinou sobre dinheiro? E uma pergunta essencial sobre PPRs",
-     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
+     "Carro elétrico é mais barato do que gasolina ou gasóleo? Este simulador faz as contas"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
