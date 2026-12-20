@@ -395,7 +395,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T20:00:56.473579+00:00"
+   "ultima": "2026-12-20T21:01:07.705359+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -563,7 +563,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T20:00:56.473579+00:00"
+   "ultima": "2026-12-20T21:01:07.705359+00:00"
   }
  },
  "ultima_descoberta": "2026-12-20",
@@ -1470,46 +1470,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T20:45:54.796614+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-18T21:45:52.007588+00:00",
    "pesquisas": [
@@ -3311,12 +3271,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T21:01:07.705359+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 734,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 834,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-20T20:00:56.473579+00:00",
-  "centralpress.pt": "2026-12-20T20:00:56.473579+00:00",
-  "cm-serta.pt": "2026-12-20T20:00:56.473579+00:00"
+  "contaspoupanca.pt": "2026-12-20T21:01:07.705359+00:00",
+  "centralpress.pt": "2026-12-20T21:01:07.705359+00:00",
+  "cm-serta.pt": "2026-12-20T21:01:07.705359+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3325,8 +3329,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T20:00:56.473579+00:00",
-  "Apoio fundo ambiental": "2026-12-20T20:00:56.473579+00:00"
+  "Sertã": "2026-12-20T21:01:07.705359+00:00",
+  "Apoio fundo ambiental": "2026-12-20T21:01:07.705359+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3989,9 +3993,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-20T20:00:56.473579+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-20T21:01:07.705359+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-20T20:00:56.473579+00:00",
@@ -4325,7 +4329,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-20T20:00:56.473579+00:00",
+   "verificado": "2026-12-20T21:01:07.705359+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4715,9 +4719,9 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Os meus investimentos caíram 17% . Vendo, reforço ou espero?",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "Política de Privacidade",
     "Vamos a Contas: Bolsas a cair — devo investir agora ou esperar?",
@@ -4763,7 +4767,7 @@
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2026-12-20T20:00:56.473579+00:00",
+   "verificado": "2026-12-20T21:01:07.705359+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
