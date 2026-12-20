@@ -93,7 +93,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -286,7 +286,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -396,7 +396,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -516,7 +516,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -528,7 +528,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -540,7 +540,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -564,7 +564,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T11:46:15.031802+00:00"
+   "ultima": "2026-12-20T12:45:52.152691+00:00"
   }
  },
  "ultima_descoberta": "2026-12-20",
@@ -1471,46 +1471,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T12:46:12.506717+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-18T13:46:08.432325+00:00",
    "pesquisas": [
@@ -3297,12 +3257,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T12:45:52.152691+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-20T11:46:15.031802+00:00",
-  "centralpress.pt": "2026-12-20T11:46:15.031802+00:00",
-  "cm-serta.pt": "2026-12-20T11:46:15.031802+00:00"
+  "contaspoupanca.pt": "2026-12-20T12:45:52.152691+00:00",
+  "centralpress.pt": "2026-12-20T12:45:52.152691+00:00",
+  "cm-serta.pt": "2026-12-20T12:45:52.152691+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3311,8 +3311,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T11:46:15.031802+00:00",
-  "Apoio fundo ambiental": "2026-12-20T11:46:15.031802+00:00"
+  "Sertã": "2026-12-20T12:45:52.152691+00:00",
+  "Apoio fundo ambiental": "2026-12-20T12:45:52.152691+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3975,7 +3975,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-20T11:46:15.031802+00:00",
+   "verificado": "2026-12-20T12:45:52.152691+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4306,7 +4306,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-20T11:46:15.031802+00:00",
+   "verificado": "2026-12-20T12:45:52.152691+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4674,10 +4674,10 @@
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
@@ -4744,7 +4744,7 @@
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2026-12-20T11:46:15.031802+00:00",
+   "verificado": "2026-12-20T12:45:52.152691+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
