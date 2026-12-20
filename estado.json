@@ -1472,46 +1472,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-18T15:46:17.421735+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 2,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-18T16:45:53.763492+00:00",
    "pesquisas": [
     {
@@ -3298,12 +3258,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-20T16:01:06.950446+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 454,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 454,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-20T15:00:53.022007+00:00",
-  "centralpress.pt": "2026-12-20T15:00:53.022007+00:00",
-  "cm-serta.pt": "2026-12-20T15:00:53.022007+00:00"
+  "contaspoupanca.pt": "2026-12-20T16:01:06.950446+00:00",
+  "centralpress.pt": "2026-12-20T16:01:06.950446+00:00",
+  "cm-serta.pt": "2026-12-20T16:01:06.950446+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3312,8 +3317,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T15:00:53.022007+00:00",
-  "Apoio fundo ambiental": "2026-12-20T15:00:53.022007+00:00"
+  "Sertã": "2026-12-20T16:01:06.950446+00:00",
+  "Apoio fundo ambiental": "2026-12-20T16:01:06.950446+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3976,9 +3981,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-20T15:00:53.022007+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-20T16:01:06.950446+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-20T13:50:45.036976+00:00",
@@ -4313,7 +4318,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-20T15:00:53.022007+00:00",
+   "verificado": "2026-12-20T16:01:06.950446+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4687,11 +4692,11 @@
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Subscrever Newsletter",
+    "Revista de imprensa de 14 de dezembro: Juros do BCE, garantia jovem e reforma",
     "Simulador de IRS: Quanto devolve o seu município?",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
@@ -4751,7 +4756,7 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
    ],
-   "verificado": "2026-12-20T15:00:53.022007+00:00",
+   "verificado": "2026-12-20T16:01:06.950446+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
