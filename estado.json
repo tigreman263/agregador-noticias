@@ -369,7 +369,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-21T20:15:58.215901+00:00"
+   "ultima": "2026-12-21T21:15:55.337173+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -542,15 +542,6 @@
  },
  "ultima_descoberta": "2026-12-21",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-17T16:45:46.699280+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-17T16:45:46.699280+00:00",
@@ -1441,49 +1432,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-21T21:15:55.337173+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-19T20:45:53.208227+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T21:45:56.629658+00:00",
    "pesquisas": [
@@ -3307,12 +3267,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T21:15:55.337173+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-21T20:15:58.215901+00:00",
-  "centralpress.pt": "2026-12-21T20:15:58.215901+00:00",
-  "cm-serta.pt": "2026-12-21T20:15:58.215901+00:00"
+  "contaspoupanca.pt": "2026-12-21T21:15:55.337173+00:00",
+  "centralpress.pt": "2026-12-21T21:15:55.337173+00:00",
+  "cm-serta.pt": "2026-12-21T21:15:55.337173+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3321,8 +3321,8 @@
   "centralpress.pt": "2026-12-21T03:15:54.855261+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-21T20:15:58.215901+00:00",
-  "Apoio fundo ambiental": "2026-12-21T20:15:58.215901+00:00"
+  "Sertã": "2026-12-21T21:15:55.337173+00:00",
+  "Apoio fundo ambiental": "2026-12-21T21:15:55.337173+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3985,7 +3985,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-21T20:15:58.215901+00:00",
+   "verificado": "2026-12-21T21:15:55.337173+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4320,7 +4320,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-21T20:15:58.215901+00:00",
+   "verificado": "2026-12-21T21:15:55.337173+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4666,7 +4666,6 @@
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
-    "Wall Street sobe 3% e o PPR recupera 4%: Europa passa Lisboa",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
@@ -4698,6 +4697,7 @@
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
+    "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
@@ -4710,7 +4710,6 @@
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
-    "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
@@ -4761,19 +4760,20 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-21T20:15:58.215901+00:00",
+   "verificado": "2026-12-21T21:15:55.337173+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-21T20:15:58.215901+00:00",
+   "mudou": "2026-12-21T21:15:55.337173+00:00",
    "mudanca": {
     "mais": [
-     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
-     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)"
+     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
+     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
     ],
     "menos": [],
     "n_mais": 2,
