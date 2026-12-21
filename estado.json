@@ -537,7 +537,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-21T11:16:12.881374+00:00"
+   "ultima": "2026-12-21T12:15:55.912188+00:00"
   }
  },
  "ultima_descoberta": "2026-12-21",
@@ -1444,49 +1444,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-19T11:45:51.449644+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 459,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T12:45:57.283814+00:00",
    "pesquisas": [
@@ -3307,12 +3264,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T12:15:55.912188+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-21T11:16:12.881374+00:00",
-  "centralpress.pt": "2026-12-21T11:16:12.881374+00:00",
-  "cm-serta.pt": "2026-12-21T11:16:12.881374+00:00"
+  "contaspoupanca.pt": "2026-12-21T12:15:55.912188+00:00",
+  "centralpress.pt": "2026-12-21T12:15:55.912188+00:00",
+  "cm-serta.pt": "2026-12-21T12:15:55.912188+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3321,8 +3318,8 @@
   "centralpress.pt": "2026-12-21T03:15:54.855261+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-21T11:16:12.881374+00:00",
-  "Apoio fundo ambiental": "2026-12-21T11:16:12.881374+00:00"
+  "Sertã": "2026-12-21T12:15:55.912188+00:00",
+  "Apoio fundo ambiental": "2026-12-21T12:15:55.912188+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3985,7 +3982,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-21T11:16:12.881374+00:00",
+   "verificado": "2026-12-21T12:15:55.912188+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4329,7 +4326,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-21T11:16:12.881374+00:00",
+   "verificado": "2026-12-21T12:15:55.912188+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4669,8 +4666,8 @@
     "Wall Street sobe 3% e o PPR recupera 4%: Europa passa Lisboa",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
+    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "PPR",
     "Simulador de Orçamento Familiar",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
@@ -4763,7 +4760,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-21T11:16:12.881374+00:00",
+   "verificado": "2026-12-21T12:15:55.912188+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
