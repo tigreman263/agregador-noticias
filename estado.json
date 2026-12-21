@@ -143,20 +143,6 @@
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
    "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
-  "radionovaantena.com": {
-   "nome": "Rádio Nova Antena",
-   "site": "https://radionovaantena.com",
-   "ids": [
-    "81534c90169ea260",
-    "072cdd6ee9e396fd"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Montemor-o-Novo reforça apoios às famílias e prepara recuperação da Escola Básica n.º 1",
-   "ultima": "2026-11-21T09:30:59.051467+00:00"
-  },
   "observador.pt": {
    "nome": "Observador",
    "site": "https://observador.pt",
@@ -260,18 +246,6 @@
    ],
    "exemplo": "Vale Eficiência: famílias elegíveis já estão a ser contactadas",
    "ultima": "2026-12-17T09:45:54.533307+00:00"
-  },
-  "diariodocentrodomundo.com.br": {
-   "nome": "Diário do Centro do Mundo",
-   "site": "https://www.diariodocentrodomundo.com.br",
-   "ids": [
-    "e3298bdd23d24230"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Canadá destina US$ 400 milhões a fundo ambiental criado por Lula",
-   "ultima": "2026-11-21T09:30:59.051467+00:00"
   },
   "jornalptgreen.pt": {
    "nome": "Jornal PT Green",
@@ -563,29 +537,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-21T10:16:13.242188+00:00"
   }
  },
  "ultima_descoberta": "2026-12-21",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-17T08:45:58.296774+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-17T08:45:58.296774+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-17T09:45:54.533307+00:00",
@@ -1467,49 +1423,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-21T10:16:13.242188+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-21T10:16:13.242188+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-19T09:45:51.591102+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T10:46:02.277735+00:00",
    "pesquisas": [
@@ -3329,12 +3263,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T10:16:13.242188+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-21T09:15:56.773607+00:00",
-  "centralpress.pt": "2026-12-21T09:15:56.773607+00:00",
-  "cm-serta.pt": "2026-12-21T09:15:56.773607+00:00"
+  "contaspoupanca.pt": "2026-12-21T10:16:13.242188+00:00",
+  "centralpress.pt": "2026-12-21T10:16:13.242188+00:00",
+  "cm-serta.pt": "2026-12-21T10:16:13.242188+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3343,8 +3317,8 @@
   "centralpress.pt": "2026-12-21T03:15:54.855261+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-21T09:15:56.773607+00:00",
-  "Apoio fundo ambiental": "2026-12-21T09:15:56.773607+00:00"
+  "Sertã": "2026-12-21T10:16:13.242188+00:00",
+  "Apoio fundo ambiental": "2026-12-21T10:16:13.242188+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4007,30 +3981,30 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-21T09:15:56.773607+00:00",
+   "verificado": "2026-12-21T10:16:13.242188+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-21T08:16:10.075493+00:00",
+   "mudou": "2026-12-21T10:16:13.242188+00:00",
    "mudanca": {
     "mais": [
-     "Informação Geográfica",
-     "Férias Ativas de Natal – inscrições já se encontram abertas",
-     "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
-     "União de Freguesias de Cumeada e Marmeleiro",
-     "Junta de Freguesia do Troviscal",
-     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-     "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
-     "Desporto",
-     "Vespas",
-     "Sertã celebra o 25 de Abril com música, tradição e memória",
-     "Impostos e Taxas Municipais",
-     "Freguesias",
-     "Festas e Feiras",
-     "Outros Eventos",
-     "Notícias",
-     "Mel em destaque no mercado Produtos da Terra de agosto"
+     "A Comarca da Sertã nº909 15-06-1953",
+     "A Comarca da Sertã nº922 05-09-1953",
+     "A Comarca da Sertã nº924 15-09-1953",
+     "A Comarca da Sertã nº903 15-05-1953",
+     "A Comarca da Sertã nº912 30-06-1953",
+     "A Comarca da Sertã nº906 30-05-1953",
+     "A Comarca da Sertã nº939 30-11-1953",
+     "A Comarca da Sertã nº930 15-10-1953",
+     "A Comarca da Sertã nº926 25-09-1953",
+     "A Comarcada Sertã nº899 25-04-1953",
+     "A Comarca da Sertã nº923 10-09-1953",
+     "Mandato 2025/2029 EDITAL N.º134/2025",
+     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
+     "RESERVA DO PAVILHÃO DESPORTIVO",
+     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
+     "Assembleia Municipal da Sertã"
     ],
     "menos": [],
     "n_mais": 16,
@@ -4039,104 +4013,104 @@
    "linhas_google": [
     "Untitled",
     "Untitled",
-    "A Comarca da Sertã nº940 05-12-1953",
-    "A Comarca da Sertã nº938 25-11-1953",
-    "A Comarca da Sertã nº920 20-08-1953",
-    "A Comarca da Sertã nº927 30-09-1953",
-    "A Comarca da Sertã nº943 25-12-1953",
-    "A Comarca da Sertã nº902 10-05-1953",
-    "Atendimento e apoio técnico a empresas e empreendedores",
-    "A Comarca da Sertã nº901 05-05-1953",
-    "D. Afonso Henriques : o conquistador",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
-    "Requerimentos",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "Câmara Municipal da Sertã — Início",
-    "Revisão do PDM da Sertã mais perto da conclusão",
-    "Espaços Museológicos",
     "Serviços Online",
     "Abastecimento de água",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
     "Login",
-    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
-    "Câmara Municipal",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
-    "Conselho Municipal de Educação",
     "Mercados e Feiras",
     "Percursos Pedestres",
-    "Estrutura Orgânica",
     "Procedimentos Concursais",
-    "Planos",
     "Bolsas de Estudo",
-    "Untitled",
-    "Casa de Espetáculos e Cultura da Sertã",
     "Junta de Freguesia de Pedrógão Pequeno",
     "Turismo",
-    "Informação Geográfica",
     "Contactos da Câmara Municipal",
+    "Câmara Municipal",
+    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
+    "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
+    "D. Afonso Henriques : o conquistador",
+    "A Comarca da Sertã nº940 05-12-1953",
+    "A Comarca da Sertã nº938 25-11-1953",
+    "Contactos",
+    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
+    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
+    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "A Comarca da Sertã nº920 20-08-1953",
+    "Revisão do PDM da Sertã mais perto da conclusão",
+    "Espaços Museológicos",
+    "A Comarca da Sertã nº927 30-09-1953",
+    "A Comarca da Sertã nº943 25-12-1953",
+    "Untitled",
+    "EDITAL N.º 15 / 2026",
+    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
+    "A Comarca da Sertã nº902 10-05-1953",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "A Comarca da Sertã nº909 15-06-1953",
+    "A Comarca da Sertã nº922 05-09-1953",
+    "A Comarca da Sertã nº924 15-09-1953",
+    "A Comarca da Sertã nº903 15-05-1953",
+    "Regulamentos",
+    "BUPi",
+    "A Comarca da Sertã nº912 30-06-1953",
+    "A Comarca da Sertã nº901 05-05-1953",
+    "A Comarca da Sertã nº906 30-05-1953",
+    "Câmara Municipal",
+    "Conselho Municipal de Educação",
+    "Estrutura Orgânica",
+    "A Comarca da Sertã nº939 30-11-1953",
+    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
+    "Planos",
+    "A Comarca da Sertã nº930 15-10-1953",
+    "A Comarca da Sertã nº926 25-09-1953",
+    "Casa de Espetáculos e Cultura da Sertã",
+    "A Comarcada Sertã nº899 25-04-1953",
+    "Tarifas",
+    "Mandato 2025/2029 EDITAL N.º156/2025",
+    "A Comarca da Sertã nº923 10-09-1953",
+    "CADERNO DE ENCARGOS",
     "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
-    "Câmara Municipal",
-    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
-    "Férias Ativas de Natal – inscrições já se encontram abertas",
-    "Programa Férias Ativas abre candidaturas para monitores",
     "Editais / Avisos",
-    "Resíduos Sólidos Urbanos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
-    "Contactos",
     "Sugestões e Reclamações",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Projetos Cofinanciados",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "Requerimentos",
     "Untitled",
-    "Sertã Espírito de Natal arranca a 28 de novembro iluminando todo o concelho",
-    "União de Freguesias de Cumeada e Marmeleiro",
     "Untitled",
+    "Untitled",
+    "Mandato 2025/2029 EDITAL N.º134/2025",
     "Contratação Pública",
-    "Untitled",
     "Contactos Úteis",
-    "EDITAL N.º 15 / 2026",
     "Espaços de Cowork e Incubação",
-    "Junta de Freguesia do Troviscal",
+    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
-    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
+    "RESERVA DO PAVILHÃO DESPORTIVO",
     "Ficha técnica",
-    "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
-    "Regulamentos",
     "Calendário de Reuniões",
-    "BUPi",
     "Eventos Literários",
-    "Desporto",
-    "Untitled",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-    "Impostos e Taxas Municipais",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
+    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
     "Equipamentos Desportivos",
-    "Freguesias",
-    "Festas e Feiras",
-    "Outros Eventos",
-    "Tarifas",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "Notícias",
-    "Mel em destaque no mercado Produtos da Terra de agosto",
-    "CADERNO DE ENCARGOS",
+    "Untitled",
     "Ficha técnica",
-    "Assembleia Municipal Jovem"
+    "Assembleia Municipal Jovem",
+    "Assembleia Municipal da Sertã"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4351,7 +4325,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-21T09:15:56.773607+00:00",
+   "verificado": "2026-12-21T10:16:13.242188+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4685,11 +4659,11 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
+    "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Wall Street sobe 3% e o PPR recupera 4%: Europa passa Lisboa",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
-    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
@@ -4785,16 +4759,16 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-21T09:15:56.773607+00:00",
+   "verificado": "2026-12-21T10:16:13.242188+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-21T09:15:56.773607+00:00",
+   "mudou": "2026-12-21T10:16:13.242188+00:00",
    "mudanca": {
     "mais": [
-     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar"
+     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro"
     ],
     "menos": [],
     "n_mais": 1,
