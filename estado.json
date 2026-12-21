@@ -537,20 +537,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-21T10:16:13.242188+00:00"
+   "ultima": "2026-12-21T11:16:12.881374+00:00"
   }
  },
  "ultima_descoberta": "2026-12-21",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-17T09:45:54.533307+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-17T09:45:54.533307+00:00",
@@ -1441,49 +1432,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-21T11:16:12.881374+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-19T10:46:02.277735+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T11:45:51.449644+00:00",
    "pesquisas": [
@@ -3303,12 +3263,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T11:16:12.881374+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 734,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 834,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-21T10:16:13.242188+00:00",
-  "centralpress.pt": "2026-12-21T10:16:13.242188+00:00",
-  "cm-serta.pt": "2026-12-21T10:16:13.242188+00:00"
+  "contaspoupanca.pt": "2026-12-21T11:16:12.881374+00:00",
+  "centralpress.pt": "2026-12-21T11:16:12.881374+00:00",
+  "cm-serta.pt": "2026-12-21T11:16:12.881374+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3317,8 +3321,8 @@
   "centralpress.pt": "2026-12-21T03:15:54.855261+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-21T10:16:13.242188+00:00",
-  "Apoio fundo ambiental": "2026-12-21T10:16:13.242188+00:00"
+  "Sertã": "2026-12-21T11:16:12.881374+00:00",
+  "Apoio fundo ambiental": "2026-12-21T11:16:12.881374+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3981,7 +3985,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-21T10:16:13.242188+00:00",
+   "verificado": "2026-12-21T11:16:12.881374+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4032,6 +4036,7 @@
     "Percursos Pedestres",
     "Procedimentos Concursais",
     "Bolsas de Estudo",
+    "Casa de Espetáculos e Cultura da Sertã",
     "Junta de Freguesia de Pedrógão Pequeno",
     "Turismo",
     "Contactos da Câmara Municipal",
@@ -4073,7 +4078,6 @@
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
     "A Comarca da Sertã nº926 25-09-1953",
-    "Casa de Espetáculos e Cultura da Sertã",
     "A Comarcada Sertã nº899 25-04-1953",
     "Tarifas",
     "Mandato 2025/2029 EDITAL N.º156/2025",
@@ -4325,7 +4329,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-21T10:16:13.242188+00:00",
+   "verificado": "2026-12-21T11:16:12.881374+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4660,8 +4664,8 @@
    "linhas_google": [
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
-    "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
+    "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Wall Street sobe 3% e o PPR recupera 4%: Europa passa Lisboa",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
@@ -4673,6 +4677,7 @@
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
+    "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4756,19 +4761,18 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-21T10:16:13.242188+00:00",
+   "verificado": "2026-12-21T11:16:12.881374+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-21T10:16:13.242188+00:00",
+   "mudou": "2026-12-21T11:16:12.881374+00:00",
    "mudanca": {
     "mais": [
-     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro"
+     "Revista de imprensa de 15 de dezembro: Pensões, combustíveis e habitação dos jovens"
     ],
     "menos": [],
     "n_mais": 1,
