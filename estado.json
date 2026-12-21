@@ -395,7 +395,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-20T23:15:53.700045+00:00"
+   "ultima": "2026-12-21T00:15:55.683564+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -563,7 +563,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-20T23:15:53.700045+00:00"
+   "ultima": "2026-12-21T00:15:55.683564+00:00"
   }
  },
  "ultima_descoberta": "2026-12-20",
@@ -1470,38 +1470,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-18T23:46:09.882127+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T00:45:59.344779+00:00",
    "pesquisas": [
@@ -3311,12 +3279,44 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T00:15:55.683564+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-20T22:01:01.241663+00:00",
-  "centralpress.pt": "2026-12-20T23:15:53.700045+00:00",
-  "cm-serta.pt": "2026-12-20T23:15:53.700045+00:00"
+  "centralpress.pt": "2026-12-21T00:15:55.683564+00:00",
+  "cm-serta.pt": "2026-12-21T00:15:55.683564+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3325,8 +3325,8 @@
   "centralpress.pt": "2026-12-20T02:45:54.912640+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-20T23:15:53.700045+00:00",
-  "Apoio fundo ambiental": "2026-12-20T23:15:53.700045+00:00"
+  "Sertã": "2026-12-21T00:15:55.683564+00:00",
+  "Apoio fundo ambiental": "2026-12-21T00:15:55.683564+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
