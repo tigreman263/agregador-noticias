@@ -544,15 +544,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-17T10:45:45.495503+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-17T11:45:43.656844+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1441,49 +1432,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-21T14:16:01.287338+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-19T13:46:09.579526+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-19T14:45:53.520150+00:00",
    "pesquisas": [
@@ -3304,22 +3264,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-21T14:16:01.287338+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-21T13:16:03.370100+00:00",
-  "centralpress.pt": "2026-12-21T13:16:03.370100+00:00",
-  "cm-serta.pt": "2026-12-21T13:16:03.370100+00:00"
+  "contaspoupanca.pt": "2026-12-21T14:16:01.287338+00:00",
+  "centralpress.pt": "2026-12-21T14:16:01.287338+00:00",
+  "cm-serta.pt": "2026-12-21T14:16:01.287338+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-20T13:50:44.767979+00:00",
-  "contaspoupanca.pt": "2026-12-20T13:50:44.767979+00:00",
+  "cm-serta.pt": "2026-12-21T14:16:01.067190+00:00",
+  "contaspoupanca.pt": "2026-12-21T14:16:01.067190+00:00",
   "centralpress.pt": "2026-12-21T03:15:54.855261+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-21T13:16:03.370100+00:00",
-  "Apoio fundo ambiental": "2026-12-21T13:16:03.370100+00:00"
+  "Sertã": "2026-12-21T14:16:01.287338+00:00",
+  "Apoio fundo ambiental": "2026-12-21T14:16:01.287338+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3982,33 +3982,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-21T13:16:03.370100+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-21T14:16:01.287338+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-21T10:16:13.242188+00:00",
+   "mudou": "2026-12-21T14:16:01.287338+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº909 15-06-1953",
-     "A Comarca da Sertã nº922 05-09-1953",
-     "A Comarca da Sertã nº924 15-09-1953",
-     "A Comarca da Sertã nº903 15-05-1953",
-     "A Comarca da Sertã nº912 30-06-1953",
-     "A Comarca da Sertã nº906 30-05-1953",
-     "A Comarca da Sertã nº939 30-11-1953",
-     "A Comarca da Sertã nº930 15-10-1953",
-     "A Comarca da Sertã nº926 25-09-1953",
-     "A Comarcada Sertã nº899 25-04-1953",
-     "A Comarca da Sertã nº923 10-09-1953",
-     "Mandato 2025/2029 EDITAL N.º134/2025",
-     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-     "RESERVA DO PAVILHÃO DESPORTIVO",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "Assembleia Municipal da Sertã"
+     "Férias Ativas de Natal – inscrições já se encontram abertas"
     ],
     "menos": [],
-    "n_mais": 16,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4083,6 +4068,7 @@
     "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
+    "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Editais / Avisos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
@@ -4110,8 +4096,7 @@
     "Equipamentos Desportivos",
     "Untitled",
     "Ficha técnica",
-    "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã"
+    "Assembleia Municipal Jovem"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4326,7 +4311,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-21T13:16:03.370100+00:00",
+   "verificado": "2026-12-21T14:16:01.287338+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4760,7 +4745,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-21T13:16:03.370100+00:00",
+   "verificado": "2026-12-21T14:16:01.287338+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
