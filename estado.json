@@ -618,15 +618,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-18T07:46:03.077955+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T07:46:03.077955+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1514,51 +1505,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-22T14:16:31.105390+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-20T13:50:45.036976+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 554,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-20T15:00:53.022007+00:00",
    "pesquisas": [
@@ -3376,22 +3334,64 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-22T14:16:31.105390+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-22T13:16:09.957415+00:00",
-  "centralpress.pt": "2026-12-22T13:16:09.957415+00:00",
-  "cm-serta.pt": "2026-12-22T13:16:09.957415+00:00"
+  "contaspoupanca.pt": "2026-12-22T14:16:31.105390+00:00",
+  "centralpress.pt": "2026-12-22T14:16:31.105390+00:00",
+  "cm-serta.pt": "2026-12-22T14:16:31.105390+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-21T14:16:01.067190+00:00",
-  "contaspoupanca.pt": "2026-12-21T14:16:01.067190+00:00",
+  "cm-serta.pt": "2026-12-22T14:16:30.908154+00:00",
+  "contaspoupanca.pt": "2026-12-22T14:16:30.908154+00:00",
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T13:16:09.957415+00:00",
-  "Apoio fundo ambiental": "2026-12-22T13:16:09.957415+00:00"
+  "Sertã": "2026-12-22T14:16:31.105390+00:00",
+  "Apoio fundo ambiental": "2026-12-22T14:16:31.105390+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4054,23 +4054,25 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-22T13:16:09.957415+00:00",
+   "verificado": "2026-12-22T14:16:31.105390+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-22T08:16:18.852961+00:00",
+   "mudou": "2026-12-22T14:16:31.105390+00:00",
    "mudanca": {
     "mais": [
-     "Formação / Atelier / Oficinas",
-     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-     "Equipamentos Desportivos"
+     "Concerto Natais do Mundo-Música",
+     "Untitled",
+     "A Comarca da Sertã nº931 20-10-1953",
+     "Untitled"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 4,
     "n_menos": 0
    },
    "linhas_google": [
+    "Concerto Natais do Mundo-Música",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4105,6 +4107,7 @@
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
+    "Untitled",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
@@ -4115,6 +4118,7 @@
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "EDITAL N.º 15 / 2026",
+    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4136,7 +4140,6 @@
     "A Comarca da Sertã nº930 15-10-1953",
     "A Comarca da Sertã nº926 25-09-1953",
     "A Comarcada Sertã nº899 25-04-1953",
-    "Tarifas",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
@@ -4149,6 +4152,7 @@
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
     "Requerimentos",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Untitled",
@@ -4167,10 +4171,7 @@
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-    "Mapa de Pessoal",
-    "Modalidades Ginásio Municipal",
-    "História e Caracterização",
-    "Equipamentos Desportivos"
+    "Mapa de Pessoal"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4375,7 +4376,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-22T13:16:09.957415+00:00",
+   "verificado": "2026-12-22T14:16:31.105390+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4817,7 +4818,7 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-22T13:16:09.957415+00:00",
+   "verificado": "2026-12-22T14:16:31.105390+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
