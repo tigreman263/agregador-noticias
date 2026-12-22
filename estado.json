@@ -418,7 +418,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-22T15:15:52.355053+00:00"
+   "ultima": "2026-12-22T16:16:10.704112+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -598,7 +598,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-22T15:15:52.355053+00:00"
+   "ultima": "2026-12-22T16:16:10.704112+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -610,20 +610,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-22T15:15:52.355053+00:00"
+   "ultima": "2026-12-22T16:16:10.704112+00:00"
   }
  },
  "ultima_descoberta": "2026-12-22",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-18T08:45:43.719811+00:00",
-   "titulo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1FRRFo5RGdueTJ0ZWZzZi1nWmtNY0t6MXdZTDNMdFBhUnJrdmVMZEtyLWh5RVNHRElWR2hXS2tZcnVlSVR0bGhwaTZfaTFMV1AyUGc4SXpVdEdFNXdfTVhndjFyUVdFbVRFdURjaUtpU2dQN293ek1hamZzYW9LSVEwYzlKb1FPSGdVYUhQMnRob0syV3BqR1BJWl9Hb0xBUnRhMDNMektGVDN2Nzk1LVlwTkxDZjNvVnc?oc=5",
-   "fonte": "Expresso",
-   "nota": 23.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-18T08:45:43.719811+00:00",
@@ -1514,54 +1505,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-22T16:16:10.704112+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-20T16:01:06.950446+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 454,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 454,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-20T17:00:52.710821+00:00",
    "pesquisas": [
@@ -3373,12 +3328,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-22T16:16:10.704112+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 731,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 731,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-22T15:15:52.355053+00:00",
-  "centralpress.pt": "2026-12-22T15:15:52.355053+00:00",
-  "cm-serta.pt": "2026-12-22T15:15:52.355053+00:00"
+  "contaspoupanca.pt": "2026-12-22T16:16:10.704112+00:00",
+  "centralpress.pt": "2026-12-22T16:16:10.704112+00:00",
+  "cm-serta.pt": "2026-12-22T16:16:10.704112+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3387,8 +3386,8 @@
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T15:15:52.355053+00:00",
-  "Apoio fundo ambiental": "2026-12-22T15:15:52.355053+00:00"
+  "Sertã": "2026-12-22T16:16:10.704112+00:00",
+  "Apoio fundo ambiental": "2026-12-22T16:16:10.704112+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4051,9 +4050,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-22T15:15:52.355053+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-22T16:16:10.704112+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-22T15:15:52.355053+00:00",
@@ -4293,13 +4292,25 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "CASTANHEIRA DE PERA: Aprovado orçamento de 20,5 milhões de euros",
+    "Castanheira de Pera",
+    "Região",
+    "22-12-2026",
+    "Área Empresarial da Retorta e a construção de 12 moradias são prioridade para 2027",
+    "PENAMACOR: Município quer transformar Casa do Povo em espaço multiusos",
+    "Penamacor",
+    "Beira Baixa",
+    "22-12-2026",
+    "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
+    "Vila de Rei",
+    "Região",
+    "22-12-2026",
     "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
     "Cernache do Bonjardim",
     "Beira Baixa",
     "Sertã",
     "22-12-2026",
     "Última hora",
-    "Município reconhece a necessidade de inverter a atual situação do espaço",
     "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
     "Notícias",
     "Oleiros",
@@ -4342,23 +4353,6 @@
     "Região",
     "21-12-2026",
     "Última hora",
-    "REGIÃO: CIM vão receber retroescavadoras",
-    "Região",
-    "Nacional",
-    "Beira Baixa",
-    "Médio Tejo",
-    "21-12-2026",
-    "Última hora",
-    "PROENÇA-A-NOVA: Mercado de Natal volta a encher o Pavilhão Municipal",
-    "Proença-a-Nova",
-    "Beira Baixa",
-    "19-12-2026",
-    "CERNACHE DO BONJARDIM – Faleceu o Doutor Franklin Silva",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "19-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4372,29 +4366,37 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-22T15:15:52.355053+00:00",
+   "verificado": "2026-12-22T16:16:10.704112+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-22T13:16:09.957415+00:00",
+   "mudou": "2026-12-22T16:16:10.704112+00:00",
    "mudanca": {
     "mais": [
-     "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
-     "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
-     "Cernache do Bonjardim",
-     "Beira Baixa",
-     "Sertã",
-     "Município reconhece a necessidade de inverter a atual situação do espaço"
+     "CASTANHEIRA DE PERA: Aprovado orçamento de 20,5 milhões de euros",
+     "Castanheira de Pera",
+     "Área Empresarial da Retorta e a construção de 12 moradias são prioridade para 2027",
+     "PENAMACOR: Município quer transformar Casa do Povo em espaço multiusos",
+     "Penamacor",
+     "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
+     "Vila de Rei"
     ],
     "menos": [
-     "Havia 78 candidaturas a concurso",
-     "ALVAIÁZERE: Maior exposição de Pais Natais volta a animar o FICA",
-     "Alvaiázere",
-     "Região"
+     "Município reconhece a necessidade de inverter a atual situação do espaço",
+     "REGIÃO: CIM vão receber retroescavadoras",
+     "Nacional",
+     "Médio Tejo",
+     "Última hora",
+     "PROENÇA-A-NOVA: Mercado de Natal volta a encher o Pavilhão Municipal",
+     "Proença-a-Nova",
+     "CERNACHE DO BONJARDIM – Faleceu o Doutor Franklin Silva",
+     "Cernache do Bonjardim",
+     "Sertã",
+     "Última hora"
     ],
-    "n_mais": 6,
-    "n_menos": 4
+    "n_mais": 7,
+    "n_menos": 11
    },
    "via": "site",
    "erro_site": "",
@@ -4814,7 +4816,7 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-22T15:15:52.355053+00:00",
+   "verificado": "2026-12-22T16:16:10.704112+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
