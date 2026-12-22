@@ -13,9 +13,34 @@
   "b364877c2fd644cc": "2026-12-18T20:45:54.796614+00:00",
   "ef3055b4336f9223": "2026-12-19T13:46:09.579526+00:00",
   "8bb3dd81217ad136": "2026-12-19T16:45:55.696590+00:00",
-  "df208460a174a76e": "2026-12-19T20:45:53.208227+00:00"
+  "df208460a174a76e": "2026-12-19T20:45:53.208227+00:00",
+  "48d10b71d1aa5682": "2026-12-22T09:15:56.501897+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1hBaGtaX0Y4N2luYTc3dUUzbTFTS292M3VoQ2k5UTg4c1VjdXhmbHBqR0xWRnBZRkUxQWx3UV9WanhqUXdIQWZNSUNXeDA5bWlwYi1uRk5haVJCdVplTFFRTVhvemo4bTE2OVNvaXJ6T2hpblJubm9VMHI1YVNwU3JsYUFCakJoWGl0U3o0cmpfSExKdDU2Z0lvVTB4WF9IWi1B?oc=5",
+   "dominio": "industriaeambiente.pt",
+   "fonte": "Indústria e Ambiente",
+   "confiavel": false,
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-22T09:06:51+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "48d10b71d1aa5682"
+   ],
+   "ts": "2026-12-22T09:15:56.501897+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-22",
  "sugeridas": {},
@@ -259,7 +284,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -369,7 +394,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-22T08:16:18.852961+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -477,7 +502,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "jornaleconomico.sapo.pt": {
    "nome": "Jornal Económico",
@@ -489,7 +514,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -501,7 +526,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NELAS: FUNDO AMBIENTAL REFORÇA APOIOS PARA RECUPERAÇÃO DE RIOS E RIBEIRAS EM 23 MUNICÍPIOS",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "ruadireita.pt": {
    "nome": "Rua Direita",
@@ -513,7 +538,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Rua Direita ≡ Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "go-tohmo.com": {
    "nome": "go-tohmo.com",
@@ -525,7 +550,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-21T09:15:56.773607+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   },
   "portugal.gov.pt": {
    "nome": "XXV Governo Constitucional",
@@ -537,20 +562,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "ultima": "2026-12-21T13:16:03.370100+00:00"
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
+  },
+  "industriaeambiente.pt": {
+   "nome": "Indústria e Ambiente",
+   "site": "https://www.industriaeambiente.pt",
+   "ids": [
+    "48d10b71d1aa5682"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
+   "ultima": "2026-12-22T09:15:56.501897+00:00"
   }
  },
- "ultima_descoberta": "2026-12-21",
+ "ultima_descoberta": "2026-12-22",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-17T18:45:43.036250+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-17T19:46:17.603277+00:00",
@@ -1441,53 +1469,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-22T09:15:56.501897+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-20T08:45:51.922844+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 738,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 838,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 3,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-20T09:46:15.064589+00:00",
    "pesquisas": [
@@ -3307,12 +3300,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-22T09:15:56.501897+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-22T08:16:18.852961+00:00",
-  "centralpress.pt": "2026-12-22T08:16:18.852961+00:00",
-  "cm-serta.pt": "2026-12-22T08:16:18.852961+00:00"
+  "contaspoupanca.pt": "2026-12-22T09:15:56.501897+00:00",
+  "centralpress.pt": "2026-12-22T09:15:56.501897+00:00",
+  "cm-serta.pt": "2026-12-22T09:15:56.501897+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3321,8 +3354,8 @@
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T08:16:18.852961+00:00",
-  "Apoio fundo ambiental": "2026-12-22T08:16:18.852961+00:00"
+  "Sertã": "2026-12-22T09:15:56.501897+00:00",
+  "Apoio fundo ambiental": "2026-12-22T09:15:56.501897+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3985,7 +4018,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-22T08:16:18.852961+00:00",
+   "verificado": "2026-12-22T09:15:56.501897+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4308,7 +4341,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-22T08:16:18.852961+00:00",
+   "verificado": "2026-12-22T09:15:56.501897+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4646,12 +4679,14 @@
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
+    "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
     "Simulador de Orçamento Familiar",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
+    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Gás natural volta a subir em janeiro: saiba quanto vai pagar a mais e se compensa mudar",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
@@ -4705,7 +4740,6 @@
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
-    "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
@@ -4729,6 +4763,7 @@
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
+    "Termos e Condições",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
@@ -4738,29 +4773,22 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
+    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-22T08:16:18.852961+00:00",
+   "verificado": "2026-12-22T09:15:56.501897+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-22T07:15:53.212624+00:00",
+   "mudou": "2026-12-22T09:15:56.501897+00:00",
    "mudanca": {
     "mais": [
-     "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
-     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
-     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
-     "Saúde",
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR",
-     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido"
+     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
+     "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação"
     ],
     "menos": [],
-    "n_mais": 7,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
