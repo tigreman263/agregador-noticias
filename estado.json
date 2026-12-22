@@ -418,7 +418,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-22T13:16:09.957415+00:00"
+   "ultima": "2026-12-22T15:15:52.355053+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -598,7 +598,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-22T13:16:09.957415+00:00"
+   "ultima": "2026-12-22T15:15:52.355053+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -610,20 +610,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-22T13:16:09.957415+00:00"
+   "ultima": "2026-12-22T15:15:52.355053+00:00"
   }
  },
  "ultima_descoberta": "2026-12-22",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T07:46:03.077955+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-18T08:45:43.719811+00:00",
@@ -1514,52 +1505,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-22T15:15:52.355053+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-20T15:00:53.022007+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 454,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-20T16:01:06.950446+00:00",
    "pesquisas": [
@@ -3376,12 +3333,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-22T15:15:52.355053+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-22T14:16:31.105390+00:00",
-  "centralpress.pt": "2026-12-22T14:16:31.105390+00:00",
-  "cm-serta.pt": "2026-12-22T14:16:31.105390+00:00"
+  "contaspoupanca.pt": "2026-12-22T15:15:52.355053+00:00",
+  "centralpress.pt": "2026-12-22T15:15:52.355053+00:00",
+  "cm-serta.pt": "2026-12-22T15:15:52.355053+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3390,8 +3387,8 @@
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T14:16:31.105390+00:00",
-  "Apoio fundo ambiental": "2026-12-22T14:16:31.105390+00:00"
+  "Sertã": "2026-12-22T15:15:52.355053+00:00",
+  "Apoio fundo ambiental": "2026-12-22T15:15:52.355053+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4054,21 +4051,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-22T14:16:31.105390+00:00",
+   "verificado": "2026-12-22T15:15:52.355053+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-22T14:16:31.105390+00:00",
+   "mudou": "2026-12-22T15:15:52.355053+00:00",
    "mudanca": {
     "mais": [
-     "Concerto Natais do Mundo-Música",
-     "Untitled",
-     "A Comarca da Sertã nº931 20-10-1953",
-     "Untitled"
+     "Atendimento e apoio técnico a empresas e empreendedores",
+     "A Comarca da Sertã nº911 25-06-1953",
+     "Ação Social e Transporte Escolar Pedidos Online"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4086,6 +4082,7 @@
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
+    "Atendimento e apoio técnico a empresas e empreendedores",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
@@ -4117,6 +4114,7 @@
     "A Comarca da Sertã nº927 30-09-1953",
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
+    "A Comarca da Sertã nº911 25-06-1953",
     "EDITAL N.º 15 / 2026",
     "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
@@ -4134,6 +4132,7 @@
     "Câmara Municipal",
     "Conselho Municipal de Educação",
     "Estrutura Orgânica",
+    "Untitled",
     "A Comarca da Sertã nº939 30-11-1953",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
@@ -4143,7 +4142,6 @@
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
-    "Formação / Atelier / Oficinas",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
@@ -4155,7 +4153,7 @@
     "Untitled",
     "Untitled",
     "Untitled",
-    "Untitled",
+    "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Contratação Pública",
     "Contactos Úteis",
@@ -4167,11 +4165,9 @@
     "Calendário de Reuniões",
     "Eventos Literários",
     "Desporto",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-    "Mapa de Pessoal"
+    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4376,7 +4372,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-22T14:16:31.105390+00:00",
+   "verificado": "2026-12-22T15:15:52.355053+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4818,7 +4814,7 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-22T14:16:31.105390+00:00",
+   "verificado": "2026-12-22T15:15:52.355053+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
