@@ -139,7 +139,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-22T18:16:00.289454+00:00"
+   "ultima": "2026-12-22T19:16:14.814105+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -442,7 +442,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-22T18:16:00.289454+00:00"
+   "ultima": "2026-12-22T19:16:14.814105+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -622,7 +622,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-22T18:16:00.289454+00:00"
+   "ultima": "2026-12-22T19:16:14.814105+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -634,20 +634,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-22T18:16:00.289454+00:00"
+   "ultima": "2026-12-22T19:16:14.814105+00:00"
   }
  },
  "ultima_descoberta": "2026-12-22",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T11:46:17.553882+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-18T12:46:12.506717+00:00",
@@ -1538,55 +1529,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-22T19:16:14.814105+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-20T19:01:07.150147+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 634,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 734,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-20T20:00:56.473579+00:00",
    "pesquisas": [
@@ -3394,12 +3348,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-22T19:16:14.814105+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 731,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 831,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-22T18:16:00.289454+00:00",
-  "centralpress.pt": "2026-12-22T18:16:00.289454+00:00",
-  "cm-serta.pt": "2026-12-22T18:16:00.289454+00:00"
+  "contaspoupanca.pt": "2026-12-22T19:16:14.814105+00:00",
+  "centralpress.pt": "2026-12-22T19:16:14.814105+00:00",
+  "cm-serta.pt": "2026-12-22T19:16:14.814105+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3408,8 +3406,8 @@
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T18:16:00.289454+00:00",
-  "Apoio fundo ambiental": "2026-12-22T18:16:00.289454+00:00"
+  "Sertã": "2026-12-22T19:16:14.814105+00:00",
+  "Apoio fundo ambiental": "2026-12-22T19:16:14.814105+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4072,7 +4070,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-22T18:16:00.289454+00:00",
+   "verificado": "2026-12-22T19:16:14.814105+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4377,7 +4375,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-22T18:16:00.289454+00:00",
+   "verificado": "2026-12-22T19:16:14.814105+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4712,7 +4710,6 @@
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
-    "Diário de dois carros elétricos: O contrato de eletricidade - até 1.000 euros de diferença por ano",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Vamos a contas: Quanto custa instalar um carregador para um carro elétrico na garagem e quanto tempo demoram as obras?",
@@ -4807,18 +4804,19 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
+    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-22T18:16:00.289454+00:00",
+   "verificado": "2026-12-22T19:16:14.814105+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-22T18:16:00.289454+00:00",
+   "mudou": "2026-12-22T19:16:14.814105+00:00",
    "mudanca": {
     "mais": [
-     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana"
+     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
     ],
     "menos": [],
     "n_mais": 1,
