@@ -139,7 +139,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-22T23:16:09.257971+00:00"
+   "ultima": "2026-12-23T00:16:11.679660+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -442,7 +442,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-22T23:16:09.257971+00:00"
+   "ultima": "2026-12-23T00:16:11.679660+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -622,7 +622,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-22T23:16:09.257971+00:00"
+   "ultima": "2026-12-23T00:16:11.679660+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -634,7 +634,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-22T23:16:09.257971+00:00"
+   "ultima": "2026-12-23T00:16:11.679660+00:00"
   }
  },
  "ultima_descoberta": "2026-12-22",
@@ -1541,38 +1541,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T00:15:55.683564+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T01:16:08.277543+00:00",
    "pesquisas": [
@@ -3390,12 +3358,44 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T00:16:11.679660+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-22T22:15:26.245457+00:00",
-  "centralpress.pt": "2026-12-22T23:16:09.257971+00:00",
-  "cm-serta.pt": "2026-12-22T23:16:09.257971+00:00"
+  "centralpress.pt": "2026-12-23T00:16:11.679660+00:00",
+  "cm-serta.pt": "2026-12-23T00:16:11.679660+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3404,8 +3404,8 @@
   "centralpress.pt": "2026-12-22T03:15:55.828219+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-22T23:16:09.257971+00:00",
-  "Apoio fundo ambiental": "2026-12-22T23:16:09.257971+00:00"
+  "Sertã": "2026-12-23T00:16:11.679660+00:00",
+  "Apoio fundo ambiental": "2026-12-23T00:16:11.679660+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
