@@ -16,9 +16,34 @@
   "df208460a174a76e": "2026-12-19T20:45:53.208227+00:00",
   "48d10b71d1aa5682": "2026-12-22T09:15:56.501897+00:00",
   "68a07df3015b4834": "2026-12-22T12:15:55.383378+00:00",
-  "3c4bcfca774b5f65": "2026-12-22T17:16:01.458252+00:00"
+  "3c4bcfca774b5f65": "2026-12-22T17:16:01.458252+00:00",
+  "99b5ee98ff5d711e": "2026-12-23T14:15:58.715801+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xR1ZsSC13TVFxYzZFU1kzRE41WV8yN3dQbGM1cElGcEE5VFExVHE3VGxfZXBRZzRSZjhF?oc=5",
+   "dominio": "t.co",
+   "fonte": "Howl.link",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Vale Eficiência"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-23T10:29:23+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "99b5ee98ff5d711e"
+   ],
+   "ts": "2026-12-23T14:15:58.715801+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-23",
  "sugeridas": {},
@@ -69,7 +94,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T13:16:08.741111+00:00"
+   "ultima": "2026-12-23T14:15:58.715801+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -552,7 +577,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T13:16:08.741111+00:00"
+   "ultima": "2026-12-23T14:15:58.715801+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -564,20 +589,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T13:16:08.741111+00:00"
+   "ultima": "2026-12-23T14:15:58.715801+00:00"
+  },
+  "t.co": {
+   "nome": "Howl.link",
+   "site": "https://t.co",
+   "ids": [
+    "99b5ee98ff5d711e"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
+   "ultima": "2026-12-23T14:15:58.715801+00:00"
   }
  },
  "ultima_descoberta": "2026-12-23",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T22:44:13.509973+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-19T07:46:08.944422+00:00",
@@ -1468,49 +1496,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T14:15:58.715801+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T14:16:01.287338+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T15:15:56.699513+00:00",
    "pesquisas": [
@@ -3314,12 +3311,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T14:15:58.715801+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T13:16:08.741111+00:00",
-  "centralpress.pt": "2026-12-23T13:16:08.741111+00:00",
-  "cm-serta.pt": "2026-12-23T13:16:08.741111+00:00"
+  "contaspoupanca.pt": "2026-12-23T14:15:58.715801+00:00",
+  "centralpress.pt": "2026-12-23T14:15:58.715801+00:00",
+  "cm-serta.pt": "2026-12-23T14:15:58.715801+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3328,8 +3365,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T13:16:08.741111+00:00",
-  "Apoio fundo ambiental": "2026-12-23T13:16:08.741111+00:00"
+  "Sertã": "2026-12-23T14:15:58.715801+00:00",
+  "Apoio fundo ambiental": "2026-12-23T14:15:58.715801+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3992,18 +4029,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T13:16:08.741111+00:00",
+   "verificado": "2026-12-23T14:15:58.715801+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-23T07:15:55.770261+00:00",
+   "mudou": "2026-12-23T14:15:58.715801+00:00",
    "mudanca": {
     "mais": [
-     "Resíduos Sólidos Urbanos"
+     "EDITAL N.º 79 / 2026",
+     "Untitled",
+     "Mandato 2025/2029 EDITAL N.º32/2026"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4036,7 +4075,6 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4052,11 +4090,11 @@
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "A Comarca da Sertã nº909 15-06-1953",
+    "EDITAL N.º 79 / 2026",
     "A Comarca da Sertã nº922 05-09-1953",
     "A Comarca da Sertã nº924 15-09-1953",
     "Untitled",
@@ -4068,6 +4106,7 @@
     "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
     "Conselho Municipal de Educação",
+    "Untitled",
     "Estrutura Orgânica",
     "Untitled",
     "A Comarca da Sertã nº939 30-11-1953",
@@ -4096,6 +4135,7 @@
     "Untitled",
     "Contratação Pública",
     "Contactos Úteis",
+    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4105,8 +4145,7 @@
     "Eventos Literários",
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
+    "Bolsas de Estudo do Município da Sertã com novas normas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4307,7 +4346,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T13:16:08.741111+00:00",
+   "verificado": "2026-12-23T14:15:58.715801+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4669,11 +4708,11 @@
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Subscrever Newsletter “Contas-poupança”",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
@@ -4744,7 +4783,7 @@
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-23T13:16:08.741111+00:00",
+   "verificado": "2026-12-23T14:15:58.715801+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
