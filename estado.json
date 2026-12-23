@@ -94,7 +94,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T15:15:55.633326+00:00"
+   "ultima": "2026-12-23T16:15:57.458335+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -577,7 +577,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T15:15:55.633326+00:00"
+   "ultima": "2026-12-23T16:15:57.458335+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -589,7 +589,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T15:15:55.633326+00:00"
+   "ultima": "2026-12-23T16:15:57.458335+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -601,20 +601,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-23T14:15:58.715801+00:00"
+   "ultima": "2026-12-23T16:15:57.458335+00:00"
   }
  },
  "ultima_descoberta": "2026-12-23",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T07:46:08.944422+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-19T07:46:08.944422+00:00",
@@ -1505,49 +1496,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T16:15:57.458335+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T16:15:58.950057+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T17:15:55.922734+00:00",
    "pesquisas": [
@@ -3349,12 +3309,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T16:15:57.458335+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T15:15:55.633326+00:00",
-  "centralpress.pt": "2026-12-23T15:15:55.633326+00:00",
-  "cm-serta.pt": "2026-12-23T15:15:55.633326+00:00"
+  "contaspoupanca.pt": "2026-12-23T16:15:57.458335+00:00",
+  "centralpress.pt": "2026-12-23T16:15:57.458335+00:00",
+  "cm-serta.pt": "2026-12-23T16:15:57.458335+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3363,8 +3363,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T15:15:55.633326+00:00",
-  "Apoio fundo ambiental": "2026-12-23T15:15:55.633326+00:00"
+  "Sertã": "2026-12-23T16:15:57.458335+00:00",
+  "Apoio fundo ambiental": "2026-12-23T16:15:57.458335+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4027,7 +4027,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T15:15:55.633326+00:00",
+   "verificado": "2026-12-23T16:15:57.458335+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4234,6 +4234,7 @@
     "VILA VELHA DE RÓDÃO: Investimento empresarial ajuda a fixar população e a atrair novos residentes",
     "VILA DE REI: As conquistas e os desafios do interior 50 anos depois",
     "FIGUEIRÓ DOS VINHOS: Das estradas de terra ao futuro em meio século de democracia",
+    "SERTÃ/Troviscal: Uma freguesia com desafios, onde as oportunidades estão à espreita",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4252,6 +4253,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+    "Última hora",
     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
     "Última hora",
     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
@@ -4266,12 +4269,29 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
+    "Penamacor",
+    "Região",
+    "23-12-2026",
+    "A tradição ganha chama e cumpre-se na próxima madrugada",
+    "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+    "Vila Velha de Ródão",
+    "Beira Baixa",
+    "23-12-2026",
+    "Última hora",
+    "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
+    "Proença-a-Nova",
+    "Beira Baixa",
+    "23-12-2026",
+    "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano",
+    "Pampilhosa da Serra",
+    "Região",
+    "23-12-2026",
     "SERTÃ: Alameda da Carvalha volta a receber festa da Passagem de Ano",
     "Sertã",
     "Beira Baixa",
     "Cernache do Bonjardim",
     "23-12-2026",
-    "Noite promete animação, musica e pirotecnia",
     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4313,24 +4333,6 @@
     "Sertã",
     "22-12-2026",
     "Última hora",
-    "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
-    "Notícias",
-    "Oleiros",
-    "Beira Baixa",
-    "22-12-2026",
-    "Última hora",
-    "PAMPILHOSA DA SERRA: Município investe 15 mil euros nos estudantes",
-    "Pampilhosa da Serra",
-    "Região",
-    "22-12-2026",
-    "VILA DE REI: Passagem de Ano já tem lugar marcado",
-    "Vila de Rei",
-    "Beira Baixa",
-    "22-12-2026",
-    "PROENÇA-A-NOVA: Assembleia Municipal aprova orçamento de 21,1 ME para 2027",
-    "Proença-a-Nova",
-    "Beira Baixa",
-    "22-12-2026",
     "1",
     "2",
     "3",
@@ -4344,24 +4346,36 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T15:15:55.633326+00:00",
+   "verificado": "2026-12-23T16:15:57.458335+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-23T13:16:08.741111+00:00",
+   "mudou": "2026-12-23T16:15:57.458335+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Alameda da Carvalha volta a receber festa da Passagem de Ano",
-     "Cernache do Bonjardim",
-     "Noite promete animação, musica e pirotecnia"
+     "SERTÃ/Troviscal: Uma freguesia com desafios, onde as oportunidades estão à espreita",
+     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
+     "Penamacor",
+     "A tradição ganha chama e cumpre-se na próxima madrugada",
+     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+     "Vila Velha de Ródão",
+     "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
+     "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano"
     ],
     "menos": [
-     "Vereador do PSD fala em desigualdades de investimento em freguesias. Presidente da câmara diz que em 2027 haverá obras mais significativas",
-     "SERTÃ: Câmara e equipamentos municipais encerrados"
+     "Noite promete animação, musica e pirotecnia",
+     "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
+     "Notícias",
+     "Oleiros",
+     "PAMPILHOSA DA SERRA: Município investe 15 mil euros nos estudantes",
+     "VILA DE REI: Passagem de Ano já tem lugar marcado",
+     "Vila de Rei",
+     "PROENÇA-A-NOVA: Assembleia Municipal aprova orçamento de 21,1 ME para 2027"
     ],
-    "n_mais": 3,
-    "n_menos": 2
+    "n_mais": 9,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4680,11 +4694,11 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
+    "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
-    "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
@@ -4781,7 +4795,7 @@
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-23T15:15:55.633326+00:00",
+   "verificado": "2026-12-23T16:15:57.458335+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
