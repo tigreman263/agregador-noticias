@@ -94,7 +94,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T18:15:55.779844+00:00"
+   "ultima": "2026-12-23T19:15:57.355744+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -577,7 +577,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T18:15:55.779844+00:00"
+   "ultima": "2026-12-23T19:15:57.355744+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -589,7 +589,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T18:15:55.779844+00:00"
+   "ultima": "2026-12-23T19:15:57.355744+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -606,15 +606,6 @@
  },
  "ultima_descoberta": "2026-12-23",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-19T08:46:06.294683+00:00",
-   "titulo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVZpRjUxeWl5T2RWcmdqYm14YmVVbTlBOUY0WG0tZHhwMGhQLXF3b2VJMDdPTkhrZGhQeDVkZUxaWFhmMzV3R0RrRVIwWGpQQ0JkT2VKbENYTjBKRlRzaTJjQ05FR0pBZzlaUEh1WDlpa3U5anJrcHdERHNURUd6dE9FUHZ4Rjc0Qzg5RFRxNENkQ3dxMkE1VnA1UjZJenB2MTJMd2U1YUJkcGtEYnRzbUdvdEc2WUFDbS1KTnc2QmNuMTAyUEUxN3QzREk1Z0RuUDdUVWlCVVZOM3Zw?oc=5",
-   "fonte": "Jornal Económico",
-   "nota": 34.5,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-19T08:46:06.294683+00:00",
@@ -1505,49 +1496,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T19:15:57.355744+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T19:15:50.604190+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T20:15:58.215901+00:00",
    "pesquisas": [
@@ -3347,12 +3307,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T19:15:57.355744+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T18:15:55.779844+00:00",
-  "centralpress.pt": "2026-12-23T18:15:55.779844+00:00",
-  "cm-serta.pt": "2026-12-23T18:15:55.779844+00:00"
+  "contaspoupanca.pt": "2026-12-23T19:15:57.355744+00:00",
+  "centralpress.pt": "2026-12-23T19:15:57.355744+00:00",
+  "cm-serta.pt": "2026-12-23T19:15:57.355744+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3363,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T18:15:55.779844+00:00",
-  "Apoio fundo ambiental": "2026-12-23T18:15:55.779844+00:00"
+  "Sertã": "2026-12-23T19:15:57.355744+00:00",
+  "Apoio fundo ambiental": "2026-12-23T19:15:57.355744+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,7 +4027,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T18:15:55.779844+00:00",
+   "verificado": "2026-12-23T19:15:57.355744+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4344,7 +4346,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T18:15:55.779844+00:00",
+   "verificado": "2026-12-23T19:15:57.355744+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4689,11 +4691,11 @@
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
+    "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
-    "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Simulador de Orçamento Familiar",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
@@ -4721,8 +4723,8 @@
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Subscrever Newsletter",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
     "Simulador de IRS: Quanto devolve o seu município?",
@@ -4782,16 +4784,16 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-23T18:15:55.779844+00:00",
+   "verificado": "2026-12-23T19:15:57.355744+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-23T18:15:55.779844+00:00",
+   "mudou": "2026-12-23T19:15:57.355744+00:00",
    "mudanca": {
     "mais": [
-     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa"
+     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)"
     ],
     "menos": [],
     "n_mais": 1,
