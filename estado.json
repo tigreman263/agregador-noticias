@@ -69,7 +69,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T11:15:56.538666+00:00"
+   "ultima": "2026-12-23T12:15:53.088727+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -372,7 +372,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-23T11:15:56.538666+00:00"
+   "ultima": "2026-12-23T12:15:53.088727+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -552,7 +552,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T11:15:56.538666+00:00"
+   "ultima": "2026-12-23T12:15:53.088727+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -564,29 +564,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T11:15:56.538666+00:00"
+   "ultima": "2026-12-23T12:15:53.088727+00:00"
   }
  },
  "ultima_descoberta": "2026-12-23",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T18:46:11.216011+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T19:46:16.749269+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-18T20:45:54.796614+00:00",
@@ -1468,49 +1450,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T12:15:53.088727+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T12:15:53.088727+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T12:15:55.912188+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T13:16:03.370100+00:00",
    "pesquisas": [
@@ -3310,12 +3270,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T12:15:53.088727+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T11:15:56.538666+00:00",
-  "centralpress.pt": "2026-12-23T11:15:56.538666+00:00",
-  "cm-serta.pt": "2026-12-23T11:15:56.538666+00:00"
+  "contaspoupanca.pt": "2026-12-23T12:15:53.088727+00:00",
+  "centralpress.pt": "2026-12-23T12:15:53.088727+00:00",
+  "cm-serta.pt": "2026-12-23T12:15:53.088727+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3324,8 +3326,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T11:15:56.538666+00:00",
-  "Apoio fundo ambiental": "2026-12-23T11:15:56.538666+00:00"
+  "Sertã": "2026-12-23T12:15:53.088727+00:00",
+  "Apoio fundo ambiental": "2026-12-23T12:15:53.088727+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -3988,9 +3990,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T11:15:56.538666+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-23T12:15:53.088727+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-23T07:15:55.770261+00:00",
@@ -4211,6 +4213,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
+    "Última hora",
     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
     "Última hora",
     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
@@ -4223,11 +4227,18 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Beira Baixa",
+    "Política",
+    "23-12-2026",
+    "Última hora",
+    "Vereador do PSD fala em desigualdades de investimento em freguesias. Presidente da câmara diz que em 2027 haverá obras mais significativas",
     "SERTÃ: FlixBus reforça mobilidade com nova ligação",
     "Sertã",
     "Beira Baixa",
     "23-12-2026",
-    "Ao Aeroporto do Porto e a Castelo Branco",
     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
     "Médio Tejo",
     "Beira Baixa",
@@ -4280,11 +4291,6 @@
     "Sertã",
     "Beira Baixa",
     "22-12-2026",
-    "CERNACHE DO BONJARDIM: Serviços da União de Freguesias encerrados",
-    "Cernache do Bonjardim",
-    "Beira Baixa",
-    "Sertã",
-    "22-12-2026",
     "1",
     "2",
     "3",
@@ -4298,38 +4304,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T11:15:56.538666+00:00",
+   "verificado": "2026-12-23T12:15:53.088727+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-23T11:15:56.538666+00:00",
+   "mudou": "2026-12-23T12:15:53.088727+00:00",
    "mudanca": {
     "mais": [
-     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
+     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
      "Última hora",
-     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
-     "Última hora",
-     "SERTÃ: FlixBus reforça mobilidade com nova ligação",
-     "Ao Aeroporto do Porto e a Castelo Branco",
-     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
-     "Médio Tejo",
+     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
      "Política",
      "Última hora",
-     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
-     "Última hora"
+     "Vereador do PSD fala em desigualdades de investimento em freguesias. Presidente da câmara diz que em 2027 haverá obras mais significativas"
     ],
     "menos": [
-     "Área Empresarial da Retorta e a construção de 12 moradias são prioridade para 2027",
-     "CASTELO BRANCO: Aprovado concurso público para intervenção em 11 imóveis",
-     "Castelo Branco",
-     "OLEIROS: Nova associação quer dinamizar património imaterial de Sarnadas de Álvaro",
-     "Oleiros",
-     "SERTÃ/Natação: CCD sagra-se campeão regional em absolutos",
-     "Desporto"
+     "Ao Aeroporto do Porto e a Castelo Branco",
+     "CERNACHE DO BONJARDIM: Serviços da União de Freguesias encerrados"
     ],
-    "n_mais": 12,
-    "n_menos": 7
+    "n_mais": 6,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4656,7 +4651,6 @@
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
-    "Vamos a contas: Quanto custa instalar um carregador para um carro elétrico na garagem e quanto tempo demoram as obras?",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Simulador de Orçamento Familiar",
@@ -4666,14 +4660,14 @@
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
-    "Simulador de amortização crédito à habitação",
     "PPR",
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Subscrever Newsletter “Contas-poupança”",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
@@ -4697,7 +4691,6 @@
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
-    "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
@@ -4747,21 +4740,24 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
+    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
+    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-23T11:15:56.538666+00:00",
+   "verificado": "2026-12-23T12:15:53.088727+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-23T11:15:56.538666+00:00",
+   "mudou": "2026-12-23T12:15:53.088727+00:00",
    "mudanca": {
     "mais": [
-     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
+     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
