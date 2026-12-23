@@ -94,7 +94,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T14:15:58.715801+00:00"
+   "ultima": "2026-12-23T15:15:55.633326+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -577,7 +577,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T14:15:58.715801+00:00"
+   "ultima": "2026-12-23T15:15:55.633326+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -589,7 +589,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T14:15:58.715801+00:00"
+   "ultima": "2026-12-23T15:15:55.633326+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -1508,48 +1508,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T15:15:56.699513+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T16:15:58.950057+00:00",
    "pesquisas": [
@@ -3351,22 +3309,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T15:15:55.633326+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T14:15:58.715801+00:00",
-  "centralpress.pt": "2026-12-23T14:15:58.715801+00:00",
-  "cm-serta.pt": "2026-12-23T14:15:58.715801+00:00"
+  "contaspoupanca.pt": "2026-12-23T15:15:55.633326+00:00",
+  "centralpress.pt": "2026-12-23T15:15:55.633326+00:00",
+  "cm-serta.pt": "2026-12-23T15:15:55.633326+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-22T14:16:30.908154+00:00",
-  "contaspoupanca.pt": "2026-12-22T14:16:30.908154+00:00",
+  "cm-serta.pt": "2026-12-23T15:15:55.359340+00:00",
+  "contaspoupanca.pt": "2026-12-23T15:15:55.359340+00:00",
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T14:15:58.715801+00:00",
-  "Apoio fundo ambiental": "2026-12-23T14:15:58.715801+00:00"
+  "Sertã": "2026-12-23T15:15:55.633326+00:00",
+  "Apoio fundo ambiental": "2026-12-23T15:15:55.633326+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4029,7 +4027,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T14:15:58.715801+00:00",
+   "verificado": "2026-12-23T15:15:55.633326+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4346,7 +4344,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T14:15:58.715801+00:00",
+   "verificado": "2026-12-23T15:15:55.633326+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4692,8 +4690,8 @@
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Simulador de Orçamento Familiar",
+    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
@@ -4712,10 +4710,10 @@
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
     "PPR | Quanto estou a ganhar (ou a perder) com os meus PPR (Agosto de 2024)",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Crédito à habitação",
@@ -4783,7 +4781,7 @@
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-23T14:15:58.715801+00:00",
+   "verificado": "2026-12-23T15:15:55.633326+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
