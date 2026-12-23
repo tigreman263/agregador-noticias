@@ -18,79 +18,9 @@
   "68a07df3015b4834": "2026-12-22T12:15:55.383378+00:00",
   "3c4bcfca774b5f65": "2026-12-22T17:16:01.458252+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1hBaGtaX0Y4N2luYTc3dUUzbTFTS292M3VoQ2k5UTg4c1VjdXhmbHBqR0xWRnBZRkUxQWx3UV9WanhqUXdIQWZNSUNXeDA5bWlwYi1uRk5haVJCdVplTFFRTVhvemo4bTE2OVNvaXJ6T2hpblJubm9VMHI1YVNwU3JsYUFCakJoWGl0U3o0cmpfSExKdDU2Z0lvVTB4WF9IWi1B?oc=5",
-   "dominio": "industriaeambiente.pt",
-   "fonte": "Indústria e Ambiente",
-   "confiavel": false,
-   "nota": 23.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-22T09:06:51+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "48d10b71d1aa5682"
-   ],
-   "ts": "2026-12-22T09:15:56.501897+00:00"
-  },
-  {
-   "titulo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZFN3cW8zeGFySGtqNHBnYXphNmoxN0VMVGFld0xiNzZ6QkR4QnJBSVdIUkxxc0ZVcHdmY1FIcWszbGp5UHNJeDNYbmFySUs5cGdGT3FLVmd3OFJSdzJKamNXalA0TFhIVzZEMk9QeGdOTXVoV25VS1ZENjVQbmJZVkJaSTdkNW9zMXp5enhyZ2Fvb0RNOHgyVnhpOXlRcG9JazZoeW9abVJCZnRIb1p2bEN3YUgyN2hfX0VTNlBuZ09CVUxPZ2duYWhnbkZZbkFXQWdzb05CblRCMkw3WkN2bkVMTkFhUnVzbGt0RTJLcmhBTXVHNGhlWkRhQWxlTnhVSXloZ3RUckk?oc=5",
-   "dominio": "ambientemagazine.com",
-   "fonte": "Ambiente Magazine",
-   "confiavel": false,
-   "nota": 23.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-22T12:05:10+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "68a07df3015b4834"
-   ],
-   "ts": "2026-12-22T12:15:55.383378+00:00"
-  },
-  {
-   "titulo": "Fundo Ambiental reforça apoios para recuperar territórios afetados pelas tempestades e tratar resíduos",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVzBhSV9EMDljUHJOYzQ5WFpra1J1aXVFZzlrOTM4WFRFdU53M1BLaHBwbW5Rd3dadlBlREV3TktfLUZRQ1NNSkFCRVhJTWtsU01mZGRWUnFWc3ppV0puZFVTc3Jjel9ybW1EN0NRdk9EVzlqSjgzTHFpeGxmVTV0NTlzOU9nd01WVVRpNkdSSWhZSDVmSkJFeWFkSi1pcWVIdU5WNTZzQkF4U2VySE42TE02OTU0NkliZ0hTd092Mi1PWUY5VjBVZGdTc3I1bllDQWQzU1VGd0wzRjVzT2RMZnA5NTU?oc=5",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 30.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-22T14:43:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "3c4bcfca774b5f65"
-   ],
-   "ts": "2026-12-22T17:16:01.458252+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-22",
+ "ultimo_resumo": "2026-12-23",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -139,7 +69,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T07:15:55.770261+00:00"
+   "ultima": "2026-12-23T08:16:09.672755+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -442,7 +372,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-12-23T07:15:55.770261+00:00"
+   "ultima": "2026-12-23T08:16:09.672755+00:00"
   },
   "cm-alcacerdosal.pt": {
    "nome": "CM - Alcácer do Sal",
@@ -622,7 +552,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T07:15:55.770261+00:00"
+   "ultima": "2026-12-23T08:16:09.672755+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -634,38 +564,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T07:15:55.770261+00:00"
+   "ultima": "2026-12-23T08:16:09.672755+00:00"
   }
  },
  "ultima_descoberta": "2026-12-22",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T15:46:17.421735+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T15:46:17.421735+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-18T16:45:53.763492+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-18T17:45:56.257176+00:00",
@@ -1538,51 +1441,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-23T08:16:09.672755+00:00",
+   "titulo": "Fundo Ambiental reforça apoios para recuperar territórios afetados pelas tempestades e tratar resíduos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVzBhSV9EMDljUHJOYzQ5WFpra1J1aXVFZzlrOTM4WFRFdU53M1BLaHBwbW5Rd3dadlBlREV3TktfLUZRQ1NNSkFCRVhJTWtsU01mZGRWUnFWc3ppV0puZFVTc3Jjel9ybW1EN0NRdk9EVzlqSjgzTHFpeGxmVTV0NTlzOU9nd01WVVRpNkdSSWhZSDVmSkJFeWFkSi1pcWVIdU5WNTZzQkF4U2VySE42TE02OTU0NkliZ0hTd092Mi1PWUY5VjBVZGdTc3I1bllDQWQzU1VGd0wzRjVzT2RMZnA5NTU?oc=5",
+   "fonte": "SAPO",
+   "nota": 30.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-23T08:16:09.672755+00:00",
+   "titulo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1hBaGtaX0Y4N2luYTc3dUUzbTFTS292M3VoQ2k5UTg4c1VjdXhmbHBqR0xWRnBZRkUxQWx3UV9WanhqUXdIQWZNSUNXeDA5bWlwYi1uRk5haVJCdVplTFFRTVhvemo4bTE2OVNvaXJ6T2hpblJubm9VMHI1YVNwU3JsYUFCakJoWGl0U3o0cmpfSExKdDU2Z0lvVTB4WF9IWi1B?oc=5",
+   "fonte": "Indústria e Ambiente",
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-23T08:16:09.672755+00:00",
+   "titulo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZFN3cW8zeGFySGtqNHBnYXphNmoxN0VMVGFld0xiNzZ6QkR4QnJBSVdIUkxxc0ZVcHdmY1FIcWszbGp5UHNJeDNYbmFySUs5cGdGT3FLVmd3OFJSdzJKamNXalA0TFhIVzZEMk9QeGdOTXVoV25VS1ZENjVQbmJZVkJaSTdkNW9zMXp5enhyZ2Fvb0RNOHgyVnhpOXlRcG9JazZoeW9abVJCZnRIb1p2bEN3YUgyN2hfX0VTNlBuZ09CVUxPZ2duYWhnbkZZbkFXQWdzb05CblRCMkw3WkN2bkVMTkFhUnVzbGt0RTJLcmhBTXVHNGhlWkRhQWxlTnhVSXloZ3RUckk?oc=5",
+   "fonte": "Ambiente Magazine",
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T08:16:10.075493+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T09:15:56.773607+00:00",
    "pesquisas": [
@@ -3385,12 +3273,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T08:16:09.672755+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 3,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T07:15:55.770261+00:00",
-  "centralpress.pt": "2026-12-23T07:15:55.770261+00:00",
-  "cm-serta.pt": "2026-12-23T07:15:55.770261+00:00"
+  "contaspoupanca.pt": "2026-12-23T08:16:09.672755+00:00",
+  "centralpress.pt": "2026-12-23T08:16:09.672755+00:00",
+  "cm-serta.pt": "2026-12-23T08:16:09.672755+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3399,8 +3327,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T07:15:55.770261+00:00",
-  "Apoio fundo ambiental": "2026-12-23T07:15:55.770261+00:00"
+  "Sertã": "2026-12-23T08:16:09.672755+00:00",
+  "Apoio fundo ambiental": "2026-12-23T08:16:09.672755+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4063,7 +3991,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T07:15:55.770261+00:00",
+   "verificado": "2026-12-23T08:16:09.672755+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4367,7 +4295,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T07:15:55.770261+00:00",
+   "verificado": "2026-12-23T08:16:09.672755+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4715,11 +4643,11 @@
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
     "Simulador de amortização crédito à habitação",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "PPR",
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
@@ -4801,7 +4729,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-23T07:15:55.770261+00:00",
+   "verificado": "2026-12-23T08:16:09.672755+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
