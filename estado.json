@@ -94,7 +94,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-23T16:15:57.458335+00:00"
+   "ultima": "2026-12-23T17:15:56.640367+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -577,7 +577,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-23T16:15:57.458335+00:00"
+   "ultima": "2026-12-23T17:15:56.640367+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -589,7 +589,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-23T16:15:57.458335+00:00"
+   "ultima": "2026-12-23T17:15:56.640367+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -601,29 +601,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-23T16:15:57.458335+00:00"
+   "ultima": "2026-12-23T17:15:56.640367+00:00"
   }
  },
  "ultima_descoberta": "2026-12-23",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T07:46:08.944422+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T07:46:08.944422+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-19T08:46:06.294683+00:00",
@@ -1505,51 +1487,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T17:15:56.640367+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-23T17:15:56.640367+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-21T17:15:55.922734+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-21T18:16:10.337002+00:00",
    "pesquisas": [
@@ -3349,12 +3307,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-23T17:15:56.640367+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-23T16:15:57.458335+00:00",
-  "centralpress.pt": "2026-12-23T16:15:57.458335+00:00",
-  "cm-serta.pt": "2026-12-23T16:15:57.458335+00:00"
+  "contaspoupanca.pt": "2026-12-23T17:15:56.640367+00:00",
+  "centralpress.pt": "2026-12-23T17:15:56.640367+00:00",
+  "cm-serta.pt": "2026-12-23T17:15:56.640367+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3363,8 +3361,8 @@
   "centralpress.pt": "2026-12-23T03:16:11.412723+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-23T16:15:57.458335+00:00",
-  "Apoio fundo ambiental": "2026-12-23T16:15:57.458335+00:00"
+  "Sertã": "2026-12-23T17:15:56.640367+00:00",
+  "Apoio fundo ambiental": "2026-12-23T17:15:56.640367+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4027,7 +4025,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-23T16:15:57.458335+00:00",
+   "verificado": "2026-12-23T17:15:56.640367+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4269,11 +4267,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre",
+    "Sertã",
+    "Cernache do Bonjardim",
+    "Beira Baixa",
+    "Política",
+    "23-12-2026",
+    "Dia 29, a partir das 16 horas",
     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
     "Penamacor",
     "Região",
     "23-12-2026",
-    "A tradição ganha chama e cumpre-se na próxima madrugada",
     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
     "Vila Velha de Ródão",
     "Beira Baixa",
@@ -4327,12 +4331,6 @@
     "Vila de Rei",
     "Região",
     "22-12-2026",
-    "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
-    "Cernache do Bonjardim",
-    "Beira Baixa",
-    "Sertã",
-    "22-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4346,36 +4344,25 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-23T16:15:57.458335+00:00",
+   "verificado": "2026-12-23T17:15:56.640367+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-23T16:15:57.458335+00:00",
+   "mudou": "2026-12-23T17:15:56.640367+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ/Troviscal: Uma freguesia com desafios, onde as oportunidades estão à espreita",
-     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
-     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
-     "Penamacor",
-     "A tradição ganha chama e cumpre-se na próxima madrugada",
-     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
-     "Vila Velha de Ródão",
-     "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
-     "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano"
+     "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre",
+     "Política",
+     "Dia 29, a partir das 16 horas"
     ],
     "menos": [
-     "Noite promete animação, musica e pirotecnia",
-     "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
-     "Notícias",
-     "Oleiros",
-     "PAMPILHOSA DA SERRA: Município investe 15 mil euros nos estudantes",
-     "VILA DE REI: Passagem de Ano já tem lugar marcado",
-     "Vila de Rei",
-     "PROENÇA-A-NOVA: Assembleia Municipal aprova orçamento de 21,1 ME para 2027"
+     "A tradição ganha chama e cumpre-se na próxima madrugada",
+     "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
+     "Última hora"
     ],
-    "n_mais": 9,
-    "n_menos": 8
+    "n_mais": 3,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4696,16 +4683,17 @@
    "linhas_google": [
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
+    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "7 coisas que tem de fazer com o seu dinheiro antes de 31 de dezembro",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
+    "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
-    "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
+    "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Simulador de Orçamento Familiar",
-    "Eletricidade sobe 1,9% no mercado regulado em janeiro, mas tarifas de acesso às redes descem 18,6%",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
@@ -4727,9 +4715,9 @@
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
+    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
@@ -4792,22 +4780,22 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-23T16:15:57.458335+00:00",
+   "verificado": "2026-12-23T17:15:56.640367+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-23T13:16:08.741111+00:00",
+   "mudou": "2026-12-23T17:15:56.640367+00:00",
    "mudanca": {
     "mais": [
-     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança"
+     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
+     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
