@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T15:15:57.813824+00:00"
+   "ultima": "2026-12-24T16:16:11.833304+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -631,15 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T09:46:15.064589+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T09:46:15.064589+00:00",
@@ -1530,53 +1521,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T16:16:11.833304+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T16:16:10.704112+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 731,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 731,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T17:16:01.458252+00:00",
    "pesquisas": [
@@ -3384,12 +3340,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T16:16:11.833304+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 835,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 835,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T15:15:57.813824+00:00",
-  "centralpress.pt": "2026-12-24T15:15:57.813824+00:00",
-  "cm-serta.pt": "2026-12-24T15:15:57.813824+00:00"
+  "contaspoupanca.pt": "2026-12-24T16:16:11.833304+00:00",
+  "centralpress.pt": "2026-12-24T16:16:11.833304+00:00",
+  "cm-serta.pt": "2026-12-24T16:16:11.833304+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3398,8 +3396,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T15:15:57.813824+00:00",
-  "Apoio fundo ambiental": "2026-12-24T15:15:57.813824+00:00"
+  "Sertã": "2026-12-24T16:16:11.833304+00:00",
+  "Apoio fundo ambiental": "2026-12-24T16:16:11.833304+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4062,22 +4060,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T15:15:57.813824+00:00",
+   "verificado": "2026-12-24T16:16:11.833304+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T15:15:57.813824+00:00",
+   "mudou": "2026-12-24T16:16:11.833304+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Untitled",
-     "Neurotalks aborda a atenção em tempos de telas",
-     "Bolsas de Estudo do Município da Sertã com novas normas",
-     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
+     "Resíduos Sólidos Urbanos",
+     "A Comarcada Sertã nº899 25-04-1953",
+     "A Comarca da Sertã nº923 10-09-1953"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4111,6 +4107,7 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4135,7 +4132,6 @@
     "A Comarca da Sertã nº922 05-09-1953",
     "A Comarca da Sertã nº924 15-09-1953",
     "Untitled",
-    "A Comarca da Sertã nº903 15-05-1953",
     "Regulamentos",
     "BUPi",
     "A Comarca da Sertã nº901 05-05-1953",
@@ -4149,7 +4145,9 @@
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
     "A Comarca da Sertã nº926 25-09-1953",
+    "A Comarcada Sertã nº899 25-04-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
+    "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
@@ -4178,9 +4176,7 @@
     "Eventos Literários",
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Neurotalks aborda a atenção em tempos de telas",
-    "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
+    "Neurotalks aborda a atenção em tempos de telas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4374,7 +4370,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T15:15:57.813824+00:00",
+   "verificado": "2026-12-24T16:16:11.833304+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4872,13 +4868,13 @@
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
-    "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
+    "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
-    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
+    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
@@ -4964,7 +4960,7 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-24T15:15:57.813824+00:00",
+   "verificado": "2026-12-24T16:16:11.833304+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
