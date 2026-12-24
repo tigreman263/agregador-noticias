@@ -70,7 +70,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-24T09:15:56.921873+00:00"
+   "ultima": "2026-12-24T10:15:56.775328+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -288,18 +288,6 @@
    ],
    "exemplo": "Vale Eficiência II reabre com apoio único de até 1.599 € para candidaturas retidas",
    "ultima": "2026-11-30T09:15:45.005943+00:00"
-  },
-  "executivedigest.sapo.pt": {
-   "nome": "Executive Digest",
-   "site": "https://executivedigest.sapo.pt",
-   "ids": [
-    "9f6723afe79e3dbf"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "OE2027: Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
-   "ultima": "2026-11-24T09:30:51.116931+00:00"
   },
   "pressnet.pt": {
    "nome": "pressnet.pt",
@@ -565,7 +553,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-24T09:15:56.921873+00:00"
+   "ultima": "2026-12-24T10:15:56.775328+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -577,7 +565,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T09:15:56.921873+00:00"
+   "ultima": "2026-12-24T10:15:56.775328+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -594,24 +582,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T16:45:55.696590+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T17:45:55.031470+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-19T21:45:56.629658+00:00",
@@ -1493,49 +1463,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T10:15:56.775328+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T10:15:56.775328+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T10:15:53.465942+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T11:16:17.568690+00:00",
    "pesquisas": [
@@ -3347,12 +3295,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T10:15:56.775328+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 547,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 647,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T09:15:56.921873+00:00",
-  "centralpress.pt": "2026-12-24T09:15:56.921873+00:00",
-  "cm-serta.pt": "2026-12-24T09:15:56.921873+00:00"
+  "contaspoupanca.pt": "2026-12-24T10:15:56.775328+00:00",
+  "centralpress.pt": "2026-12-24T10:15:56.775328+00:00",
+  "cm-serta.pt": "2026-12-24T10:15:56.775328+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3361,8 +3351,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T09:15:56.921873+00:00",
-  "Apoio fundo ambiental": "2026-12-24T09:15:56.921873+00:00"
+  "Sertã": "2026-12-24T10:15:56.775328+00:00",
+  "Apoio fundo ambiental": "2026-12-24T10:15:56.775328+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4025,26 +4015,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T09:15:56.921873+00:00",
+   "verificado": "2026-12-24T10:15:56.775328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T08:16:17.208990+00:00",
+   "mudou": "2026-12-24T10:15:56.775328+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "A Comarca da Sertã nº927 30-09-1953",
-     "A Comarca da Sertã nº931 20-10-1953",
-     "Neurotalks aborda a atenção em tempos de telas"
+     "A Comarca da Sertã nº903 15-05-1953",
+     "A Comarca da Sertã nº912 30-06-1953"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
     "Concerto Natais do Mundo-Música",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4098,8 +4085,10 @@
     "A Comarca da Sertã nº922 05-09-1953",
     "A Comarca da Sertã nº924 15-09-1953",
     "Untitled",
+    "A Comarca da Sertã nº903 15-05-1953",
     "Regulamentos",
     "BUPi",
+    "A Comarca da Sertã nº912 30-06-1953",
     "A Comarca da Sertã nº901 05-05-1953",
     "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
@@ -4141,8 +4130,7 @@
     "Calendário de Reuniões",
     "Eventos Literários",
     "Desporto",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Neurotalks aborda a atenção em tempos de telas"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4345,7 +4333,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T09:15:56.921873+00:00",
+   "verificado": "2026-12-24T10:15:56.775328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4841,6 +4829,7 @@
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
+    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Simulador de Orçamento Familiar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4862,8 +4851,6 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
-    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
-    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
@@ -4927,18 +4914,19 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-24T09:15:56.921873+00:00",
+   "verificado": "2026-12-24T10:15:56.775328+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T09:15:56.921873+00:00",
+   "mudou": "2026-12-24T10:15:56.775328+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
     ],
     "menos": [],
     "n_mais": 1,
