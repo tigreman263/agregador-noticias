@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T14:15:52.354678+00:00"
+   "ultima": "2026-12-24T15:15:57.813824+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -631,24 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-20T08:45:51.922844+00:00",
-   "titulo": "Reprogramação do Fundo Ambiental garante novos apoios",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlNtbnRFOUtZTGJueHFsNWR2UDZkNFNHWUVLamQ0Y2Q5TkpINncwa09kc2Q2enJ3S1NoUWtlZW0wcTBER1lZNWZkcmlDaGdEX1dwTndyQ2FTT09TZC1tcUQ4MlNtd3FUMjRIRHZHeUJmZDk4U25VRzhMb2RjRHpXV2E0V1RvaDBBUnhXZVQzeU1SSWxSUkNtWHhtMWQwUTZZRlhuV1NPNGdVQQ?oc=5",
-   "fonte": "XXV Governo Constitucional",
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-20T08:45:51.922844+00:00",
-   "titulo": "Mau tempo | Abrantes e Sardoal garantem 1,25 ME para recuperação de rios e ribeiras",
-   "link": "https://mediotejo.net/mau-tempo-abrantes-e-sardoal-garantem-125-me-para-recuperacao-de-rios-e-ribeiras/",
-   "fonte": "Médio Tejo",
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T09:46:15.064589+00:00",
@@ -1530,49 +1512,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T15:15:57.813824+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T15:15:57.813824+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T15:15:52.355053+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T16:16:10.704112+00:00",
    "pesquisas": [
@@ -3384,22 +3344,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T15:15:57.813824+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T14:15:52.354678+00:00",
-  "centralpress.pt": "2026-12-24T14:15:52.354678+00:00",
-  "cm-serta.pt": "2026-12-24T14:15:52.354678+00:00"
+  "contaspoupanca.pt": "2026-12-24T15:15:57.813824+00:00",
+  "centralpress.pt": "2026-12-24T15:15:57.813824+00:00",
+  "cm-serta.pt": "2026-12-24T15:15:57.813824+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-23T15:15:55.359340+00:00",
-  "contaspoupanca.pt": "2026-12-23T15:15:55.359340+00:00",
+  "cm-serta.pt": "2026-12-24T15:15:57.589874+00:00",
+  "contaspoupanca.pt": "2026-12-24T15:15:57.589874+00:00",
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T14:15:52.354678+00:00",
-  "Apoio fundo ambiental": "2026-12-24T14:15:52.354678+00:00"
+  "Sertã": "2026-12-24T15:15:57.813824+00:00",
+  "Apoio fundo ambiental": "2026-12-24T15:15:57.813824+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4062,23 +4062,27 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T14:15:52.354678+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-24T15:15:57.813824+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T10:15:56.775328+00:00",
+   "mudou": "2026-12-24T15:15:57.813824+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº903 15-05-1953",
-     "A Comarca da Sertã nº912 30-06-1953"
+     "Untitled",
+     "Untitled",
+     "Neurotalks aborda a atenção em tempos de telas",
+     "Bolsas de Estudo do Município da Sertã com novas normas",
+     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 5,
     "n_menos": 0
    },
    "linhas_google": [
     "Concerto Natais do Mundo-Música",
+    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4107,7 +4111,6 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4119,7 +4122,7 @@
     "A Comarca da Sertã nº920 20-08-1953",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
-    "A Comarca da Sertã nº927 30-09-1953",
+    "Untitled",
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "EDITAL N.º 15 / 2026",
@@ -4135,7 +4138,6 @@
     "A Comarca da Sertã nº903 15-05-1953",
     "Regulamentos",
     "BUPi",
-    "A Comarca da Sertã nº912 30-06-1953",
     "A Comarca da Sertã nº901 05-05-1953",
     "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
@@ -4147,9 +4149,7 @@
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
     "A Comarca da Sertã nº926 25-09-1953",
-    "A Comarcada Sertã nº899 25-04-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
-    "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
@@ -4177,7 +4177,10 @@
     "Calendário de Reuniões",
     "Eventos Literários",
     "Desporto",
-    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto"
+    "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+    "Neurotalks aborda a atenção em tempos de telas",
+    "Bolsas de Estudo do Município da Sertã com novas normas",
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4371,7 +4374,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T14:15:52.354678+00:00",
+   "verificado": "2026-12-24T15:15:57.813824+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4884,7 +4887,6 @@
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
-    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
@@ -4959,22 +4961,22 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?"
+    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-24T14:15:52.354678+00:00",
+   "verificado": "2026-12-24T15:15:57.813824+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T14:15:52.354678+00:00",
+   "mudou": "2026-12-24T15:15:57.813824+00:00",
    "mudanca": {
     "mais": [
-     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
-     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana"
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
