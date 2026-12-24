@@ -70,7 +70,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-24T10:15:56.775328+00:00"
+   "ultima": "2026-12-24T12:16:11.002481+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -565,7 +565,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T10:15:56.775328+00:00"
+   "ultima": "2026-12-24T12:16:11.002481+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -582,24 +582,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T21:45:56.629658+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T22:45:51.549297+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T07:45:50.611742+00:00",
@@ -1481,49 +1463,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T12:16:11.002481+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T12:16:11.002481+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T12:15:55.383378+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T13:16:09.957415+00:00",
    "pesquisas": [
@@ -3337,12 +3297,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T12:16:11.002481+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 647,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 647,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T11:15:56.902721+00:00",
-  "centralpress.pt": "2026-12-24T11:15:56.902721+00:00",
-  "cm-serta.pt": "2026-12-24T11:15:56.902721+00:00"
+  "contaspoupanca.pt": "2026-12-24T12:16:11.002481+00:00",
+  "centralpress.pt": "2026-12-24T12:16:11.002481+00:00",
+  "cm-serta.pt": "2026-12-24T12:16:11.002481+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3351,8 +3351,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T11:15:56.902721+00:00",
-  "Apoio fundo ambiental": "2026-12-24T11:15:56.902721+00:00"
+  "Sertã": "2026-12-24T12:16:11.002481+00:00",
+  "Apoio fundo ambiental": "2026-12-24T12:16:11.002481+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4015,7 +4015,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T11:15:56.902721+00:00",
+   "verificado": "2026-12-24T12:16:11.002481+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4240,30 +4240,26 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
+    "Última hora",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
-    "Última hora",
-    "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
-    "Última hora",
-    "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
-    "Última hora",
-    "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
-    "Última hora",
-    "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
-    "Última hora",
-    "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
-    "Última hora",
-    "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
     "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
+    "Sertã",
+    "Beira Baixa",
+    "Saúde",
+    "24-12-2026",
+    "Última hora",
+    "No dia 25 de dezembro estará fechado das 08h00 às 20h00 e no dia 26 encerrará durante 24 horas",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
     "Sertã",
     "Beira Baixa",
     "24-12-2026",
     "Última hora",
-    "Receitas do Cantar das Janeiras revertem a favor do Centro Social",
     "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre",
     "Sertã",
     "Cernache do Bonjardim",
@@ -4278,7 +4274,6 @@
     "Vila Velha de Ródão",
     "Beira Baixa",
     "23-12-2026",
-    "Última hora",
     "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
     "Proença-a-Nova",
     "Beira Baixa",
@@ -4298,7 +4293,6 @@
     "Beira Baixa",
     "Política",
     "23-12-2026",
-    "Última hora",
     "SERTÃ: FlixBus reforça mobilidade com nova ligação",
     "Sertã",
     "Beira Baixa",
@@ -4309,19 +4303,13 @@
     "Região",
     "Política",
     "23-12-2026",
-    "Última hora",
     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
     "Sertã",
     "Beira Baixa",
     "23-12-2026",
-    "Última hora",
     "CASTANHEIRA DE PERA: Aprovado orçamento de 20,5 milhões de euros",
     "Castanheira de Pera",
     "Região",
-    "22-12-2026",
-    "PENAMACOR: Município quer transformar Casa do Povo em espaço multiusos",
-    "Penamacor",
-    "Beira Baixa",
     "22-12-2026",
     "1",
     "2",
@@ -4336,30 +4324,33 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T11:15:56.902721+00:00",
+   "verificado": "2026-12-24T12:16:11.002481+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-24T11:15:56.902721+00:00",
+   "mudou": "2026-12-24T12:16:11.002481+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
-     "Última hora",
-     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
+     "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
+     "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
      "Sertã",
-     "Beira Baixa",
-     "Última hora",
-     "Receitas do Cantar das Janeiras revertem a favor do Centro Social"
+     "Saúde",
+     "No dia 25 de dezembro estará fechado das 08h00 às 20h00 e no dia 26 encerrará durante 24 horas"
     ],
     "menos": [
-     "Dia 29, a partir das 16 horas",
-     "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
-     "Vila de Rei",
-     "Região"
+     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
+     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
+     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público",
+     "CERNACHE DO BONJARDIM: Vereador do PSD pediu respostas sobre court de ténis",
+     "OLEIROS: Município vence prémio nacional “Medida + Inovadora” 2026",
+     "Receitas do Cantar das Janeiras revertem a favor do Centro Social",
+     "PENAMACOR: Município quer transformar Casa do Povo em espaço multiusos",
+     "Penamacor"
     ],
-    "n_mais": 7,
-    "n_menos": 4
+    "n_mais": 5,
+    "n_menos": 9
    },
    "via": "site",
    "erro_site": "",
@@ -4835,12 +4826,12 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
-    "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
+    "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Simulador de Orçamento Familiar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
@@ -4863,6 +4854,7 @@
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
+    "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
@@ -4926,22 +4918,22 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-24T11:15:56.902721+00:00",
+   "verificado": "2026-12-24T12:16:11.002481+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T10:15:56.775328+00:00",
+   "mudou": "2026-12-24T12:16:11.002481+00:00",
    "mudanca": {
     "mais": [
-     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+     "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
+     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
