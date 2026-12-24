@@ -585,15 +585,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-19T21:45:56.629658+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T21:45:56.629658+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1481,51 +1472,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T11:15:56.902721+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T11:16:17.568690+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 830,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 830,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T12:15:55.383378+00:00",
    "pesquisas": [
@@ -3337,12 +3295,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T11:15:56.902721+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T10:15:56.775328+00:00",
-  "centralpress.pt": "2026-12-24T10:15:56.775328+00:00",
-  "cm-serta.pt": "2026-12-24T10:15:56.775328+00:00"
+  "contaspoupanca.pt": "2026-12-24T11:15:56.902721+00:00",
+  "centralpress.pt": "2026-12-24T11:15:56.902721+00:00",
+  "cm-serta.pt": "2026-12-24T11:15:56.902721+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3351,8 +3351,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T10:15:56.775328+00:00",
-  "Apoio fundo ambiental": "2026-12-24T10:15:56.775328+00:00"
+  "Sertã": "2026-12-24T11:15:56.902721+00:00",
+  "Apoio fundo ambiental": "2026-12-24T11:15:56.902721+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4015,7 +4015,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T10:15:56.775328+00:00",
+   "verificado": "2026-12-24T11:15:56.902721+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4240,6 +4240,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Cumeada reativa tradição com objetivo solidário",
+    "Última hora",
     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
     "Última hora",
     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
@@ -4256,13 +4258,18 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Cumeada reativa tradição com objetivo solidário",
+    "Sertã",
+    "Beira Baixa",
+    "24-12-2026",
+    "Última hora",
+    "Receitas do Cantar das Janeiras revertem a favor do Centro Social",
     "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre",
     "Sertã",
     "Cernache do Bonjardim",
     "Beira Baixa",
     "Política",
     "23-12-2026",
-    "Dia 29, a partir das 16 horas",
     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
     "Penamacor",
     "Região",
@@ -4316,10 +4323,6 @@
     "Penamacor",
     "Beira Baixa",
     "22-12-2026",
-    "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
-    "Vila de Rei",
-    "Região",
-    "22-12-2026",
     "1",
     "2",
     "3",
@@ -4333,21 +4336,30 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T10:15:56.775328+00:00",
+   "verificado": "2026-12-24T11:15:56.902721+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-24T07:15:53.755674+00:00",
+   "mudou": "2026-12-24T11:15:56.902721+00:00",
    "mudanca": {
     "mais": [
-     "quinta-feira, 24 dezembro 2026"
+     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
+     "Última hora",
+     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
+     "Sertã",
+     "Beira Baixa",
+     "Última hora",
+     "Receitas do Cantar das Janeiras revertem a favor do Centro Social"
     ],
     "menos": [
-     "quarta-feira, 23 dezembro 2026"
+     "Dia 29, a partir das 16 horas",
+     "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
+     "Vila de Rei",
+     "Região"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 7,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4917,7 +4929,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-24T10:15:56.775328+00:00",
+   "verificado": "2026-12-24T11:15:56.902721+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
