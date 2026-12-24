@@ -70,7 +70,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-24T08:16:17.208990+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -263,7 +263,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
-   "ultima": "2026-12-23T09:15:57.151529+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "radiocampomaior.com": {
    "nome": "Rádio Campo Maior",
@@ -481,7 +481,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Mais de 14 mil famílias já pediram o ‘vale eficiência’",
-   "ultima": "2026-12-23T09:15:57.151529+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "jornaleconomico.sapo.pt": {
    "nome": "Jornal Económico",
@@ -529,7 +529,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental: apoios para instalar um carregador",
-   "ultima": "2026-12-23T09:15:57.151529+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "portugal.gov.pt": {
    "nome": "XXV Governo Constitucional",
@@ -553,7 +553,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-24T08:16:17.208990+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -565,7 +565,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-24T08:16:17.208990+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -577,20 +577,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T08:16:17.208990+00:00"
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
+  },
+  "atlaspublico.com.br": {
+   "nome": "atlaspublico.com.br",
+   "site": "https://atlaspublico.com.br",
+   "ids": [
+    "f7a4ff1229484b25"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "COEMA do Amapá aprova novo manual do fundo ambiental FERMA e revoga norma de 2013",
+   "ultima": "2026-12-24T09:15:56.921873+00:00"
   }
  },
- "ultima_descoberta": "2026-12-23",
+ "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-19T14:45:53.520150+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-19T16:45:55.696590+00:00",
@@ -1481,49 +1484,18 @@
    "fonte": "Howl.link",
    "nota": 20.0,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T09:15:56.921873+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T09:15:56.501897+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T10:15:53.465942+00:00",
    "pesquisas": [
@@ -3333,12 +3305,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T09:15:56.921873+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T08:16:17.208990+00:00",
-  "centralpress.pt": "2026-12-24T08:16:17.208990+00:00",
-  "cm-serta.pt": "2026-12-24T08:16:17.208990+00:00"
+  "contaspoupanca.pt": "2026-12-24T09:15:56.921873+00:00",
+  "centralpress.pt": "2026-12-24T09:15:56.921873+00:00",
+  "cm-serta.pt": "2026-12-24T09:15:56.921873+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3347,8 +3361,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T08:16:17.208990+00:00",
-  "Apoio fundo ambiental": "2026-12-24T08:16:17.208990+00:00"
+  "Sertã": "2026-12-24T09:15:56.921873+00:00",
+  "Apoio fundo ambiental": "2026-12-24T09:15:56.921873+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4011,7 +4025,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T08:16:17.208990+00:00",
+   "verificado": "2026-12-24T09:15:56.921873+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4331,7 +4345,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T08:16:17.208990+00:00",
+   "verificado": "2026-12-24T09:15:56.921873+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4821,8 +4835,8 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
-    "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Mesmo ETF, mesmo ano: uns ganham 17%, outros perdem 4,5%. Saiba porquê",
+    "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
@@ -4847,8 +4861,8 @@
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
-    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
+    "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
     "Tem 60% ou mais de incapacidade? O Estado pode pagar parte dos juros do seu crédito à habitação e a prestação pode baixar quase 200 euros",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
@@ -4907,24 +4921,24 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
-    "Revista de imprensa de 17 de dezembro: Abono de família, juros do BCE e crédito à habitação",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-24T08:16:17.208990+00:00",
+   "verificado": "2026-12-24T09:15:56.921873+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T08:16:17.208990+00:00",
+   "mudou": "2026-12-24T09:15:56.921873+00:00",
    "mudanca": {
     "mais": [
-     "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
     ],
     "menos": [],
     "n_mais": 1,
