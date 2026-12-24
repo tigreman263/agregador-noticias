@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T22:15:56.087800+00:00"
+   "ultima": "2026-12-24T23:15:56.516137+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -1533,40 +1533,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T23:16:09.257971+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T00:16:11.679660+00:00",
    "pesquisas": [
@@ -3381,12 +3347,45 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T23:15:56.516137+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 750,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 750,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Médio Tejo",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-24T22:15:56.087800+00:00",
-  "centralpress.pt": "2026-12-24T22:15:56.087800+00:00",
-  "cm-serta.pt": "2026-12-24T22:15:56.087800+00:00"
+  "centralpress.pt": "2026-12-24T23:15:56.516137+00:00",
+  "cm-serta.pt": "2026-12-24T23:15:56.516137+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3395,8 +3394,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T22:15:56.087800+00:00",
-  "Apoio fundo ambiental": "2026-12-24T22:15:56.087800+00:00"
+  "Sertã": "2026-12-24T23:15:56.516137+00:00",
+  "Apoio fundo ambiental": "2026-12-24T23:15:56.516137+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
