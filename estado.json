@@ -18,7 +18,8 @@
   "68a07df3015b4834": "2026-12-22T12:15:55.383378+00:00",
   "3c4bcfca774b5f65": "2026-12-22T17:16:01.458252+00:00",
   "99b5ee98ff5d711e": "2026-12-23T14:15:58.715801+00:00",
-  "449b0044b9c121a9": "2026-12-24T13:15:55.640212+00:00"
+  "449b0044b9c121a9": "2026-12-24T13:15:55.640212+00:00",
+  "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00"
  },
  "resumo": [
   {
@@ -43,6 +44,29 @@
     "449b0044b9c121a9"
    ],
    "ts": "2026-12-24T13:15:55.640212+00:00"
+  },
+  {
+   "titulo": "REGIÃO: CIM Viseu Dão Lafões assina protocolo para reforçar recolha seletiva e reciclagem de resíduos orgânicos",
+   "link": "https://sapo.pt/artigo/regiao-cim-viseu-dao-lafoes-assina-protocolo-para-reforcar-recolha-seletiva-e-reciclagem-de-residuos-organicos-6b2d225d425707e5ab935108",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-24T13:31:18+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "4e91781462f77dac"
+   ],
+   "ts": "2026-12-24T14:15:52.354678+00:00"
   }
  ],
  "adiados": [],
@@ -69,7 +93,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "3dd133dba22282ca",
     "f13ca35730748cfa",
     "6df922739d84e757",
     "1ef7f25deb2d9948",
@@ -88,14 +111,15 @@
     "7d8ea148f8274df8",
     "6d62f3e87d230e6e",
     "3c4bcfca774b5f65",
-    "449b0044b9c121a9"
+    "449b0044b9c121a9",
+    "4e91781462f77dac"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-24T13:15:55.640212+00:00"
+   "ultima": "2026-12-24T14:15:52.354678+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -590,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T13:15:55.640212+00:00"
+   "ultima": "2026-12-24T14:15:52.354678+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -607,15 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-20T08:45:51.922844+00:00",
-   "titulo": "Fundo Ambiental vai financiar com 1,49 ME projetos de erradicação de espécies invasoras",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlllV3ZENHVORENEWjNXYU5JQlR3Q1N5cGE5XzZnMm16OTRCZTZjQ0I2b2x6WjB4YjlqcU93OGVMVGstTXBtTHQyYUwxd0JfYVVkYnlBZ21WMVVPLWlWbVVfMndpTU9qLWNCODZ2NVZ6UDduN2NKOTBOSG01RmgxV3gzV1NVTXNHVl8zUEFlazltcHlaRmlpUWk0UHY2VU5JeVhReHdvekM0VThxOUVIdFBJMnFHR3BEaXllUGR1YXZ1ZlF3NF9Ydg?oc=5",
-   "fonte": "RTP",
-   "nota": 30.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-20T08:45:51.922844+00:00",
@@ -1506,51 +1521,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T14:15:52.354678+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T14:16:31.105390+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T15:15:52.355053+00:00",
    "pesquisas": [
@@ -3360,12 +3342,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T14:15:52.354678+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 551,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T13:15:55.640212+00:00",
-  "centralpress.pt": "2026-12-24T13:15:55.640212+00:00",
-  "cm-serta.pt": "2026-12-24T13:15:55.640212+00:00"
+  "contaspoupanca.pt": "2026-12-24T14:15:52.354678+00:00",
+  "centralpress.pt": "2026-12-24T14:15:52.354678+00:00",
+  "cm-serta.pt": "2026-12-24T14:15:52.354678+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3374,8 +3398,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T13:15:55.640212+00:00",
-  "Apoio fundo ambiental": "2026-12-24T13:15:55.640212+00:00"
+  "Sertã": "2026-12-24T14:15:52.354678+00:00",
+  "Apoio fundo ambiental": "2026-12-24T14:15:52.354678+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4038,9 +4062,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T13:15:55.640212+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-24T14:15:52.354678+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-24T10:15:56.775328+00:00",
@@ -4347,7 +4371,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T13:15:55.640212+00:00",
+   "verificado": "2026-12-24T14:15:52.354678+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4850,8 +4874,8 @@
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
+    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Acaba a comissão de amortização do crédito à habitação com taxa variável: o que muda em 2027 e quanto pode poupar",
-    "Simulador de Orçamento Familiar",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
@@ -4860,6 +4884,7 @@
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
@@ -4914,6 +4939,7 @@
     "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
+    "Simulador de Orçamento Familiar",
     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
@@ -4933,23 +4959,22 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?"
    ],
-   "verificado": "2026-12-24T13:15:55.640212+00:00",
+   "verificado": "2026-12-24T14:15:52.354678+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T13:15:55.640212+00:00",
+   "mudou": "2026-12-24T14:15:52.354678+00:00",
    "mudanca": {
     "mais": [
-     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões"
+     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
+     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
