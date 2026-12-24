@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T18:15:56.002690+00:00"
+   "ultima": "2026-12-24T19:15:54.132004+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -631,15 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T10:45:53.658007+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T10:45:53.658007+00:00",
@@ -1530,53 +1521,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T19:15:54.132004+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T19:16:14.814105+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 731,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 831,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T20:16:06.388785+00:00",
    "pesquisas": [
@@ -3385,12 +3341,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T19:15:54.132004+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T18:15:56.002690+00:00",
-  "centralpress.pt": "2026-12-24T18:15:56.002690+00:00",
-  "cm-serta.pt": "2026-12-24T18:15:56.002690+00:00"
+  "contaspoupanca.pt": "2026-12-24T19:15:54.132004+00:00",
+  "centralpress.pt": "2026-12-24T19:15:54.132004+00:00",
+  "cm-serta.pt": "2026-12-24T19:15:54.132004+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3399,8 +3397,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T18:15:56.002690+00:00",
-  "Apoio fundo ambiental": "2026-12-24T18:15:56.002690+00:00"
+  "Sertã": "2026-12-24T19:15:54.132004+00:00",
+  "Apoio fundo ambiental": "2026-12-24T19:15:54.132004+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4063,18 +4061,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T18:15:56.002690+00:00",
+   "verificado": "2026-12-24T19:15:54.132004+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T18:15:56.002690+00:00",
+   "mudou": "2026-12-24T19:15:54.132004+00:00",
    "mudanca": {
     "mais": [
-     "Bolsas de Estudo do Município da Sertã com novas normas"
+     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+     "Conselho Municipal de Educação"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4108,7 +4107,6 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4123,7 +4121,6 @@
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4177,7 +4174,9 @@
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Neurotalks aborda a atenção em tempos de telas",
-    "Bolsas de Estudo do Município da Sertã com novas normas"
+    "Bolsas de Estudo do Município da Sertã com novas normas",
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+    "Conselho Municipal de Educação"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4371,7 +4370,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T18:15:56.002690+00:00",
+   "verificado": "2026-12-24T19:15:54.132004+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4972,7 +4971,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-24T18:15:56.002690+00:00",
+   "verificado": "2026-12-24T19:15:54.132004+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
