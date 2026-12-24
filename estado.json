@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-24T21:15:57.334920+00:00"
+   "ultima": "2026-12-24T22:15:56.087800+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -631,24 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T15:00:53.022007+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T17:00:52.710821+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T17:00:52.710821+00:00",
@@ -1530,51 +1512,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T22:15:56.087800+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-24T22:15:56.087800+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-22T22:15:26.245457+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 0,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-22T23:16:09.257971+00:00",
    "pesquisas": [
@@ -3383,12 +3341,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-24T22:15:56.087800+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 660,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 654,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T21:15:57.334920+00:00",
-  "centralpress.pt": "2026-12-24T21:15:57.334920+00:00",
-  "cm-serta.pt": "2026-12-24T21:15:57.334920+00:00"
+  "contaspoupanca.pt": "2026-12-24T22:15:56.087800+00:00",
+  "centralpress.pt": "2026-12-24T22:15:56.087800+00:00",
+  "cm-serta.pt": "2026-12-24T22:15:56.087800+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3397,8 +3395,8 @@
   "centralpress.pt": "2026-12-24T04:15:54.930291+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-24T21:15:57.334920+00:00",
-  "Apoio fundo ambiental": "2026-12-24T21:15:57.334920+00:00"
+  "Sertã": "2026-12-24T22:15:56.087800+00:00",
+  "Apoio fundo ambiental": "2026-12-24T22:15:56.087800+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4061,19 +4059,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T21:15:57.334920+00:00",
+   "verificado": "2026-12-24T22:15:56.087800+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T21:15:57.334920+00:00",
+   "mudou": "2026-12-24T22:15:56.087800+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº923 10-09-1953",
-     "Conselho Municipal de Educação"
+     "Resíduos Sólidos Urbanos",
+     "Untitled",
+     "A Comarca da Sertã nº931 20-10-1953"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4107,6 +4106,7 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4118,9 +4118,11 @@
     "A Comarca da Sertã nº920 20-08-1953",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
+    "Untitled",
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "EDITAL N.º 15 / 2026",
+    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4142,9 +4144,7 @@
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
     "A Comarca da Sertã nº926 25-09-1953",
-    "A Comarcada Sertã nº899 25-04-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
-    "A Comarca da Sertã nº923 10-09-1953",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Informação Geográfica Urbanismo",
@@ -4175,8 +4175,7 @@
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Neurotalks aborda a atenção em tempos de telas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-    "Conselho Municipal de Educação"
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4370,7 +4369,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T21:15:57.334920+00:00",
+   "verificado": "2026-12-24T22:15:56.087800+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4811,7 +4810,7 @@
     "Autarquia",
     "Informações"
    ],
-   "verificado": "2026-12-23T22:15:53.971035+00:00",
+   "verificado": "2026-12-24T22:15:56.087800+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4870,12 +4869,12 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
-    "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
@@ -4922,6 +4921,7 @@
     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
+    "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
@@ -4968,24 +4968,21 @@
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-24T21:15:57.334920+00:00",
+   "verificado": "2026-12-24T22:15:56.087800+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T21:15:57.334920+00:00",
+   "mudou": "2026-12-24T22:15:56.087800+00:00",
    "mudanca": {
     "mais": [
-     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
-     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)"
+     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
