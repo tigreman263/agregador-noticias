@@ -598,15 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-21T17:15:55.922734+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-21T18:16:10.337002+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1495,49 +1486,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T22:15:55.955793+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T22:15:53.971035+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T23:15:56.789766+00:00",
    "pesquisas": [
@@ -3391,12 +3351,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T22:15:55.955793+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 926,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 926,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T21:16:25.679739+00:00",
-  "centralpress.pt": "2026-12-25T21:16:25.679739+00:00",
-  "cm-serta.pt": "2026-12-25T21:16:25.679739+00:00"
+  "contaspoupanca.pt": "2026-12-25T22:15:55.955793+00:00",
+  "centralpress.pt": "2026-12-25T22:15:55.955793+00:00",
+  "cm-serta.pt": "2026-12-25T22:15:55.955793+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3405,8 +3408,8 @@
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T21:16:25.679739+00:00",
-  "Apoio fundo ambiental": "2026-12-25T21:16:25.679739+00:00"
+  "Sertã": "2026-12-25T22:15:55.955793+00:00",
+  "Apoio fundo ambiental": "2026-12-25T22:15:55.955793+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4069,24 +4072,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T21:16:25.679739+00:00",
+   "verificado": "2026-12-25T22:15:55.955793+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-25T18:15:55.694632+00:00",
+   "mudou": "2026-12-25T22:15:55.955793+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº924 15-09-1953",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "Mapa de Pessoal",
-     "Modalidades Ginásio Municipal"
+     "Concerto Natais do Mundo-Música",
+     "Resíduos Sólidos Urbanos",
+     "Untitled"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
+    "Concerto Natais do Mundo-Música",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4098,7 +4101,6 @@
     "Login",
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
-    "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Untitled",
     "Águas Residuais",
@@ -4118,11 +4120,13 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "A Comarca da Sertã nº913 05-07-1953",
@@ -4132,12 +4136,10 @@
     "Untitled",
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "A Comarca da Sertã nº909 15-06-1953",
     "EDITAL N.º 79 / 2026",
     "A Comarca da Sertã nº922 05-09-1953",
-    "A Comarca da Sertã nº924 15-09-1953",
     "Untitled",
     "Regulamentos",
     "BUPi",
@@ -4383,7 +4385,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T21:16:25.679739+00:00",
+   "verificado": "2026-12-25T22:15:55.955793+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4807,7 +4809,7 @@
     "Autarquia",
     "Informações"
    ],
-   "verificado": "2026-12-24T22:15:56.087800+00:00",
+   "verificado": "2026-12-25T22:15:55.955793+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4875,8 +4877,8 @@
     "ÚLTIMA HORA | App da CGD e homebanking já estão a funcionar novamente",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
-    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
+    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
@@ -4967,7 +4969,7 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-25T21:16:25.679739+00:00",
+   "verificado": "2026-12-25T22:15:55.955793+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
