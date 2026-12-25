@@ -598,24 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-21T10:16:13.242188+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-21T10:16:13.242188+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-21T11:16:12.881374+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1495,51 +1477,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T12:16:14.128764+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T12:16:14.128764+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T12:15:53.088727+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T13:16:08.741111+00:00",
    "pesquisas": [
@@ -3366,12 +3324,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T12:16:14.128764+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 826,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 926,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T11:15:55.952929+00:00",
-  "centralpress.pt": "2026-12-25T11:15:55.952929+00:00",
-  "cm-serta.pt": "2026-12-25T11:15:55.952929+00:00"
+  "contaspoupanca.pt": "2026-12-25T12:16:14.128764+00:00",
+  "centralpress.pt": "2026-12-25T12:16:14.128764+00:00",
+  "cm-serta.pt": "2026-12-25T12:16:14.128764+00:00"
  },
  "lentos": {
   "mediotejo.net": 1
@@ -3382,8 +3385,8 @@
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T11:15:55.952929+00:00",
-  "Apoio fundo ambiental": "2026-12-25T11:15:55.952929+00:00"
+  "Sertã": "2026-12-25T12:16:14.128764+00:00",
+  "Apoio fundo ambiental": "2026-12-25T12:16:14.128764+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4046,24 +4049,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T11:15:55.952929+00:00",
+   "verificado": "2026-12-25T12:16:14.128764+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-25T10:15:54.482280+00:00",
+   "mudou": "2026-12-25T12:16:14.128764+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº913 05-07-1953",
-     "Untitled",
-     "Bolsas de Estudo do Município da Sertã com novas normas"
+     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+     "Conselho Municipal de Educação",
+     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
+     "Mapa de Pessoal"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 4,
     "n_menos": 0
    },
    "linhas_google": [
-    "Concerto Natais do Mundo-Música",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4095,8 +4098,6 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "A Comarca da Sertã nº940 05-12-1953",
-    "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
@@ -4111,7 +4112,6 @@
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4162,7 +4162,11 @@
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Neurotalks aborda a atenção em tempos de telas",
-    "Bolsas de Estudo do Município da Sertã com novas normas"
+    "Bolsas de Estudo do Município da Sertã com novas normas",
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+    "Conselho Municipal de Educação",
+    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
+    "Mapa de Pessoal"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4276,6 +4280,8 @@
     "Última hora",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
     "Última hora",
+    "SERTÃ: Última Assembleia Municipal do ano",
+    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
@@ -4302,6 +4308,7 @@
     "Beira Baixa",
     "Política",
     "23-12-2026",
+    "Última hora",
     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
     "Penamacor",
     "Região",
@@ -4356,21 +4363,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T11:15:55.952929+00:00",
+   "verificado": "2026-12-25T12:16:14.128764+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-25T10:15:54.482280+00:00",
+   "mudou": "2026-12-25T12:16:14.128764+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Última Assembleia Municipal do ano"
+     "SERTÃ: Última Assembleia Municipal do ano",
+     "Última hora",
+     "Última hora"
     ],
-    "menos": [
-     "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre"
-    ],
-    "n_mais": 1,
-    "n_menos": 1
+    "menos": [],
+    "n_mais": 3,
+    "n_menos": 0
    },
    "via": "site",
    "erro_site": "",
@@ -4846,8 +4853,8 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
-    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
+    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
@@ -4940,7 +4947,7 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-25T11:15:55.952929+00:00",
+   "verificado": "2026-12-25T12:16:14.128764+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
