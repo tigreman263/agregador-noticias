@@ -598,15 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-21T13:16:03.370100+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-21T14:16:01.287338+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1495,49 +1486,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T14:15:53.027087+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T14:15:58.715801+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T15:15:55.633326+00:00",
    "pesquisas": [
@@ -3368,24 +3328,64 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T14:15:53.027087+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 656,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T13:16:14.066140+00:00",
-  "centralpress.pt": "2026-12-25T13:16:14.066140+00:00",
-  "cm-serta.pt": "2026-12-25T13:16:14.066140+00:00"
+  "contaspoupanca.pt": "2026-12-25T14:15:53.027087+00:00",
+  "centralpress.pt": "2026-12-25T14:15:53.027087+00:00",
+  "cm-serta.pt": "2026-12-25T14:15:53.027087+00:00"
  },
- "lentos": {
-  "mediotejo.net": 1
- },
+ "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-24T15:15:57.589874+00:00",
   "contaspoupanca.pt": "2026-12-24T15:15:57.589874+00:00",
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T13:16:14.066140+00:00",
-  "Apoio fundo ambiental": "2026-12-25T13:16:14.066140+00:00"
+  "Sertã": "2026-12-25T14:15:53.027087+00:00",
+  "Apoio fundo ambiental": "2026-12-25T14:15:53.027087+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4048,25 +4048,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T13:16:14.066140+00:00",
+   "verificado": "2026-12-25T14:15:53.027087+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-25T13:16:14.066140+00:00",
+   "mudou": "2026-12-25T14:15:53.027087+00:00",
    "mudanca": {
     "mais": [
-     "Concerto Natais do Mundo-Música",
-     "A Comarca da Sertã nº940 05-12-1953",
-     "A Comarca da Sertã nº938 25-11-1953",
-     "A Comarca da Sertã nº931 20-10-1953"
+     "Resíduos Sólidos Urbanos",
+     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
     ],
     "menos": [],
-    "n_mais": 4,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
-    "Concerto Natais do Mundo-Música",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4098,8 +4095,8 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
-    "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
@@ -4165,7 +4162,8 @@
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Neurotalks aborda a atenção em tempos de telas",
-    "Bolsas de Estudo do Município da Sertã com novas normas"
+    "Bolsas de Estudo do Município da Sertã com novas normas",
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4362,7 +4360,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T13:16:14.066140+00:00",
+   "verificado": "2026-12-25T14:15:53.027087+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4855,8 +4853,8 @@
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
-    "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
+    "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4946,7 +4944,7 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-25T13:16:14.066140+00:00",
+   "verificado": "2026-12-25T14:15:53.027087+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
