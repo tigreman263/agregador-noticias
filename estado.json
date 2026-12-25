@@ -599,15 +599,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-21T16:15:58.950057+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-21T16:15:58.950057+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
    "fonte": "radiocondestavel.pt",
@@ -1495,49 +1486,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T16:16:06.874137+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T16:15:57.458335+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T17:15:56.640367+00:00",
    "pesquisas": [
@@ -3371,22 +3331,67 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T16:16:06.874137+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 826,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 926,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T15:15:54.903729+00:00",
-  "centralpress.pt": "2026-12-25T15:15:54.903729+00:00",
-  "cm-serta.pt": "2026-12-25T15:15:54.903729+00:00"
+  "contaspoupanca.pt": "2026-12-25T16:16:06.874137+00:00",
+  "centralpress.pt": "2026-12-25T16:16:06.874137+00:00",
+  "cm-serta.pt": "2026-12-25T16:16:06.874137+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-24T15:15:57.589874+00:00",
-  "contaspoupanca.pt": "2026-12-24T15:15:57.589874+00:00",
+  "cm-serta.pt": "2026-12-25T16:16:06.682536+00:00",
+  "contaspoupanca.pt": "2026-12-25T16:16:06.682536+00:00",
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T15:15:54.903729+00:00",
-  "Apoio fundo ambiental": "2026-12-25T15:15:54.903729+00:00"
+  "Sertã": "2026-12-25T16:16:06.874137+00:00",
+  "Apoio fundo ambiental": "2026-12-25T16:16:06.874137+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4049,16 +4054,16 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T15:15:54.903729+00:00",
+   "verificado": "2026-12-25T16:16:06.874137+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-25T15:15:54.903729+00:00",
+   "mudou": "2026-12-25T16:16:06.874137+00:00",
    "mudanca": {
     "mais": [
-     "Conselho Municipal de Educação",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES"
+     "A Comarca da Sertã nº940 05-12-1953",
+     "A Comarca da Sertã nº931 20-10-1953"
     ],
     "menos": [],
     "n_mais": 2,
@@ -4097,6 +4102,7 @@
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
     "Resíduos Sólidos Urbanos",
+    "A Comarca da Sertã nº940 05-12-1953",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
@@ -4111,6 +4117,7 @@
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
+    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "A Comarca da Sertã nº902 10-05-1953",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4162,9 +4169,7 @@
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Neurotalks aborda a atenção em tempos de telas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-    "Conselho Municipal de Educação",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES"
+    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4361,7 +4366,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T15:15:54.903729+00:00",
+   "verificado": "2026-12-25T16:16:06.874137+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4945,7 +4950,7 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-25T15:15:54.903729+00:00",
+   "verificado": "2026-12-25T16:16:06.874137+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
