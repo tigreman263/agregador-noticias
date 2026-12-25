@@ -598,15 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-21T09:15:56.773607+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-21T10:16:13.242188+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1495,50 +1486,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T11:15:55.952929+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T11:15:56.538666+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T12:15:53.088727+00:00",
    "pesquisas": [
@@ -3363,12 +3322,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T11:15:55.952929+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 546,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 746,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T10:15:54.482280+00:00",
-  "centralpress.pt": "2026-12-25T10:15:54.482280+00:00",
-  "cm-serta.pt": "2026-12-25T10:15:54.482280+00:00"
+  "contaspoupanca.pt": "2026-12-25T11:15:55.952929+00:00",
+  "centralpress.pt": "2026-12-25T11:15:55.952929+00:00",
+  "cm-serta.pt": "2026-12-25T11:15:55.952929+00:00"
  },
  "lentos": {
   "mediotejo.net": 1
@@ -3379,8 +3382,8 @@
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T10:15:54.482280+00:00",
-  "Apoio fundo ambiental": "2026-12-25T10:15:54.482280+00:00"
+  "Sertã": "2026-12-25T11:15:55.952929+00:00",
+  "Apoio fundo ambiental": "2026-12-25T11:15:55.952929+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4043,7 +4046,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T10:15:54.482280+00:00",
+   "verificado": "2026-12-25T11:15:55.952929+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4353,7 +4356,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T10:15:54.482280+00:00",
+   "verificado": "2026-12-25T11:15:55.952929+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4842,14 +4845,13 @@
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
-    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
+    "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
-    "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
@@ -4935,18 +4937,19 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
+    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-25T10:15:54.482280+00:00",
+   "verificado": "2026-12-25T11:15:55.952929+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-25T10:15:54.482280+00:00",
+   "mudou": "2026-12-25T11:15:55.952929+00:00",
    "mudanca": {
     "mais": [
-     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)"
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
     ],
     "menos": [],
     "n_mais": 1,
