@@ -598,33 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-21T07:16:09.583604+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-21T08:16:10.075493+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-21T08:16:10.075493+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-21T09:15:56.773607+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1495,49 +1468,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T10:15:54.482280+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T10:15:54.482280+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T10:15:54.482280+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T10:16:03.590486+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T11:15:56.538666+00:00",
    "pesquisas": [
@@ -3359,12 +3319,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T10:15:54.482280+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 750,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 550,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-25T09:15:59.248167+00:00",
-  "centralpress.pt": "2026-12-25T09:15:59.248167+00:00",
-  "cm-serta.pt": "2026-12-25T09:15:59.248167+00:00"
+  "contaspoupanca.pt": "2026-12-25T10:15:54.482280+00:00",
+  "centralpress.pt": "2026-12-25T10:15:54.482280+00:00",
+  "cm-serta.pt": "2026-12-25T10:15:54.482280+00:00"
  },
  "lentos": {
   "mediotejo.net": 1
@@ -3375,8 +3379,8 @@
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T09:15:59.248167+00:00",
-  "Apoio fundo ambiental": "2026-12-25T09:15:59.248167+00:00"
+  "Sertã": "2026-12-25T10:15:54.482280+00:00",
+  "Apoio fundo ambiental": "2026-12-25T10:15:54.482280+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4039,17 +4043,17 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-25T09:15:59.248167+00:00",
+   "verificado": "2026-12-25T10:15:54.482280+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-25T07:13:53.921574+00:00",
+   "mudou": "2026-12-25T10:15:54.482280+00:00",
    "mudanca": {
     "mais": [
-     "Biblioteca Municipal Padre Manuel Antunes",
-     "Equipamentos Desportivos",
-     "A Comarca da Sertã nº911 25-06-1953"
+     "A Comarca da Sertã nº913 05-07-1953",
+     "Untitled",
+     "Bolsas de Estudo do Município da Sertã com novas normas"
     ],
     "menos": [],
     "n_mais": 3,
@@ -4088,7 +4092,6 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
     "A Comarca da Sertã nº940 05-12-1953",
     "A Comarca da Sertã nº938 25-11-1953",
     "Contactos",
@@ -4097,13 +4100,13 @@
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
-    "A Comarca da Sertã nº920 20-08-1953",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
+    "A Comarca da Sertã nº913 05-07-1953",
     "Untitled",
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
-    "A Comarca da Sertã nº911 25-06-1953",
+    "Untitled",
     "EDITAL N.º 15 / 2026",
     "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
@@ -4155,7 +4158,8 @@
     "Eventos Literários",
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Neurotalks aborda a atenção em tempos de telas"
+    "Neurotalks aborda a atenção em tempos de telas",
+    "Bolsas de Estudo do Município da Sertã com novas normas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4289,7 +4293,7 @@
     "Beira Baixa",
     "24-12-2026",
     "Última hora",
-    "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre",
+    "SERTÃ: Última Assembleia Municipal do ano",
     "Sertã",
     "Cernache do Bonjardim",
     "Beira Baixa",
@@ -4349,18 +4353,18 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-25T09:15:59.248167+00:00",
+   "verificado": "2026-12-25T10:15:54.482280+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-25T07:13:53.921574+00:00",
+   "mudou": "2026-12-25T10:15:54.482280+00:00",
    "mudanca": {
     "mais": [
-     "sexta-feira, 25 dezembro 2026"
+     "SERTÃ: Última Assembleia Municipal do ano"
     ],
     "menos": [
-     "quinta-feira, 24 dezembro 2026"
+     "SERTÃ: Última Assembleia Municipal do Ano no Salão Nobre"
     ],
     "n_mais": 1,
     "n_menos": 1
@@ -4846,6 +4850,7 @@
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
+    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4930,19 +4935,18 @@
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-25T09:15:59.248167+00:00",
+   "verificado": "2026-12-25T10:15:54.482280+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-25T09:15:59.248167+00:00",
+   "mudou": "2026-12-25T10:15:54.482280+00:00",
    "mudanca": {
     "mais": [
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)"
     ],
     "menos": [],
     "n_mais": 1,
