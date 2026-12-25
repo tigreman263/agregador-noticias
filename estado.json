@@ -614,7 +614,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Ficou à espera do Vale Eficiência? Tem até 25 de janeiro para não perder o apoio · Tugadaily",
-   "ultima": "2026-12-25T04:16:09.655272+00:00"
+   "ultima": "2026-12-25T07:13:53.921574+00:00"
   },
   "atlaspublico.com.br": {
    "nome": "atlaspublico.com.br",
@@ -631,33 +631,6 @@
  },
  "ultima_descoberta": "2026-12-24",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T17:00:52.710821+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T18:01:20.551976+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-20T20:00:56.473579+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-20T22:01:01.241663+00:00",
@@ -1530,49 +1503,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T07:13:53.921574+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T07:13:53.921574+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-25T07:13:53.921574+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-23T07:15:55.770261+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 652,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 652,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-23T08:16:09.672755+00:00",
    "pesquisas": [
@@ -3389,12 +3349,53 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-25T07:13:53.921574+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 750,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 750,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-24T22:15:56.087800+00:00",
-  "centralpress.pt": "2026-12-25T06:15:51.037596+00:00",
-  "cm-serta.pt": "2026-12-25T06:15:51.037596+00:00"
+  "contaspoupanca.pt": "2026-12-25T07:13:53.921574+00:00",
+  "centralpress.pt": "2026-12-25T07:13:53.921574+00:00",
+  "cm-serta.pt": "2026-12-25T07:13:53.921574+00:00"
  },
  "lentos": {
   "mediotejo.net": 1
@@ -3405,8 +3406,8 @@
   "centralpress.pt": "2026-12-25T04:16:09.399039+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-25T06:15:51.037596+00:00",
-  "Apoio fundo ambiental": "2026-12-25T06:15:51.037596+00:00"
+  "Sertã": "2026-12-25T07:13:53.921574+00:00",
+  "Apoio fundo ambiental": "2026-12-25T07:13:53.921574+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4069,17 +4070,17 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-24T22:15:56.087800+00:00",
+   "verificado": "2026-12-25T07:13:53.921574+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-24T22:15:56.087800+00:00",
+   "mudou": "2026-12-25T07:13:53.921574+00:00",
    "mudanca": {
     "mais": [
-     "Resíduos Sólidos Urbanos",
-     "Untitled",
-     "A Comarca da Sertã nº931 20-10-1953"
+     "Biblioteca Municipal Padre Manuel Antunes",
+     "Equipamentos Desportivos",
+     "A Comarca da Sertã nº911 25-06-1953"
     ],
     "menos": [],
     "n_mais": 3,
@@ -4087,7 +4088,6 @@
    },
    "linhas_google": [
     "Concerto Natais do Mundo-Música",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
@@ -4101,6 +4101,7 @@
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
+    "Untitled",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
@@ -4108,6 +4109,8 @@
     "Percursos Pedestres",
     "Procedimentos Concursais",
     "Quintais nas Praças do Pinhal-Festas e Feiras",
+    "Biblioteca Municipal Padre Manuel Antunes",
+    "Equipamentos Desportivos",
     "Bolsas de Estudo",
     "Casa de Espetáculos e Cultura da Sertã",
     "Junta de Freguesia de Pedrógão Pequeno",
@@ -4131,6 +4134,7 @@
     "Untitled",
     "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
+    "A Comarca da Sertã nº911 25-06-1953",
     "EDITAL N.º 15 / 2026",
     "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
@@ -4143,7 +4147,6 @@
     "Untitled",
     "Regulamentos",
     "BUPi",
-    "A Comarca da Sertã nº901 05-05-1953",
     "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
     "Untitled",
@@ -4183,16 +4186,14 @@
     "Eventos Literários",
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
-    "Neurotalks aborda a atenção em tempos de telas",
-    "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ"
+    "Neurotalks aborda a atenção em tempos de telas"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "quinta-feira, 24 dezembro 2026",
+    "sexta-feira, 25 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4379,38 +4380,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-24T22:15:56.087800+00:00",
+   "verificado": "2026-12-25T07:13:53.921574+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-24T17:15:53.563502+00:00",
+   "mudou": "2026-12-25T07:13:53.921574+00:00",
    "mudanca": {
     "mais": [
-     "IIS Windows Server",
-     "SERTÃ: Várioshttps://www.radiocondestavel.pt/umbraco/#tab229 locais com condicionamentos no trânsito e estacionamento",
-     "CERNACHE DO BONJARDIM: Vitória de Sernache já está a preparar a próxima época",
-     "SERTÃ: Várias estradas estão cortadas ao trânsito",
-     "REGIÃO/Futebol: Taça de Portugal - Resultados",
-     "VILA DE REI: Danos provocados pelo mau tempo estão a ser avaliados (🎤 Áudio)",
-     "REGIÃO/Autárquicas: Condestável realiza debates em direto",
-     "VILA VELHA DE RÓDÃO: Investimento empresarial ajuda a fixar população e a atrair novos residentes",
-     "PEDRÓGÃO GRANDE: “DevesaLand 2026” celebra a quadra festiva no concelho",
-     "OLEIROS/Mosteiro: Furtos de cabos de fibra repetem-se na freguesia",
-     "SERTÃ: Produtos da Terra com edição especial de Natal",
-     "VILA DE REI: Trabalhos de Natal das crianças decoram Paços do Concelho",
-     "MAÇÃO: Exposição retrata estudo das crianças sobre um “herói da ciência” (🎤 Áudio)",
-     "SEGURANÇA RODOVIÁRIA: GNR arranca amanhã com operação de Natal e Ano Novo",
-     "MAÇÃO: Mandato com foco na criação de riqueza e no desenvolvimento do concelho",
-     "SERTÃ/Castelo: Uma viagem por três décadas de proximidade, obra e dedicação à terra",
-     "CASTANHEIRA DE PERA: “Os Reis” sobe ao palco no Auditório Municipal",
-     "CASTANHEIRA DE PERA: Rogério Cardoso Pires e Sara Vidal em concerto",
-     "CASTELO BRANCO: Cooperação transfronteiriça reforçada no ‘Encontro TRIURBIR - Vinhos de Altitude’",
-     "SERTÃ: Grupo Coral do Sertanense apresenta concerto de Natal"
+     "sexta-feira, 25 dezembro 2026"
     ],
-    "menos": [],
-    "n_mais": 91,
-    "n_menos": 0
+    "menos": [
+     "quinta-feira, 24 dezembro 2026"
+    ],
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4882,17 +4866,16 @@
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
-    "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
+    "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
-    "Diário de dois carros elétricos: Qual é o melhor tarifário de eletricidade para quem tem carro elétrico? Fiz as primeiras contas",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
-    "Comprei o meu primeiro carro elétrico. Será que fiz um bom negócio?",
+    "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
     "Já é oficial: salário mínimo sobe para 970 euros em 2027 - saiba quanto vai receber líquido",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4978,21 +4961,23 @@
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
+    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2026-12-24T22:15:56.087800+00:00",
+   "verificado": "2026-12-25T07:13:53.921574+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-24T22:15:56.087800+00:00",
+   "mudou": "2026-12-25T07:13:53.921574+00:00",
    "mudanca": {
     "mais": [
-     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?"
+     "Multas em papel vão acabar: saiba como evitar pagar mais 52,50 euros se for multado",
+     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
