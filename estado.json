@@ -599,15 +599,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-22T07:15:53.212624+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T07:15:53.212624+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1495,51 +1486,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T11:15:55.235153+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T11:15:56.902721+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T12:16:11.002481+00:00",
    "pesquisas": [
@@ -3397,12 +3355,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T11:15:55.235153+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 641,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T10:15:56.693054+00:00",
-  "centralpress.pt": "2026-12-26T10:15:56.693054+00:00",
-  "cm-serta.pt": "2026-12-26T10:15:56.693054+00:00"
+  "contaspoupanca.pt": "2026-12-26T11:15:55.235153+00:00",
+  "centralpress.pt": "2026-12-26T11:15:55.235153+00:00",
+  "cm-serta.pt": "2026-12-26T11:15:55.235153+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3411,8 +3412,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T10:15:56.693054+00:00",
-  "Apoio fundo ambiental": "2026-12-26T10:15:56.693054+00:00"
+  "Sertã": "2026-12-26T11:15:55.235153+00:00",
+  "Apoio fundo ambiental": "2026-12-26T11:15:55.235153+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4075,7 +4076,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T10:15:56.693054+00:00",
+   "verificado": "2026-12-26T11:15:55.235153+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4318,11 +4319,24 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "GNR: Operação “Natal e Ano Novo” regista 11 mortos em oito dias",
+    "Beira Baixa",
+    "Médio Tejo",
+    "Nacional",
+    "26-12-2026",
+    "E mais de 1.800 acidentes",
+    "CASTELO BRANCO: Quinta do Chinco entrega cabazes de Natal a duas instituições",
+    "Castelo Branco",
+    "Beira Baixa",
+    "26-12-2026",
+    "PENAMACOR: Maior Madeiro de Portugal voltou a arder na noite de 23 para 24 de dezembro",
+    "Penamacor",
+    "Beira Baixa",
+    "26-12-2026",
     "SERTÃ: Luz da Paz de Belém chegou aos Paços do Concelho",
     "Sertã",
     "Beira Baixa",
     "24-12-2026",
-    "Entrega aconteceu na eucaristia do passado sábado, 19 de dezembro",
     "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
     "Sertã",
     "Beira Baixa",
@@ -4368,20 +4382,6 @@
     "Beira Baixa",
     "Política",
     "23-12-2026",
-    "SERTÃ: FlixBus reforça mobilidade com nova ligação",
-    "Sertã",
-    "Beira Baixa",
-    "23-12-2026",
-    "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
-    "Médio Tejo",
-    "Beira Baixa",
-    "Região",
-    "Política",
-    "23-12-2026",
-    "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios públicos",
-    "Sertã",
-    "Beira Baixa",
-    "23-12-2026",
     "1",
     "2",
     "3",
@@ -4395,21 +4395,34 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T10:15:56.693054+00:00",
+   "verificado": "2026-12-26T11:15:55.235153+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-26T10:15:56.693054+00:00",
+   "mudou": "2026-12-26T11:15:55.235153+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios públicos"
+     "GNR: Operação “Natal e Ano Novo” regista 11 mortos em oito dias",
+     "Nacional",
+     "E mais de 1.800 acidentes",
+     "CASTELO BRANCO: Quinta do Chinco entrega cabazes de Natal a duas instituições",
+     "Castelo Branco",
+     "PENAMACOR: Maior Madeiro de Portugal voltou a arder na noite de 23 para 24 de dezembro",
+     "Penamacor"
     ],
     "menos": [
-     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios em espaço público"
+     "Entrega aconteceu na eucaristia do passado sábado, 19 de dezembro",
+     "SERTÃ: FlixBus reforça mobilidade com nova ligação",
+     "Sertã",
+     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
+     "Região",
+     "Política",
+     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios públicos",
+     "Sertã"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 7,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4911,9 +4924,9 @@
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
+    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
@@ -4979,7 +4992,7 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T10:15:56.693054+00:00",
+   "verificado": "2026-12-26T11:15:55.235153+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
