@@ -624,24 +624,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-22T12:15:55.383378+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T13:16:09.957415+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-22T13:16:09.957415+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1521,51 +1503,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T16:15:56.470328+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T16:15:56.470328+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T16:16:11.833304+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 835,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 835,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T17:15:53.563502+00:00",
    "pesquisas": [
@@ -3424,12 +3382,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T16:15:56.470328+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T15:15:55.845890+00:00",
-  "centralpress.pt": "2026-12-26T15:15:55.845890+00:00",
-  "cm-serta.pt": "2026-12-26T15:15:55.845890+00:00"
+  "contaspoupanca.pt": "2026-12-26T16:15:56.470328+00:00",
+  "centralpress.pt": "2026-12-26T16:15:56.470328+00:00",
+  "cm-serta.pt": "2026-12-26T16:15:56.470328+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3438,8 +3437,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T15:15:55.845890+00:00",
-  "Apoio fundo ambiental": "2026-12-26T15:15:55.845890+00:00"
+  "Sertã": "2026-12-26T16:15:56.470328+00:00",
+  "Apoio fundo ambiental": "2026-12-26T16:15:56.470328+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4102,121 +4101,130 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T15:15:55.845890+00:00",
+   "verificado": "2026-12-26T16:15:56.470328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T14:15:56.491844+00:00",
+   "mudou": "2026-12-26T16:15:56.470328+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº931 20-10-1953",
-     "A Comarca da Sertã nº939 30-11-1953",
-     "Assembleia Municipal Jovem"
+     "A Comarca da Sertã nº926 25-09-1953",
+     "Visita guiada à Vila de Pedrógão Pequeno",
+     "União de Freguesias de Cumeada e Marmeleiro",
+     "Festas e Feiras",
+     "Junta de Freguesia do Troviscal",
+     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
+     "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
+     "Vespas",
+     "Impostos e Taxas Municipais",
+     "Freguesias",
+     "Outros Eventos",
+     "Notícias"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 12,
     "n_menos": 0
    },
    "linhas_google": [
     "Untitled",
+    "A Comarca da Sertã nº913 05-07-1953",
+    "A Comarca da Sertã nº931 20-10-1953",
     "Untitled",
+    "A Comarca da Sertã nº926 25-09-1953",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
+    "Untitled",
+    "Requerimentos",
+    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "Câmara Municipal da Sertã — Início",
+    "Revisão do PDM da Sertã mais perto da conclusão",
+    "Espaços Museológicos",
     "Serviços Online",
     "Abastecimento de água",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
+    "Untitled",
     "Login",
+    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Eventos Futuros",
-    "Untitled",
     "Águas Residuais",
+    "Neurotalks aborda a atenção em tempos de telas",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+    "Câmara Municipal",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Mercados e Feiras",
     "Percursos Pedestres",
+    "Estrutura Orgânica",
     "Procedimentos Concursais",
     "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Biblioteca Municipal Padre Manuel Antunes",
     "Equipamentos Desportivos",
+    "Planos",
     "Bolsas de Estudo",
+    "Untitled",
     "Casa de Espetáculos e Cultura da Sertã",
     "Junta de Freguesia de Pedrógão Pequeno",
     "Turismo",
     "Contactos da Câmara Municipal",
-    "Câmara Municipal",
-    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
-    "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
-    "Contactos",
-    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-    "Untitled",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Revisão do PDM da Sertã mais perto da conclusão",
-    "Espaços Museológicos",
-    "A Comarca da Sertã nº913 05-07-1953",
-    "Untitled",
-    "Untitled",
-    "Untitled",
-    "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
-    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-    "EDITAL N.º 79 / 2026",
-    "Untitled",
-    "Regulamentos",
-    "BUPi",
-    "Neurotalks aborda a atenção em tempos de telas",
-    "A Comarca da Sertã nº906 30-05-1953",
-    "Câmara Municipal",
-    "Untitled",
-    "Estrutura Orgânica",
-    "Untitled",
-    "A Comarca da Sertã nº939 30-11-1953",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-    "Planos",
-    "A Comarca da Sertã nº930 15-10-1953",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
+    "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
+    "Programa Férias Ativas abre candidaturas para monitores",
     "Editais / Avisos",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
+    "Contactos",
     "Sugestões e Reclamações",
+    "Visita guiada à Vila de Pedrógão Pequeno",
+    "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Projetos Cofinanciados",
-    "Requerimentos",
+    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
     "Untitled",
+    "União de Freguesias de Cumeada e Marmeleiro",
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
-    "Mandato 2025/2029 EDITAL N.º134/2025",
     "Untitled",
     "Contratação Pública",
+    "Untitled",
     "Contactos Úteis",
+    "Festas e Feiras",
     "Mandato 2025/2029 EDITAL N.º32/2026",
+    "EDITAL N.º 15 / 2026",
     "Espaços de Cowork e Incubação",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
+    "Junta de Freguesia do Troviscal",
     "BiblioAndante",
-    "RESERVA DO PAVILHÃO DESPORTIVO",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
+    "EDITAL N.º 79 / 2026",
     "Ficha técnica",
+    "Untitled",
+    "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
+    "Regulamentos",
     "Calendário de Reuniões",
+    "BUPi",
     "Eventos Literários",
     "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+    "Untitled",
+    "Vespas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
+    "Impostos e Taxas Municipais",
     "Conselho Municipal de Educação",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
+    "Untitled",
+    "Untitled",
+    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Mapa de Pessoal",
     "Modalidades Ginásio Municipal",
-    "EDITAL N.º 81/2026",
     "História e Caracterização",
-    "Untitled",
+    "Freguesias",
+    "Outros Eventos",
     "Tarifas",
+    "Mandato 2025/2029 EDITAL N.º156/2025",
+    "Notícias",
+    "CADERNO DE ENCARGOS",
     "Ficha técnica",
     "Assembleia Municipal Jovem"
    ],
@@ -4412,7 +4420,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T15:15:55.845890+00:00",
+   "verificado": "2026-12-26T16:15:56.470328+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4979,6 +4987,7 @@
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "Simulador de Orçamento Familiar",
+    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
@@ -4999,19 +5008,18 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T15:15:55.845890+00:00",
+   "verificado": "2026-12-26T16:15:56.470328+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-26T15:15:55.845890+00:00",
+   "mudou": "2026-12-26T16:15:56.470328+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
     ],
     "menos": [],
     "n_mais": 1,
