@@ -124,7 +124,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-26T13:15:51.660260+00:00"
+   "ultima": "2026-12-26T14:15:56.491844+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -622,15 +622,6 @@
  },
  "ultima_descoberta": "2026-12-26",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T10:15:53.465942+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-22T11:16:17.568690+00:00",
@@ -1521,51 +1512,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T14:15:56.491844+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T14:15:52.354678+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T15:15:57.813824+00:00",
    "pesquisas": [
@@ -3424,12 +3382,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T14:15:56.491844+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T13:15:51.660260+00:00",
-  "centralpress.pt": "2026-12-26T13:15:51.660260+00:00",
-  "cm-serta.pt": "2026-12-26T13:15:51.660260+00:00"
+  "contaspoupanca.pt": "2026-12-26T14:15:56.491844+00:00",
+  "centralpress.pt": "2026-12-26T14:15:56.491844+00:00",
+  "cm-serta.pt": "2026-12-26T14:15:56.491844+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3438,8 +3436,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T13:15:51.660260+00:00",
-  "Apoio fundo ambiental": "2026-12-26T13:15:51.660260+00:00"
+  "Sertã": "2026-12-26T14:15:56.491844+00:00",
+  "Apoio fundo ambiental": "2026-12-26T14:15:56.491844+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4102,27 +4100,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T13:15:51.660260+00:00",
+   "verificado": "2026-12-26T14:15:56.491844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T10:15:56.693054+00:00",
+   "mudou": "2026-12-26T14:15:56.491844+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº922 05-09-1953",
-     "A Comarca da Sertã nº906 30-05-1953",
-     "A Comarca da Sertã nº930 15-10-1953",
-     "CADERNO DE ENCARGOS",
-     "Mandato 2025/2029 EDITAL N.º134/2025",
-     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-     "RESERVA DO PAVILHÃO DESPORTIVO",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "EDITAL N.º 81/2026",
-     "Ficha técnica"
+     "A Comarca da Sertã nº931 20-10-1953",
+     "A Comarca da Sertã nº939 30-11-1953",
+     "Assembleia Municipal Jovem"
     ],
     "menos": [],
-    "n_mais": 10,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4169,10 +4160,10 @@
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
+    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "EDITAL N.º 79 / 2026",
-    "A Comarca da Sertã nº922 05-09-1953",
     "Untitled",
     "Regulamentos",
     "BUPi",
@@ -4182,10 +4173,10 @@
     "Untitled",
     "Estrutura Orgânica",
     "Untitled",
+    "A Comarca da Sertã nº939 30-11-1953",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
-    "A Comarca da Sertã nº926 25-09-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
@@ -4196,7 +4187,6 @@
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
     "Requerimentos",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Untitled",
@@ -4225,7 +4215,8 @@
     "História e Caracterização",
     "Untitled",
     "Tarifas",
-    "Ficha técnica"
+    "Ficha técnica",
+    "Assembleia Municipal Jovem"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4419,7 +4410,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T13:15:51.660260+00:00",
+   "verificado": "2026-12-26T14:15:56.491844+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5009,7 +5000,7 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T13:15:51.660260+00:00",
+   "verificado": "2026-12-26T14:15:56.491844+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
