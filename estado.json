@@ -598,15 +598,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-22T07:15:53.212624+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-22T08:16:18.852961+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1495,49 +1486,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T12:15:55.991028+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T12:16:11.002481+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T13:15:55.640212+00:00",
    "pesquisas": [
@@ -3398,12 +3358,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T12:15:55.991028+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T11:15:55.235153+00:00",
-  "centralpress.pt": "2026-12-26T11:15:55.235153+00:00",
-  "cm-serta.pt": "2026-12-26T11:15:55.235153+00:00"
+  "contaspoupanca.pt": "2026-12-26T12:15:55.991028+00:00",
+  "centralpress.pt": "2026-12-26T12:15:55.991028+00:00",
+  "cm-serta.pt": "2026-12-26T12:15:55.991028+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3412,8 +3412,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T11:15:55.235153+00:00",
-  "Apoio fundo ambiental": "2026-12-26T11:15:55.235153+00:00"
+  "Sertã": "2026-12-26T12:15:55.991028+00:00",
+  "Apoio fundo ambiental": "2026-12-26T12:15:55.991028+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4076,7 +4076,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T11:15:55.235153+00:00",
+   "verificado": "2026-12-26T12:15:55.991028+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4309,7 +4309,7 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
-    "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
+    "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
     "Última hora",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
     "Última hora",
@@ -4319,12 +4319,22 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
+    "Vila de Rei",
+    "Beira Baixa",
+    "Educação",
+    "26-12-2026",
+    "Alunos do Superior beneficiam de apoios municipais",
+    "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
+    "Pedrógão Grande",
+    "Região",
+    "26-12-2026",
+    "Última hora",
     "GNR: Operação “Natal e Ano Novo” regista 11 mortos em oito dias",
     "Beira Baixa",
     "Médio Tejo",
     "Nacional",
     "26-12-2026",
-    "E mais de 1.800 acidentes",
     "CASTELO BRANCO: Quinta do Chinco entrega cabazes de Natal a duas instituições",
     "Castelo Branco",
     "Beira Baixa",
@@ -4342,7 +4352,6 @@
     "Beira Baixa",
     "Saúde",
     "24-12-2026",
-    "Última hora",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
     "Sertã",
     "Beira Baixa",
@@ -4371,17 +4380,6 @@
     "Pampilhosa da Serra",
     "Região",
     "23-12-2026",
-    "SERTÃ: Alameda da Carvalha volta a receber festa da Passagem de Ano",
-    "Sertã",
-    "Beira Baixa",
-    "Cernache do Bonjardim",
-    "23-12-2026",
-    "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "Política",
-    "23-12-2026",
     "1",
     "2",
     "3",
@@ -4395,34 +4393,36 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T11:15:55.235153+00:00",
+   "verificado": "2026-12-26T12:15:55.991028+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-26T11:15:55.235153+00:00",
+   "mudou": "2026-12-26T12:15:55.991028+00:00",
    "mudanca": {
     "mais": [
-     "GNR: Operação “Natal e Ano Novo” regista 11 mortos em oito dias",
-     "Nacional",
-     "E mais de 1.800 acidentes",
-     "CASTELO BRANCO: Quinta do Chinco entrega cabazes de Natal a duas instituições",
-     "Castelo Branco",
-     "PENAMACOR: Maior Madeiro de Portugal voltou a arder na noite de 23 para 24 de dezembro",
-     "Penamacor"
+     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
+     "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
+     "Vila de Rei",
+     "Educação",
+     "Alunos do Superior beneficiam de apoios municipais",
+     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
+     "Pedrógão Grande",
+     "Região"
     ],
     "menos": [
-     "Entrega aconteceu na eucaristia do passado sábado, 19 de dezembro",
-     "SERTÃ: FlixBus reforça mobilidade com nova ligação",
+     "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
+     "E mais de 1.800 acidentes",
+     "SERTÃ: Alameda da Carvalha volta a receber festa da Passagem de Ano",
      "Sertã",
-     "INCÊNDIOS: Governo defende “Fogo bom” e mais pastores na prevenção",
-     "Região",
-     "Política",
-     "SERTÃ/Troviscal: Sete associações dão vida à tradição dos presépios públicos",
-     "Sertã"
+     "Cernache do Bonjardim",
+     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
+     "Cernache do Bonjardim",
+     "Sertã",
+     "Política"
     ],
-    "n_mais": 7,
-    "n_menos": 8
+    "n_mais": 8,
+    "n_menos": 9
    },
    "via": "site",
    "erro_site": "",
@@ -4924,9 +4924,9 @@
     "AMT propõe que carros elétricos paguem imposto pela manutenção das estradas",
     "Já só tem 3 dias para poupar no IMI: use este novo simulador para saber quanto pode poupar",
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
-    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
+    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
@@ -4992,7 +4992,7 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T11:15:55.235153+00:00",
+   "verificado": "2026-12-26T12:15:55.991028+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
