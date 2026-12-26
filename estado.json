@@ -624,15 +624,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-22T17:16:01.458252+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T17:16:01.458252+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
    "fonte": "contaspoupanca.pt",
@@ -1520,51 +1511,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T20:16:15.026042+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T20:16:14.061787+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 835,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 835,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T21:15:57.334920+00:00",
    "pesquisas": [
@@ -3423,12 +3381,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T20:16:15.026042+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T19:15:56.283415+00:00",
-  "centralpress.pt": "2026-12-26T19:15:56.283415+00:00",
-  "cm-serta.pt": "2026-12-26T19:15:56.283415+00:00"
+  "contaspoupanca.pt": "2026-12-26T20:16:15.026042+00:00",
+  "centralpress.pt": "2026-12-26T20:16:15.026042+00:00",
+  "cm-serta.pt": "2026-12-26T20:16:15.026042+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3437,8 +3438,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T19:15:56.283415+00:00",
-  "Apoio fundo ambiental": "2026-12-26T19:15:56.283415+00:00"
+  "Sertã": "2026-12-26T20:16:15.026042+00:00",
+  "Apoio fundo ambiental": "2026-12-26T20:16:15.026042+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4101,23 +4102,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T19:15:56.283415+00:00",
+   "verificado": "2026-12-26T20:16:15.026042+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T19:15:56.283415+00:00",
+   "mudou": "2026-12-26T20:16:15.026042+00:00",
    "mudanca": {
     "mais": [
-     "Resíduos Sólidos Urbanos",
-     "Mandato 2025/2029 EDITAL N.º137/2025"
+     "Quintais nas Praças do Pinhal-Festas e Feiras",
+     "A Comarca da Sertã nº931 20-10-1953",
+     "A Comarca da Sertã nº926 25-09-1953"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4136,6 +4137,7 @@
     "Mercados e Feiras",
     "Percursos Pedestres",
     "Procedimentos Concursais",
+    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Biblioteca Municipal Padre Manuel Antunes",
     "Equipamentos Desportivos",
     "Bolsas de Estudo",
@@ -4146,12 +4148,12 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
-    "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "A Comarca da Sertã nº913 05-07-1953",
@@ -4159,6 +4161,7 @@
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
+    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "EDITAL N.º 79 / 2026",
@@ -4174,6 +4177,7 @@
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "A Comarca da Sertã nº930 15-10-1953",
+    "A Comarca da Sertã nº926 25-09-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
@@ -4214,9 +4218,7 @@
     "Tarifas",
     "Ficha técnica",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã",
-    "Untitled",
-    "Mandato 2025/2029 EDITAL N.º137/2025"
+    "Assembleia Municipal da Sertã"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4410,7 +4412,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T19:15:56.283415+00:00",
+   "verificado": "2026-12-26T20:16:15.026042+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5000,7 +5002,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-26T19:15:56.283415+00:00",
+   "verificado": "2026-12-26T20:16:15.026042+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
