@@ -624,15 +624,6 @@
   {
    "tipo": "pagina",
    "ts": "2026-12-22T18:16:00.289454+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T18:16:00.289454+00:00",
    "titulo": "Mudou: Radio condestável",
    "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
    "fonte": "radiocondestavel.pt",
@@ -1520,49 +1511,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T22:16:12.733594+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T22:15:56.087800+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 660,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 654,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T23:15:56.516137+00:00",
    "pesquisas": [
@@ -3427,12 +3387,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T22:16:12.733594+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 821,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T21:15:53.575318+00:00",
-  "centralpress.pt": "2026-12-26T21:15:53.575318+00:00",
-  "cm-serta.pt": "2026-12-26T21:15:53.575318+00:00"
+  "contaspoupanca.pt": "2026-12-26T22:16:12.733594+00:00",
+  "centralpress.pt": "2026-12-26T22:16:12.733594+00:00",
+  "cm-serta.pt": "2026-12-26T22:16:12.733594+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3441,8 +3446,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T21:15:53.575318+00:00",
-  "Apoio fundo ambiental": "2026-12-26T21:15:53.575318+00:00"
+  "Sertã": "2026-12-26T22:16:12.733594+00:00",
+  "Apoio fundo ambiental": "2026-12-26T22:16:12.733594+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4105,20 +4110,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T21:15:53.575318+00:00",
+   "verificado": "2026-12-26T22:16:12.733594+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T20:16:15.026042+00:00",
+   "mudou": "2026-12-26T22:16:12.733594+00:00",
    "mudanca": {
     "mais": [
-     "Quintais nas Praças do Pinhal-Festas e Feiras",
-     "A Comarca da Sertã nº931 20-10-1953",
-     "A Comarca da Sertã nº926 25-09-1953"
+     "Untitled",
+     "Mandato 2025/2029 EDITAL N.º137/2025"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4179,8 +4183,6 @@
     "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
-    "A Comarca da Sertã nº930 15-10-1953",
-    "A Comarca da Sertã nº926 25-09-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
@@ -4221,7 +4223,9 @@
     "Tarifas",
     "Ficha técnica",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã"
+    "Assembleia Municipal da Sertã",
+    "Untitled",
+    "Mandato 2025/2029 EDITAL N.º137/2025"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4415,7 +4419,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T21:15:53.575318+00:00",
+   "verificado": "2026-12-26T22:16:12.733594+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4845,7 +4849,7 @@
     "Autarquia",
     "Informações"
    ],
-   "verificado": "2026-12-25T22:15:55.955793+00:00",
+   "verificado": "2026-12-26T22:16:12.733594+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5005,7 +5009,7 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T21:15:53.575318+00:00",
+   "verificado": "2026-12-26T22:16:12.733594+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
