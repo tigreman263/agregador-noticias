@@ -19,9 +19,34 @@
   "3c4bcfca774b5f65": "2026-12-22T17:16:01.458252+00:00",
   "99b5ee98ff5d711e": "2026-12-23T14:15:58.715801+00:00",
   "449b0044b9c121a9": "2026-12-24T13:15:55.640212+00:00",
-  "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00"
+  "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00",
+  "a8d578c615c14103": "2026-12-26T13:15:51.660260+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Médio Tejo assina protocolo para reforçar recolha e reciclagem de biorresíduos",
+   "link": "https://mediotejo.net/medio-tejo-assina-protocolo-para-reforcar-recolha-e-reciclagem-de-biorresiduos/",
+   "dominio": "mediotejo.net",
+   "fonte": "Médio Tejo",
+   "confiavel": true,
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-26T13:14:53+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "a8d578c615c14103"
+   ],
+   "ts": "2026-12-26T13:15:51.660260+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-26",
  "sugeridas": {},
@@ -91,14 +116,15 @@
     "31cb5f5bd0eb98de",
     "c4451751af52f70e",
     "80e3e6fb111106f5",
-    "8bb3dd81217ad136"
+    "8bb3dd81217ad136",
+    "a8d578c615c14103"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-20T12:45:52.152691+00:00"
+   "ultima": "2026-12-26T13:15:51.660260+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -596,24 +622,6 @@
  },
  "ultima_descoberta": "2026-12-26",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T08:16:18.852961+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T09:15:56.501897+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-22T10:15:53.465942+00:00",
@@ -1495,49 +1503,27 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T13:15:51.660260+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T13:15:51.660260+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T13:15:55.640212+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 647,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 647,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T14:15:52.354678+00:00",
    "pesquisas": [
@@ -3398,12 +3384,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T13:15:51.660260+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T12:15:55.991028+00:00",
-  "centralpress.pt": "2026-12-26T12:15:55.991028+00:00",
-  "cm-serta.pt": "2026-12-26T12:15:55.991028+00:00"
+  "contaspoupanca.pt": "2026-12-26T13:15:51.660260+00:00",
+  "centralpress.pt": "2026-12-26T13:15:51.660260+00:00",
+  "cm-serta.pt": "2026-12-26T13:15:51.660260+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3412,8 +3438,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T12:15:55.991028+00:00",
-  "Apoio fundo ambiental": "2026-12-26T12:15:55.991028+00:00"
+  "Sertã": "2026-12-26T13:15:51.660260+00:00",
+  "Apoio fundo ambiental": "2026-12-26T13:15:51.660260+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4076,7 +4102,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T12:15:55.991028+00:00",
+   "verificado": "2026-12-26T13:15:51.660260+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4319,12 +4345,16 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
+    "Penamacor",
+    "Beira Baixa",
+    "26-12-2026",
+    "Comunidade e vistantes brindados com animação diversa",
     "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
     "Vila de Rei",
     "Beira Baixa",
     "Educação",
     "26-12-2026",
-    "Alunos do Superior beneficiam de apoios municipais",
     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
     "Pedrógão Grande",
     "Região",
@@ -4376,10 +4406,6 @@
     "Proença-a-Nova",
     "Beira Baixa",
     "23-12-2026",
-    "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano",
-    "Pampilhosa da Serra",
-    "Região",
-    "23-12-2026",
     "1",
     "2",
     "3",
@@ -4393,36 +4419,27 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T12:15:55.991028+00:00",
+   "verificado": "2026-12-26T13:15:51.660260+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-26T12:15:55.991028+00:00",
+   "mudou": "2026-12-26T13:15:51.660260+00:00",
    "mudanca": {
     "mais": [
-     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
-     "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
-     "Vila de Rei",
-     "Educação",
-     "Alunos do Superior beneficiam de apoios municipais",
-     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
-     "Pedrógão Grande",
-     "Região"
+     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
+     "Penamacor",
+     "Beira Baixa",
+     "Comunidade e vistantes brindados com animação diversa"
     ],
     "menos": [
-     "SERTÃ/SAÚDE: SAP regressa aos encerramentos este Natal",
-     "E mais de 1.800 acidentes",
-     "SERTÃ: Alameda da Carvalha volta a receber festa da Passagem de Ano",
-     "Sertã",
-     "Cernache do Bonjardim",
-     "SERTÃ: Plano Plurianual de Investimentos gera troca de argumentos",
-     "Cernache do Bonjardim",
-     "Sertã",
-     "Política"
+     "Alunos do Superior beneficiam de apoios municipais",
+     "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano",
+     "Pampilhosa da Serra",
+     "Região"
     ],
-    "n_mais": 8,
-    "n_menos": 9
+    "n_mais": 4,
+    "n_menos": 4
    },
    "via": "site",
    "erro_site": "",
@@ -4898,16 +4915,15 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "ÚLTIMA HORA | App da CGD e homebanking já estão a funcionar novamente",
     "Vamos a contas: Repor o fundo de emergência ou aproveitar uma oportunidade de ouro nas bolsas? (E quanto dinheiro devo guardar em casa?)",
-    "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
+    "Simuladores",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
+    "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
-    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
-    "Simuladores",
     "PPR",
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
@@ -4935,7 +4951,6 @@
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
-    "Simulador de IRS: Quanto devolve o seu município?",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
@@ -4971,6 +4986,7 @@
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "Simulador de Orçamento Familiar",
+    "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
@@ -4978,6 +4994,7 @@
     "Saúde",
     "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
+    "Simulador de IRS: Quanto devolve o seu município?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
@@ -4992,16 +5009,16 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-26T12:15:55.991028+00:00",
+   "verificado": "2026-12-26T13:15:51.660260+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-26T09:15:55.895193+00:00",
+   "mudou": "2026-12-26T13:15:51.660260+00:00",
    "mudanca": {
     "mais": [
-     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?"
+     "IRS 2026: ainda vai a tempo de aumentar o seu reembolso (falta 1 semana)"
     ],
     "menos": [],
     "n_mais": 1,
