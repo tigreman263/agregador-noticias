@@ -623,24 +623,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-22T15:15:52.355053+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T16:16:10.704112+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-22T17:16:01.458252+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1520,51 +1502,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T18:16:03.182068+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-26T18:16:03.182068+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-24T18:15:56.002690+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-24T19:15:54.132004+00:00",
    "pesquisas": [
@@ -3424,12 +3382,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-26T18:16:03.182068+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T17:15:56.611146+00:00",
-  "centralpress.pt": "2026-12-26T17:15:56.611146+00:00",
-  "cm-serta.pt": "2026-12-26T17:15:56.611146+00:00"
+  "contaspoupanca.pt": "2026-12-26T18:16:03.182068+00:00",
+  "centralpress.pt": "2026-12-26T18:16:03.182068+00:00",
+  "cm-serta.pt": "2026-12-26T18:16:03.182068+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3438,8 +3439,8 @@
   "centralpress.pt": "2026-12-26T05:16:08.691085+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-26T17:15:56.611146+00:00",
-  "Apoio fundo ambiental": "2026-12-26T17:15:56.611146+00:00"
+  "Sertã": "2026-12-26T18:16:03.182068+00:00",
+  "Apoio fundo ambiental": "2026-12-26T18:16:03.182068+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4102,29 +4103,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T17:15:56.611146+00:00",
+   "verificado": "2026-12-26T18:16:03.182068+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T17:15:56.611146+00:00",
+   "mudou": "2026-12-26T18:16:03.182068+00:00",
    "mudanca": {
     "mais": [
-     "A Comarca da Sertã nº906 30-05-1953",
-     "A Comarca da Sertã nº930 15-10-1953",
-     "Informação Geográfica Urbanismo",
-     "Mandato 2025/2029 EDITAL N.º134/2025",
-     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
-     "RESERVA DO PAVILHÃO DESPORTIVO",
-     "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-     "EDITAL N.º 81/2026",
-     "Assembleia Municipal da Sertã"
+     "A Comarca da Sertã nº943 25-12-1953"
     ],
     "menos": [],
-    "n_mais": 9,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4143,7 +4137,6 @@
     "Mercados e Feiras",
     "Percursos Pedestres",
     "Procedimentos Concursais",
-    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Biblioteca Municipal Padre Manuel Antunes",
     "Equipamentos Desportivos",
     "Bolsas de Estudo",
@@ -4159,15 +4152,14 @@
     "Untitled",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "A Comarca da Sertã nº913 05-07-1953",
     "Untitled",
+    "A Comarca da Sertã nº943 25-12-1953",
     "Untitled",
     "Untitled",
     "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "EDITAL N.º 79 / 2026",
@@ -4224,7 +4216,8 @@
     "Tarifas",
     "Ficha técnica",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã"
+    "Assembleia Municipal da Sertã",
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4418,7 +4411,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T17:15:56.611146+00:00",
+   "verificado": "2026-12-26T18:16:03.182068+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4911,8 +4904,8 @@
     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
+    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
-    "ÚLTIMA HORA | App da CGD e homebanking já estão a funcionar novamente",
     "Vamos a contas: Repor o fundo de emergência ou aproveitar uma oportunidade de ouro nas bolsas? (E quanto dinheiro devo guardar em casa?)",
     "Simuladores",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
@@ -5008,16 +5001,16 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-26T17:15:56.611146+00:00",
+   "verificado": "2026-12-26T18:16:03.182068+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-26T17:15:56.611146+00:00",
+   "mudou": "2026-12-26T18:16:03.182068+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)"
     ],
     "menos": [],
     "n_mais": 1,
