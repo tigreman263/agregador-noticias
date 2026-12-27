@@ -99,7 +99,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-27T08:16:06.168498+00:00"
+   "ultima": "2026-12-27T10:15:55.662719+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -555,28 +555,22 @@
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperar territórios afetados pelas tempestades e tratar resíduos",
    "ultima": "2026-12-26T09:15:55.895193+00:00"
+  },
+  "gazetarural.com": {
+   "nome": "Gazeta Rural",
+   "site": "https://gazetarural.com",
+   "ids": [
+    "68a07df3015b4834"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
+   "ultima": "2026-12-27T10:15:55.662719+00:00"
   }
  },
  "ultima_descoberta": "2026-12-27",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T07:15:55.770261+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T07:15:55.770261+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T07:15:55.770261+00:00",
@@ -1458,53 +1452,27 @@
    "fonte": "Médio Tejo",
    "nota": 19.5,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T10:15:55.662719+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T10:15:55.662719+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T10:15:54.482280+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 550,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T11:15:55.952929+00:00",
    "pesquisas": [
@@ -3374,12 +3342,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T10:15:55.662719+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T09:15:58.178619+00:00",
-  "centralpress.pt": "2026-12-27T09:15:58.178619+00:00",
-  "cm-serta.pt": "2026-12-27T09:15:58.178619+00:00"
+  "contaspoupanca.pt": "2026-12-27T10:15:55.662719+00:00",
+  "centralpress.pt": "2026-12-27T10:15:55.662719+00:00",
+  "cm-serta.pt": "2026-12-27T10:15:55.662719+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3388,8 +3396,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T09:15:58.178619+00:00",
-  "Apoio fundo ambiental": "2026-12-27T09:15:58.178619+00:00"
+  "Sertã": "2026-12-27T10:15:55.662719+00:00",
+  "Apoio fundo ambiental": "2026-12-27T10:15:55.662719+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4052,22 +4060,23 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T09:15:58.178619+00:00",
+   "verificado": "2026-12-27T10:15:55.662719+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-27T07:16:22.325148+00:00",
+   "mudou": "2026-12-27T10:15:55.662719+00:00",
    "mudanca": {
     "mais": [
-     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
-     "Visita guiada à Vila de Pedrógão Pequeno",
-     "EDITAL N.º10/2026",
-     "Academia Sénior",
-     "Caderno de Encargos.odt"
+     "Untitled",
+     "Resíduos Sólidos Urbanos",
+     "Neurotalks aborda a atenção em tempos de telas",
+     "A Comarca da Sertã nº906 30-05-1953",
+     "Untitled",
+     "A Comarca da Sertã nº930 15-10-1953"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 6,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4082,6 +4091,7 @@
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Eventos Futuros",
+    "Untitled",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
@@ -4098,15 +4108,14 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
-    "A Comarca da Sertã nº913 05-07-1953",
     "Untitled",
     "Untitled",
     "Untitled",
@@ -4118,11 +4127,15 @@
     "Untitled",
     "Regulamentos",
     "BUPi",
+    "Neurotalks aborda a atenção em tempos de telas",
+    "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
     "Untitled",
     "Estrutura Orgânica",
+    "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
+    "A Comarca da Sertã nº930 15-10-1953",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
@@ -4166,11 +4179,7 @@
     "Assembleia Municipal da Sertã",
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º137/2025",
-    "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
-    "Visita guiada à Vila de Pedrógão Pequeno",
-    "EDITAL N.º10/2026",
-    "Academia Sénior",
-    "Caderno de Encargos.odt"
+    "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4364,7 +4373,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T09:15:58.178619+00:00",
+   "verificado": "2026-12-27T10:15:55.662719+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4848,8 +4857,8 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
-    "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto",
@@ -4858,7 +4867,6 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
-    "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
     "Combustíveis | Gasóleo desceu até 9 cêntimos e já se vende abaixo de 1,88 euros. Qual é a marca mais barata?",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Contas-Poupança | Dê um aumento a si próprio",
@@ -4946,18 +4954,19 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-27T09:15:58.178619+00:00",
+   "verificado": "2026-12-27T10:15:55.662719+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-27T07:16:22.325148+00:00",
+   "mudou": "2026-12-27T10:15:55.662719+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
     ],
     "menos": [],
     "n_mais": 1,
