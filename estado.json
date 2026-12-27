@@ -21,33 +21,9 @@
   "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00",
   "a8d578c615c14103": "2026-12-26T13:15:51.660260+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Médio Tejo assina protocolo para reforçar recolha e reciclagem de biorresíduos",
-   "link": "https://mediotejo.net/medio-tejo-assina-protocolo-para-reforcar-recolha-e-reciclagem-de-biorresiduos/",
-   "dominio": "mediotejo.net",
-   "fonte": "Médio Tejo",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-26T13:14:53+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "a8d578c615c14103"
-   ],
-   "ts": "2026-12-26T13:15:51.660260+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-26",
+ "ultimo_resumo": "2026-12-27",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -123,7 +99,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-27T06:15:56.051968+00:00"
+   "ultima": "2026-12-27T08:16:06.168498+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -621,15 +597,6 @@
  },
  "ultima_descoberta": "2026-12-26",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T21:15:53.415516+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T07:15:55.770261+00:00",
@@ -1520,52 +1487,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-27T08:16:06.168498+00:00",
+   "titulo": "Médio Tejo assina protocolo para reforçar recolha e reciclagem de biorresíduos",
+   "link": "https://mediotejo.net/medio-tejo-assina-protocolo-para-reforcar-recolha-e-reciclagem-de-biorresiduos/",
+   "fonte": "Médio Tejo",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T08:15:54.137695+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 650,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 2,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T09:15:59.248167+00:00",
    "pesquisas": [
@@ -3437,12 +3370,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T08:16:06.168498+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 1,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T07:16:22.325148+00:00",
-  "centralpress.pt": "2026-12-27T07:16:22.325148+00:00",
-  "cm-serta.pt": "2026-12-27T07:16:22.325148+00:00"
+  "contaspoupanca.pt": "2026-12-27T08:16:06.168498+00:00",
+  "centralpress.pt": "2026-12-27T08:16:06.168498+00:00",
+  "cm-serta.pt": "2026-12-27T08:16:06.168498+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3451,8 +3424,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T07:16:22.325148+00:00",
-  "Apoio fundo ambiental": "2026-12-27T07:16:22.325148+00:00"
+  "Sertã": "2026-12-27T08:16:06.168498+00:00",
+  "Apoio fundo ambiental": "2026-12-27T08:16:06.168498+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4115,7 +4088,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T07:16:22.325148+00:00",
+   "verificado": "2026-12-27T08:16:06.168498+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4427,7 +4400,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T07:16:22.325148+00:00",
+   "verificado": "2026-12-27T08:16:06.168498+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4917,8 +4890,8 @@
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto",
     "Simuladores",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
     "Governo vai pagar um mês extra de abono de família em dezembro: veja quanto vai receber",
@@ -5011,7 +4984,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-27T07:16:22.325148+00:00",
+   "verificado": "2026-12-27T08:16:06.168498+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
