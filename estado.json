@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "590f896c909eedcd": "2026-12-13T14:36:05.396059+00:00",
   "e8c24cbcd8ab1e18": "2026-12-15T20:45:49.651162+00:00",
   "de971222c109e038": "2026-12-17T11:45:43.656844+00:00",
   "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00",
@@ -148,7 +147,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "NeuroTalks leva debate sobre atenção e ecrãs à Biblioteca da Sertã",
-   "ultima": "2026-12-27T13:15:55.181886+00:00"
+   "ultima": "2026-12-27T15:15:51.625191+00:00"
   },
   "radiohertz.pt": {
    "nome": "Rádio Hertz",
@@ -496,7 +495,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-27T14:15:55.685115+00:00"
+   "ultima": "2026-12-27T15:15:51.625191+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -616,7 +615,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-27T14:15:55.685115+00:00"
+   "ultima": "2026-12-27T15:15:51.625191+00:00"
   }
  },
  "ultima_descoberta": "2026-12-27",
@@ -1523,47 +1522,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T15:15:54.903729+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 746,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 746,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T16:16:06.874137+00:00",
    "pesquisas": [
@@ -3425,12 +3383,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T15:15:51.625191+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T14:15:55.685115+00:00",
-  "centralpress.pt": "2026-12-27T14:15:55.685115+00:00",
-  "cm-serta.pt": "2026-12-27T14:15:55.685115+00:00"
+  "contaspoupanca.pt": "2026-12-27T15:15:51.625191+00:00",
+  "centralpress.pt": "2026-12-27T15:15:51.625191+00:00",
+  "cm-serta.pt": "2026-12-27T15:15:51.625191+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3439,8 +3437,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T14:15:55.685115+00:00",
-  "Apoio fundo ambiental": "2026-12-27T14:15:55.685115+00:00"
+  "Sertã": "2026-12-27T15:15:51.625191+00:00",
+  "Apoio fundo ambiental": "2026-12-27T15:15:51.625191+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4103,7 +4101,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T14:15:55.685115+00:00",
+   "verificado": "2026-12-27T15:15:51.625191+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4413,7 +4411,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T14:15:55.685115+00:00",
+   "verificado": "2026-12-27T15:15:51.625191+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4997,7 +4995,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-27T14:15:55.685115+00:00",
+   "verificado": "2026-12-27T15:15:51.625191+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
