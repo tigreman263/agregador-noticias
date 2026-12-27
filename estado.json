@@ -623,33 +623,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-22T18:16:00.289454+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T18:16:00.289454+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-22T19:16:14.814105+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-22T21:15:53.415516+00:00",
    "titulo": "Mudou: Contas poupanças",
    "link": "https://contaspoupanca.pt/",
@@ -1520,50 +1493,36 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T07:16:22.325148+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T07:16:22.325148+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T07:16:22.325148+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T07:13:53.921574+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T08:15:54.137695+00:00",
    "pesquisas": [
@@ -3433,12 +3392,57 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T07:16:22.325148+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 821,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-26T22:16:12.733594+00:00",
-  "centralpress.pt": "2026-12-27T06:15:56.051968+00:00",
-  "cm-serta.pt": "2026-12-27T06:15:56.051968+00:00"
+  "contaspoupanca.pt": "2026-12-27T07:16:22.325148+00:00",
+  "centralpress.pt": "2026-12-27T07:16:22.325148+00:00",
+  "cm-serta.pt": "2026-12-27T07:16:22.325148+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3447,8 +3451,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T06:15:56.051968+00:00",
-  "Apoio fundo ambiental": "2026-12-27T06:15:56.051968+00:00"
+  "Sertã": "2026-12-27T07:16:22.325148+00:00",
+  "Apoio fundo ambiental": "2026-12-27T07:16:22.325148+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4111,19 +4115,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-26T22:16:12.733594+00:00",
+   "verificado": "2026-12-27T07:16:22.325148+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-26T22:16:12.733594+00:00",
+   "mudou": "2026-12-27T07:16:22.325148+00:00",
    "mudanca": {
     "mais": [
-     "Untitled",
-     "Mandato 2025/2029 EDITAL N.º137/2025"
+     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
+     "Visita guiada à Vila de Pedrógão Pequeno",
+     "EDITAL N.º10/2026",
+     "Academia Sénior",
+     "Caderno de Encargos.odt"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 5,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4138,14 +4145,12 @@
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Eventos Futuros",
-    "Untitled",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
     "Mercados e Feiras",
     "Percursos Pedestres",
     "Procedimentos Concursais",
-    "Quintais nas Praças do Pinhal-Festas e Feiras",
     "Biblioteca Municipal Padre Manuel Antunes",
     "Equipamentos Desportivos",
     "Bolsas de Estudo",
@@ -4176,12 +4181,9 @@
     "Untitled",
     "Regulamentos",
     "BUPi",
-    "Neurotalks aborda a atenção em tempos de telas",
-    "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
     "Untitled",
     "Estrutura Orgânica",
-    "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "Mandato 2025/2029 EDITAL N.º156/2025",
@@ -4226,14 +4228,19 @@
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
     "Untitled",
-    "Mandato 2025/2029 EDITAL N.º137/2025"
+    "Mandato 2025/2029 EDITAL N.º137/2025",
+    "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
+    "Visita guiada à Vila de Pedrógão Pequeno",
+    "EDITAL N.º10/2026",
+    "Academia Sénior",
+    "Caderno de Encargos.odt"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "sábado, 26 dezembro 2026",
+    "domingo, 27 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4420,27 +4427,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-26T22:16:12.733594+00:00",
+   "verificado": "2026-12-27T07:16:22.325148+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-26T13:15:51.660260+00:00",
+   "mudou": "2026-12-27T07:16:22.325148+00:00",
    "mudanca": {
     "mais": [
-     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
-     "Penamacor",
-     "Beira Baixa",
-     "Comunidade e vistantes brindados com animação diversa"
+     "domingo, 27 dezembro 2026"
     ],
     "menos": [
-     "Alunos do Superior beneficiam de apoios municipais",
-     "PAMPILHOSA DA SERRA: Mais de 2 toneladas de farinha consumidas no Natal Serrano",
-     "Pampilhosa da Serra",
-     "Região"
+     "sábado, 26 dezembro 2026"
     ],
-    "n_mais": 4,
-    "n_menos": 4
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4915,9 +4916,8 @@
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
-    "Vamos a contas: Repor o fundo de emergência ou aproveitar uma oportunidade de ouro nas bolsas? (E quanto dinheiro devo guardar em casa?)",
     "Simuladores",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Vai amortizar o crédito à habitação? Esperar por 2027 pode poupar-lhe a comissão do banco",
@@ -4953,6 +4953,7 @@
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
+    "Simulador de IRS: Quanto devolve o seu município?",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
     "Autoridade da Concorrência quer comparador de depósitos. Objetivo é ajudar os portugueses a ganhar mais juros",
     "Grupo de trabalho da Segurança Social propõe mecanismos para reforçar reformas",
@@ -4980,7 +4981,6 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
-    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (19 a 25 de outubro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
@@ -4995,11 +4995,11 @@
     "Saúde",
     "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
-    "Simulador de IRS: Quanto devolve o seu município?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
     "Certificados de Aforro vão render taxa de juro máxima em setembro",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de setembro)",
+    "Tarifa social de energia: o desconto de 33,8% que também abre a porta ao Vale Eficiência",
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
@@ -5008,18 +5008,19 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-26T22:16:12.733594+00:00",
+   "verificado": "2026-12-27T07:16:22.325148+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-26T21:15:53.575318+00:00",
+   "mudou": "2026-12-27T07:16:22.325148+00:00",
    "mudanca": {
     "mais": [
-     "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
     ],
     "menos": [],
     "n_mais": 1,
