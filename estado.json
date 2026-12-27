@@ -20,7 +20,8 @@
   "449b0044b9c121a9": "2026-12-24T13:15:55.640212+00:00",
   "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00",
   "a8d578c615c14103": "2026-12-26T13:15:51.660260+00:00",
-  "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00"
+  "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00",
+  "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00"
  },
  "resumo": [
   {
@@ -45,6 +46,29 @@
     "6f8912db7c83cce6"
    ],
    "ts": "2026-12-27T13:15:55.181886+00:00"
+  },
+  {
+   "titulo": "Nove municípios do Alentejo vão receber compensações pela instalação de energias renováveis",
+   "link": "https://sapo.pt/artigo/nove-municipios-do-alentejo-vao-receber-compensacoes-pela-instalacao-de-energias-renovaveis-6b310f4d4ecad1b7e5a0644d",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 15.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-27T13:00:00+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "c89fe5e21c9910c3"
+   ],
+   "ts": "2026-12-27T14:15:55.685115+00:00"
   }
  ],
  "adiados": [],
@@ -71,7 +95,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "6df922739d84e757",
     "1ef7f25deb2d9948",
     "9f6723afe79e3dbf",
     "d9a028ebc9b27fd2",
@@ -90,14 +113,15 @@
     "3c4bcfca774b5f65",
     "449b0044b9c121a9",
     "4e91781462f77dac",
-    "6f8912db7c83cce6"
+    "6f8912db7c83cce6",
+    "c89fe5e21c9910c3"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-27T13:15:55.181886+00:00"
+   "ultima": "2026-12-27T14:15:55.685115+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -465,13 +489,14 @@
    "nome": "Jornal Económico",
    "site": "https://jornaleconomico.sapo.pt",
    "ids": [
-    "c67f3ad0f58e05b8"
+    "c67f3ad0f58e05b8",
+    "6f8912db7c83cce6"
    ],
    "pesquisas": [
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental disponibiliza mais de 88 milhões para recuperar territórios afetados pelas tempestades",
-   "ultima": "2026-12-25T09:15:59.248167+00:00"
+   "ultima": "2026-12-27T14:15:55.685115+00:00"
   },
   "968.fm": {
    "nome": "Estação Diária, Viseu",
@@ -591,20 +616,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-27T13:15:55.181886+00:00"
+   "ultima": "2026-12-27T14:15:55.685115+00:00"
   }
  },
  "ultima_descoberta": "2026-12-27",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-23T08:16:09.672755+00:00",
-   "titulo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZFN3cW8zeGFySGtqNHBnYXphNmoxN0VMVGFld0xiNzZ6QkR4QnJBSVdIUkxxc0ZVcHdmY1FIcWszbGp5UHNJeDNYbmFySUs5cGdGT3FLVmd3OFJSdzJKamNXalA0TFhIVzZEMk9QeGdOTXVoV25VS1ZENjVQbmJZVkJaSTdkNW9zMXp5enhyZ2Fvb0RNOHgyVnhpOXlRcG9JazZoeW9abVJCZnRIb1p2bEN3YUgyN2hfX0VTNlBuZ09CVUxPZ2duYWhnbkZZbkFXQWdzb05CblRCMkw3WkN2bkVMTkFhUnVzbGt0RTJLcmhBTXVHNGhlWkRhQWxlTnhVSXloZ3RUckk?oc=5",
-   "fonte": "Ambiente Magazine",
-   "nota": 23.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T10:16:03.590486+00:00",
@@ -1495,51 +1511,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T14:15:55.685115+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T14:15:53.027087+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 556,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T15:15:54.903729+00:00",
    "pesquisas": [
@@ -3401,12 +3384,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T14:15:55.685115+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 741,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T13:15:55.181886+00:00",
-  "centralpress.pt": "2026-12-27T13:15:55.181886+00:00",
-  "cm-serta.pt": "2026-12-27T13:15:55.181886+00:00"
+  "contaspoupanca.pt": "2026-12-27T14:15:55.685115+00:00",
+  "centralpress.pt": "2026-12-27T14:15:55.685115+00:00",
+  "cm-serta.pt": "2026-12-27T14:15:55.685115+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3415,8 +3439,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T13:15:55.181886+00:00",
-  "Apoio fundo ambiental": "2026-12-27T13:15:55.181886+00:00"
+  "Sertã": "2026-12-27T14:15:55.685115+00:00",
+  "Apoio fundo ambiental": "2026-12-27T14:15:55.685115+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4079,23 +4103,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T13:15:55.181886+00:00",
+   "verificado": "2026-12-27T14:15:55.685115+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-27T11:15:54.065135+00:00",
+   "mudou": "2026-12-27T14:15:55.685115+00:00",
    "mudanca": {
     "mais": [
-     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
-     "A Comarca da Sertã nº913 05-07-1953",
-     "Visita guiada à Vila de Pedrógão Pequeno",
-     "EDITAL N.º10/2026",
-     "Academia Sénior",
-     "Caderno de Encargos.odt"
+     "Resíduos Sólidos Urbanos",
+     "Neurotalks aborda a atenção em tempos de telas",
+     "A Comarca da Sertã nº906 30-05-1953"
     ],
     "menos": [],
-    "n_mais": 6,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4110,6 +4131,7 @@
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
     "Eventos Futuros",
+    "Untitled",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
@@ -4126,15 +4148,14 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
-    "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
-    "A Comarca da Sertã nº913 05-07-1953",
     "Untitled",
     "Untitled",
     "Untitled",
@@ -4146,9 +4167,12 @@
     "Untitled",
     "Regulamentos",
     "BUPi",
+    "Neurotalks aborda a atenção em tempos de telas",
+    "A Comarca da Sertã nº906 30-05-1953",
     "Câmara Municipal",
     "Untitled",
     "Estrutura Orgânica",
+    "Untitled",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "Mandato 2025/2029 EDITAL N.º156/2025",
@@ -4187,7 +4211,6 @@
     "Modalidades Ginásio Municipal",
     "EDITAL N.º 81/2026",
     "História e Caracterização",
-    "Untitled",
     "Tarifas",
     "Ficha técnica",
     "Assembleia Municipal Jovem",
@@ -4196,9 +4219,7 @@
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Visita guiada à Vila de Pedrógão Pequeno",
-    "EDITAL N.º10/2026",
-    "Academia Sénior",
-    "Caderno de Encargos.odt"
+    "Academia Sénior"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4392,7 +4413,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T13:15:55.181886+00:00",
+   "verificado": "2026-12-27T14:15:55.685115+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4976,7 +4997,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-27T13:15:55.181886+00:00",
+   "verificado": "2026-12-27T14:15:55.685115+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
