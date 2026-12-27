@@ -615,20 +615,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-27T19:15:57.209059+00:00"
+   "ultima": "2026-12-27T20:16:00.287941+00:00"
   }
  },
  "ultima_descoberta": "2026-12-27",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T13:16:08.741111+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T13:16:08.741111+00:00",
@@ -1519,54 +1510,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-27T20:16:00.287941+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T20:16:05.831677+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 826,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 926,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T21:16:25.679739+00:00",
    "pesquisas": [
@@ -3423,12 +3378,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T20:16:00.287941+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 821,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 921,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T19:15:57.209059+00:00",
-  "centralpress.pt": "2026-12-27T19:15:57.209059+00:00",
-  "cm-serta.pt": "2026-12-27T19:15:57.209059+00:00"
+  "contaspoupanca.pt": "2026-12-27T20:16:00.287941+00:00",
+  "centralpress.pt": "2026-12-27T20:16:00.287941+00:00",
+  "cm-serta.pt": "2026-12-27T20:16:00.287941+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3437,8 +3437,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T19:15:57.209059+00:00",
-  "Apoio fundo ambiental": "2026-12-27T19:15:57.209059+00:00"
+  "Sertã": "2026-12-27T20:16:00.287941+00:00",
+  "Apoio fundo ambiental": "2026-12-27T20:16:00.287941+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4101,9 +4101,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T19:15:57.209059+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-27T20:16:00.287941+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-27T19:15:57.209059+00:00",
@@ -4412,7 +4412,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T19:15:57.209059+00:00",
+   "verificado": "2026-12-27T20:16:00.287941+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4976,6 +4976,7 @@
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
     "Gasolina já custa menos de 2 euros em seis marcas. Veja qual é a mais barata esta semana",
     "Saúde",
+    "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas",
     "Vamos a Contas: Os meus sogros subscreveram 100 mil euros em Certificados de Aforro. Quanto teriam ganho no SP500?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (1 a 7 de junho)",
     "Vamos a contas: \"Tenho 54 anos e tenho tudo em Certificados de Aforro. Ainda vou a tempo de investir?\"",
@@ -4993,23 +4994,21 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-27T19:15:57.209059+00:00",
+   "verificado": "2026-12-27T20:16:00.287941+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-27T19:15:57.209059+00:00",
+   "mudou": "2026-12-27T20:16:00.287941+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+     "Pensões chegam mais cedo em novembro: Segurança Social paga a 6. Veja todas as datas"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
