@@ -72,7 +72,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-26T09:15:55.895193+00:00"
+   "ultima": "2026-12-27T09:15:58.178619+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -184,20 +184,6 @@
    "exemplo": "Vale Eficiência II: Famílias elegíveis podem obter 1.599 € em apoios",
    "ultima": "2026-11-28T13:15:44.804237+00:00"
   },
-  "radioelvas.com": {
-   "nome": "Rádio Elvas",
-   "site": "https://radioelvas.com",
-   "ids": [
-    "19d9876f04b9933e",
-    "072cdd6ee9e396fd"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Município de Vila Viçosa entrega novo apoio financeiro a família no âmbito do Programa de Apoio à Natalidade",
-   "ultima": "2026-11-27T09:10:01.566700+00:00"
-  },
   "contaspoupanca.pt": {
    "nome": "Contas Poupança",
    "site": "https://contaspoupanca.pt",
@@ -267,18 +253,6 @@
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
    "ultima": "2026-12-25T09:15:59.248167+00:00"
-  },
-  "radiocampomaior.com": {
-   "nome": "Rádio Campo Maior",
-   "site": "https://radiocampomaior.com",
-   "ids": [
-    "072cdd6ee9e396fd"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Denúncia da DECO beneficia 27.800 famílias elegíveis para o Vale Eficiência II que vão receber o apoio",
-   "ultima": "2026-11-27T09:10:01.566700+00:00"
   },
   "tugatech.com.pt": {
    "nome": "TugaTech",
@@ -365,18 +339,6 @@
    ],
    "exemplo": "Parlamento alarga tarifa social de energia e assegura execução do Vale Eficiência",
    "ultima": "2026-12-23T13:16:08.741111+00:00"
-  },
-  "cm-alcacerdosal.pt": {
-   "nome": "CM - Alcácer do Sal",
-   "site": "https://cm-alcacerdosal.pt",
-   "ids": [
-    "6bdebe8e590e07a9"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Ainda aguarda o Vale Eficiência? Há novidades!",
-   "ultima": "2026-11-27T09:10:01.566700+00:00"
   },
   "diariodigitalcastelobranco.pt": {
    "nome": "Diario Digital Castelo Branco",
@@ -556,7 +518,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-26T09:15:55.895193+00:00"
+   "ultima": "2026-12-27T09:15:58.178619+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -580,7 +542,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "COEMA do Amapá aprova novo manual do fundo ambiental FERMA e revoga norma de 2013",
-   "ultima": "2026-12-26T09:15:55.895193+00:00"
+   "ultima": "2026-12-27T09:15:58.178619+00:00"
   },
   "greensavers.sapo.pt": {
    "nome": "SAPO",
@@ -595,7 +557,7 @@
    "ultima": "2026-12-26T09:15:55.895193+00:00"
   }
  },
- "ultima_descoberta": "2026-12-26",
+ "ultima_descoberta": "2026-12-27",
  "enviados": [
   {
    "tipo": "pagina",
@@ -1499,47 +1461,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-25T09:15:59.248167+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 750,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-25T10:15:54.482280+00:00",
    "pesquisas": [
@@ -3410,12 +3331,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-27T09:15:58.178619+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 641,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-27T08:16:06.168498+00:00",
-  "centralpress.pt": "2026-12-27T08:16:06.168498+00:00",
-  "cm-serta.pt": "2026-12-27T08:16:06.168498+00:00"
+  "contaspoupanca.pt": "2026-12-27T09:15:58.178619+00:00",
+  "centralpress.pt": "2026-12-27T09:15:58.178619+00:00",
+  "cm-serta.pt": "2026-12-27T09:15:58.178619+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3424,8 +3388,8 @@
   "centralpress.pt": "2026-12-27T06:15:55.780441+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-27T08:16:06.168498+00:00",
-  "Apoio fundo ambiental": "2026-12-27T08:16:06.168498+00:00"
+  "Sertã": "2026-12-27T09:15:58.178619+00:00",
+  "Apoio fundo ambiental": "2026-12-27T09:15:58.178619+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4088,7 +4052,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-27T08:16:06.168498+00:00",
+   "verificado": "2026-12-27T09:15:58.178619+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4400,7 +4364,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-27T08:16:06.168498+00:00",
+   "verificado": "2026-12-27T09:15:58.178619+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4984,7 +4948,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-27T08:16:06.168498+00:00",
+   "verificado": "2026-12-27T09:15:58.178619+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
