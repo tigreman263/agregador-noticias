@@ -597,15 +597,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-23T22:15:53.971035+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-24T07:15:53.755674+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1494,49 +1485,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T12:16:05.874036+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T12:15:55.991028+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T13:15:51.660260+00:00",
    "pesquisas": [
@@ -3388,12 +3348,62 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T12:16:05.874036+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 321,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 321,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 2
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T11:15:53.134199+00:00",
-  "centralpress.pt": "2026-12-28T11:15:53.134199+00:00",
-  "cm-serta.pt": "2026-12-28T11:15:53.134199+00:00"
+  "contaspoupanca.pt": "2026-12-28T12:16:05.874036+00:00",
+  "centralpress.pt": "2026-12-28T12:16:05.874036+00:00",
+  "cm-serta.pt": "2026-12-28T12:16:05.874036+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3402,8 +3412,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T11:15:53.134199+00:00",
-  "Apoio fundo ambiental": "2026-12-28T11:15:53.134199+00:00"
+  "Sertã": "2026-12-28T12:16:05.874036+00:00",
+  "Apoio fundo ambiental": "2026-12-28T12:16:05.874036+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4066,8 +4076,8 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T11:15:53.134199+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-28T12:16:05.874036+00:00",
+   "falhas": 2,
    "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
@@ -4304,13 +4314,23 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027",
+    "Beira Baixa",
+    "Médio Tejo",
+    "Nacional",
+    "28-12-2026",
+    "No fim do ano, tempo será condicionado por um anticiclone localizado nos Açores",
+    "GNR: Registados 15 mortos na primeira fase da campanha de Natal e Ano Novo",
+    "Beira Baixa",
+    "Nacional",
+    "Médio Tejo",
+    "28-12-2026",
     "VILA DE REI: S. Silvestre chegou, viu e venceu",
     "Vila de Rei",
     "Desporto",
     "Beira Baixa",
     "28-12-2026",
     "Última hora",
-    "600 atletas deram corpo a uma iniciativa que colocou o concelho no pódio",
     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
     "Penamacor",
     "Beira Baixa",
@@ -4359,14 +4379,6 @@
     "Política",
     "23-12-2026",
     "Última hora",
-    "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
-    "Penamacor",
-    "Região",
-    "23-12-2026",
-    "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
-    "Vila Velha de Ródão",
-    "Beira Baixa",
-    "23-12-2026",
     "1",
     "2",
     "3",
@@ -4380,30 +4392,32 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T11:15:53.134199+00:00",
+   "verificado": "2026-12-28T12:16:05.874036+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-28T11:15:53.134199+00:00",
+   "mudou": "2026-12-28T12:16:05.874036+00:00",
    "mudanca": {
     "mais": [
-     "OLEIROS: Entre memórias e elogios ao passado ainda há desafios a vencer",
-     "VILA DE REI: S. Silvestre chegou, viu e venceu",
-     "Última hora",
-     "VILA DE REI: S. Silvestre chegou, viu e venceu",
-     "Vila de Rei",
-     "Desporto",
-     "Última hora",
-     "600 atletas deram corpo a uma iniciativa que colocou o concelho no pódio"
+     "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027",
+     "Médio Tejo",
+     "Nacional",
+     "No fim do ano, tempo será condicionado por um anticiclone localizado nos Açores",
+     "GNR: Registados 15 mortos na primeira fase da campanha de Natal e Ano Novo",
+     "Nacional",
+     "Médio Tejo"
     ],
     "menos": [
-     "Comunidade e vistantes brindados com animação diversa",
-     "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
-     "Proença-a-Nova"
+     "600 atletas deram corpo a uma iniciativa que colocou o concelho no pódio",
+     "PENAMACOR: Presidente da República na cerimónia do Maior Madeiro de Portugal",
+     "Penamacor",
+     "Região",
+     "VILA VELHA DE RÓDÃO: GNR deteve por permanência ilegal no país",
+     "Vila Velha de Ródão"
     ],
-    "n_mais": 8,
-    "n_menos": 3
+    "n_mais": 7,
+    "n_menos": 6
    },
    "via": "site",
    "erro_site": "",
@@ -4973,9 +4987,9 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-28T11:15:53.134199+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-28T12:16:05.874036+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
