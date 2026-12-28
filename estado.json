@@ -21,7 +21,8 @@
   "a8d578c615c14103": "2026-12-26T13:15:51.660260+00:00",
   "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00",
   "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00",
-  "226d178c62412490": "2026-12-28T11:15:53.134199+00:00"
+  "226d178c62412490": "2026-12-28T11:15:53.134199+00:00",
+  "f294f23817dcc532": "2026-12-28T19:16:17.854436+00:00"
  },
  "resumo": [
   {
@@ -72,7 +73,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "1ef7f25deb2d9948",
     "9f6723afe79e3dbf",
     "d9a028ebc9b27fd2",
     "7607f0d295b56dbb",
@@ -91,14 +91,15 @@
     "449b0044b9c121a9",
     "4e91781462f77dac",
     "6f8912db7c83cce6",
-    "c89fe5e21c9910c3"
+    "c89fe5e21c9910c3",
+    "f294f23817dcc532"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-28T09:15:59.402094+00:00"
+   "ultima": "2026-12-28T19:16:17.854436+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -562,7 +563,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T18:15:57.730446+00:00"
+   "ultima": "2026-12-28T19:16:17.854436+00:00"
   },
   "jornaldeleiria.pt": {
    "nome": "Jornal de Leiria",
@@ -574,29 +575,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-28T18:15:57.730446+00:00"
+   "ultima": "2026-12-28T19:16:17.854436+00:00"
   }
  },
  "ultima_descoberta": "2026-12-28",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T11:15:56.902721+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T12:16:11.002481+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-24T12:16:11.002481+00:00",
@@ -1478,49 +1461,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T19:16:17.854436+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "alerta",
+   "ts": "2026-12-28T19:16:17.854436+00:00",
+   "titulo": "SERTÃ: Campanha “Pegada Solidária” apoiou 185 famílias na quadra natalícia",
+   "link": "https://sapo.pt/artigo/serta-campanha-pegada-solidaria-apoiou-185-familias-na-quadra-natalicia-6b32add0a27590ca0e1edd6d",
+   "fonte": "SAPO",
+   "nota": 34.5,
+   "pesquisa": "Sertã"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T19:15:56.283415+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T20:16:15.026042+00:00",
    "pesquisas": [
@@ -3386,12 +3347,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T19:16:17.854436+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 920,
+     "relevantes": 1,
+     "alertas": 1
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 920,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 1,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T18:15:57.730446+00:00",
-  "centralpress.pt": "2026-12-28T18:15:57.730446+00:00",
-  "cm-serta.pt": "2026-12-28T18:15:57.730446+00:00"
+  "contaspoupanca.pt": "2026-12-28T19:16:17.854436+00:00",
+  "centralpress.pt": "2026-12-28T19:16:17.854436+00:00",
+  "cm-serta.pt": "2026-12-28T19:16:17.854436+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3400,8 +3404,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T18:15:57.730446+00:00",
-  "Apoio fundo ambiental": "2026-12-28T18:15:57.730446+00:00"
+  "Sertã": "2026-12-28T19:16:17.854436+00:00",
+  "Apoio fundo ambiental": "2026-12-28T19:16:17.854436+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4064,18 +4068,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T18:15:57.730446+00:00",
+   "verificado": "2026-12-28T19:16:17.854436+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-28T18:15:57.730446+00:00",
+   "mudou": "2026-12-28T19:16:17.854436+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º10/2026"
+     "Resíduos Sólidos Urbanos",
+     "clds 5g",
+     "Junta de Freguesia do Troviscal"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4106,9 +4112,9 @@
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-    "Untitled",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
@@ -4123,6 +4129,7 @@
     "Untitled",
     "Regulamentos",
     "BUPi",
+    "Untitled",
     "Estrutura Orgânica",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
@@ -4140,9 +4147,7 @@
     "Untitled",
     "Untitled",
     "Untitled",
-    "Ação Social e Transporte Escolar Pedidos Online",
     "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Untitled",
     "Contratação Pública",
     "Contactos Úteis",
     "Mandato 2025/2029 EDITAL N.º32/2026",
@@ -4164,7 +4169,6 @@
     "EDITAL N.º 81/2026",
     "História e Caracterização",
     "Tarifas",
-    "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
     "Untitled",
@@ -4178,7 +4182,9 @@
     "União de Freguesias de Cumeada e Marmeleiro",
     "DESPACHO",
     "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Festas e Feiras"
+    "Festas e Feiras",
+    "clds 5g",
+    "Junta de Freguesia do Troviscal"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4388,7 +4394,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T18:15:57.730446+00:00",
+   "verificado": "2026-12-28T19:16:17.854436+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4977,7 +4983,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-28T18:15:57.730446+00:00",
+   "verificado": "2026-12-28T19:16:17.854436+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
