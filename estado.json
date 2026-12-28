@@ -22,56 +22,9 @@
   "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00",
   "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Ministério do Ambiente atribui 15,6 milhões de euros a 39 municípios",
-   "link": "https://sapo.pt/artigo/ministerio-do-ambiente-atribui-15-6-milhoes-de-euros-a-39-municipios-6b310bdf425707e5abe39ad1",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-27T12:57:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "6f8912db7c83cce6"
-   ],
-   "ts": "2026-12-27T13:15:55.181886+00:00"
-  },
-  {
-   "titulo": "Nove municípios do Alentejo vão receber compensações pela instalação de energias renováveis",
-   "link": "https://sapo.pt/artigo/nove-municipios-do-alentejo-vao-receber-compensacoes-pela-instalacao-de-energias-renovaveis-6b310f4d4ecad1b7e5a0644d",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 15.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-27T13:00:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "c89fe5e21c9910c3"
-   ],
-   "ts": "2026-12-27T14:15:55.685115+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-27",
+ "ultimo_resumo": "2026-12-28",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -620,24 +573,6 @@
  },
  "ultima_descoberta": "2026-12-27",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T18:15:55.779844+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T19:15:57.355744+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T21:16:09.362403+00:00",
@@ -1519,49 +1454,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-28T08:15:58.481782+00:00",
+   "titulo": "Ministério do Ambiente atribui 15,6 milhões de euros a 39 municípios",
+   "link": "https://sapo.pt/artigo/ministerio-do-ambiente-atribui-15-6-milhoes-de-euros-a-39-municipios-6b310bdf425707e5abe39ad1",
+   "fonte": "SAPO",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-28T08:15:58.481782+00:00",
+   "titulo": "Nove municípios do Alentejo vão receber compensações pela instalação de energias renováveis",
+   "link": "https://sapo.pt/artigo/nove-municipios-do-alentejo-vao-receber-compensacoes-pela-instalacao-de-energias-renovaveis-6b310f4d4ecad1b7e5a0644d",
+   "fonte": "SAPO",
+   "nota": 15.0,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T08:15:56.508522+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 656,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T09:15:55.895193+00:00",
    "pesquisas": [
@@ -3414,12 +3327,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T08:15:58.481782+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 741,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 641,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 2,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T07:15:54.051484+00:00",
-  "centralpress.pt": "2026-12-28T07:15:54.051484+00:00",
-  "cm-serta.pt": "2026-12-28T07:15:54.051484+00:00"
+  "contaspoupanca.pt": "2026-12-28T08:15:58.481782+00:00",
+  "centralpress.pt": "2026-12-28T08:15:58.481782+00:00",
+  "cm-serta.pt": "2026-12-28T08:15:58.481782+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3428,8 +3384,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T07:15:54.051484+00:00",
-  "Apoio fundo ambiental": "2026-12-28T07:15:54.051484+00:00"
+  "Sertã": "2026-12-28T08:15:58.481782+00:00",
+  "Apoio fundo ambiental": "2026-12-28T08:15:58.481782+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4092,7 +4048,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T07:15:54.051484+00:00",
+   "verificado": "2026-12-28T08:15:58.481782+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4402,7 +4358,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T07:15:54.051484+00:00",
+   "verificado": "2026-12-28T08:15:58.481782+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4986,7 +4942,7 @@
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
    ],
-   "verificado": "2026-12-28T07:15:54.051484+00:00",
+   "verificado": "2026-12-28T08:15:58.481782+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
