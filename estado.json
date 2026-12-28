@@ -20,9 +20,34 @@
   "4e91781462f77dac": "2026-12-24T14:15:52.354678+00:00",
   "a8d578c615c14103": "2026-12-26T13:15:51.660260+00:00",
   "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00",
-  "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00"
+  "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00",
+  "226d178c62412490": "2026-12-28T11:15:53.134199+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTNVRTdYTG5weG1UdlM5VU1GOWJyamtTWmZCanpRYWd2T2FoSnE2LW5tNFB2Y1NPU3Vqb1JhMjFCMTUxSVRfci1CSVEya2VuV3B2Q2lHQmp5SkYyNy1RUkhCQUFFcGNTV00yYkhnTXhNT2dqcXZxdmhoVElvY3hJaXc1QnROcUQtSnpGNnp2ak1Ca0JDWTQ2c0xnZlI5cU0?oc=5",
+   "dominio": "jornaldeleiria.pt",
+   "fonte": "Jornal de Leiria",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-28T09:44:00+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "226d178c62412490"
+   ],
+   "ts": "2026-12-28T11:15:53.134199+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-28",
  "sugeridas": {},
@@ -553,20 +578,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T10:15:55.464945+00:00"
+   "ultima": "2026-12-28T11:15:53.134199+00:00"
+  },
+  "jornaldeleiria.pt": {
+   "nome": "Jornal de Leiria",
+   "site": "https://www.jornaldeleiria.pt",
+   "ids": [
+    "226d178c62412490"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
+   "ultima": "2026-12-28T11:15:53.134199+00:00"
   }
  },
  "ultima_descoberta": "2026-12-28",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T22:15:53.971035+00:00",
-   "titulo": "Mudou: Junta freguesia",
-   "link": "https://www.jf-cernachebonjardim.pt/",
-   "fonte": "jf-cernachebonjardim.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T22:15:53.971035+00:00",
@@ -1457,52 +1485,18 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T11:15:53.134199+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T11:15:55.235153+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T12:15:55.991028+00:00",
    "pesquisas": [
@@ -3351,12 +3345,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T11:15:53.134199+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 641,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 741,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T10:15:55.464945+00:00",
-  "centralpress.pt": "2026-12-28T10:15:55.464945+00:00",
-  "cm-serta.pt": "2026-12-28T10:15:55.464945+00:00"
+  "contaspoupanca.pt": "2026-12-28T11:15:53.134199+00:00",
+  "centralpress.pt": "2026-12-28T11:15:53.134199+00:00",
+  "cm-serta.pt": "2026-12-28T11:15:53.134199+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3365,8 +3402,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T10:15:55.464945+00:00",
-  "Apoio fundo ambiental": "2026-12-28T10:15:55.464945+00:00"
+  "Sertã": "2026-12-28T11:15:53.134199+00:00",
+  "Apoio fundo ambiental": "2026-12-28T11:15:53.134199+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4029,9 +4066,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T10:15:55.464945+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-28T11:15:53.134199+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-28T10:15:55.464945+00:00",
@@ -4236,6 +4273,7 @@
     "VILA DE REI: As conquistas e os desafios do interior 50 anos depois",
     "FIGUEIRÓ DOS VINHOS: Das estradas de terra ao futuro em meio século de democracia",
     "SERTÃ/Troviscal: Uma freguesia com desafios, onde as oportunidades estão à espreita",
+    "OLEIROS: Entre memórias e elogios ao passado ainda há desafios a vencer",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4254,6 +4292,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "VILA DE REI: S. Silvestre chegou, viu e venceu",
+    "Última hora",
     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
     "Última hora",
     "SERTÃ: Cumeada reativa tradição com objetivo solidário",
@@ -4264,11 +4304,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "VILA DE REI: S. Silvestre chegou, viu e venceu",
+    "Vila de Rei",
+    "Desporto",
+    "Beira Baixa",
+    "28-12-2026",
+    "Última hora",
+    "600 atletas deram corpo a uma iniciativa que colocou o concelho no pódio",
     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
     "Penamacor",
     "Beira Baixa",
     "26-12-2026",
-    "Comunidade e vistantes brindados com animação diversa",
     "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
     "Vila de Rei",
     "Beira Baixa",
@@ -4321,10 +4367,6 @@
     "Vila Velha de Ródão",
     "Beira Baixa",
     "23-12-2026",
-    "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
-    "Proença-a-Nova",
-    "Beira Baixa",
-    "23-12-2026",
     "1",
     "2",
     "3",
@@ -4338,21 +4380,30 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T10:15:55.464945+00:00",
+   "verificado": "2026-12-28T11:15:53.134199+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-28T07:15:54.051484+00:00",
+   "mudou": "2026-12-28T11:15:53.134199+00:00",
    "mudanca": {
     "mais": [
-     "segunda-feira, 28 dezembro 2026"
+     "OLEIROS: Entre memórias e elogios ao passado ainda há desafios a vencer",
+     "VILA DE REI: S. Silvestre chegou, viu e venceu",
+     "Última hora",
+     "VILA DE REI: S. Silvestre chegou, viu e venceu",
+     "Vila de Rei",
+     "Desporto",
+     "Última hora",
+     "600 atletas deram corpo a uma iniciativa que colocou o concelho no pódio"
     ],
     "menos": [
-     "domingo, 27 dezembro 2026"
+     "Comunidade e vistantes brindados com animação diversa",
+     "PROENÇA-A-NOVA: IMI mantém-se no mínimo legal e participação variável no IRS desce",
+     "Proença-a-Nova"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 8,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4922,7 +4973,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-28T10:15:55.464945+00:00",
+   "verificado": "2026-12-28T11:15:53.134199+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
