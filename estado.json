@@ -99,7 +99,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-28T21:15:54.728323+00:00"
+   "ultima": "2026-12-28T22:15:55.061320+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -563,7 +563,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T21:15:54.728323+00:00"
+   "ultima": "2026-12-28T22:15:55.061320+00:00"
   },
   "jornaldeleiria.pt": {
    "nome": "Jornal de Leiria",
@@ -575,38 +575,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-28T21:15:54.728323+00:00"
+   "ultima": "2026-12-28T22:15:55.061320+00:00"
   }
  },
  "ultima_descoberta": "2026-12-28",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T13:15:55.640212+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T13:15:55.640212+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T14:15:52.354678+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-24T15:15:57.813824+00:00",
@@ -1479,54 +1452,36 @@
    "fonte": "cm-serta.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T22:15:55.061320+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T22:15:55.061320+00:00",
+   "titulo": "Mudou: Junta freguesia",
+   "link": "https://www.jf-cernachebonjardim.pt/",
+   "fonte": "jf-cernachebonjardim.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T22:15:55.061320+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T22:16:12.733594+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 821,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 921,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 4,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T23:16:20.674462+00:00",
    "pesquisas": [
@@ -3385,12 +3340,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T22:15:55.061320+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 745,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 745,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T21:15:54.728323+00:00",
-  "centralpress.pt": "2026-12-28T21:15:54.728323+00:00",
-  "cm-serta.pt": "2026-12-28T21:15:54.728323+00:00"
+  "contaspoupanca.pt": "2026-12-28T22:15:55.061320+00:00",
+  "centralpress.pt": "2026-12-28T22:15:55.061320+00:00",
+  "cm-serta.pt": "2026-12-28T22:15:55.061320+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3399,8 +3395,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T21:15:54.728323+00:00",
-  "Apoio fundo ambiental": "2026-12-28T21:15:54.728323+00:00"
+  "Sertã": "2026-12-28T22:15:55.061320+00:00",
+  "Apoio fundo ambiental": "2026-12-28T22:15:55.061320+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4063,122 +4059,129 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T21:15:54.728323+00:00",
+   "verificado": "2026-12-28T22:15:55.061320+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-28T21:15:54.728323+00:00",
+   "mudou": "2026-12-28T22:15:55.061320+00:00",
    "mudanca": {
     "mais": [
-     "Ação Social e Transporte Escolar Pedidos Online",
-     "Ficha técnica"
+     "Câmara Municipal",
+     "Informação Geográfica",
+     "Resíduos Sólidos Urbanos",
+     "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
+     "Vespas",
+     "Impostos e Taxas Municipais",
+     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
+     "Freguesias",
+     "Notícias"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 9,
     "n_menos": 0
    },
    "linhas_google": [
     "Untitled",
+    "Login",
+    "Sugestões e Reclamações",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
+    "Projetos Cofinanciados",
+    "Requerimentos",
+    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Câmara Municipal da Sertã — Início",
+    "Revisão do PDM da Sertã mais perto da conclusão",
+    "Espaços Museológicos",
     "Serviços Online",
+    "Untitled",
     "Abastecimento de água",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
+    "Untitled",
+    "EDITAL N.º 15 / 2026",
+    "Espaços de Cowork e Incubação",
     "Login",
+    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "XIV Rali Histórico Vila da Sertã",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "Atendimento no Município para apoio após a Tempestade Kristin",
+    "Untitled",
     "Eventos Futuros",
+    "Regulamentos",
+    "Calendário de Reuniões",
+    "BUPi",
+    "Desporto",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
+    "Câmara Municipal",
     "Praias Fluviais, Zonas de Lazer e Piscinas",
+    "Conselho Municipal de Educação",
     "Mercados e Feiras",
     "Percursos Pedestres",
+    "Estrutura Orgânica",
     "Procedimentos Concursais",
     "Biblioteca Municipal Padre Manuel Antunes",
+    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
+    "Mapa de Pessoal",
     "Equipamentos Desportivos",
+    "Planos",
     "Bolsas de Estudo",
     "Casa de Espetáculos e Cultura da Sertã",
     "Junta de Freguesia de Pedrógão Pequeno",
+    "Tarifas",
     "Turismo",
+    "Informação Geográfica",
     "Contactos da Câmara Municipal",
+    "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
+    "Assembleia Municipal da Sertã",
+    "Informação Geográfica Urbanismo",
     "Câmara Municipal",
     "CONTRATO FORNECIMENTO DE ÁGUA / SERVIÇOS DE SANEAMENTO E R.S.U.",
+    "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Programa Férias Ativas abre candidaturas para monitores",
+    "Editais / Avisos",
+    "Resíduos Sólidos Urbanos",
+    "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Contactos",
+    "Visita guiada à Vila de Pedrógão Pequeno",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "Untitled",
-    "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Untitled",
-    "Revisão do PDM da Sertã mais perto da conclusão",
-    "Espaços Museológicos",
-    "Untitled",
-    "Untitled",
-    "EDITAL N.º 15 / 2026",
-    "A Comarca da Sertã nº931 20-10-1953",
-    "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
-    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-    "EDITAL N.º 79 / 2026",
-    "Untitled",
-    "Regulamentos",
-    "BUPi",
-    "Estrutura Orgânica",
-    "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
-    "Planos",
-    "Mandato 2025/2029 EDITAL N.º156/2025",
-    "CADERNO DE ENCARGOS",
-    "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
-    "Férias Ativas de Natal – inscrições já se encontram abertas",
-    "Editais / Avisos",
-    "Login",
-    "Serviço de Atendimento e Acompanhamento Social (SAAS)",
-    "Sugestões e Reclamações",
-    "Projetos Cofinanciados",
-    "Requerimentos",
-    "Untitled",
-    "Untitled",
+    "União de Freguesias de Cumeada e Marmeleiro",
     "Untitled",
     "Ação Social e Transporte Escolar Pedidos Online",
-    "Mandato 2025/2029 EDITAL N.º134/2025",
-    "Untitled",
     "Contratação Pública",
     "Contactos Úteis",
+    "Festas e Feiras",
     "Mandato 2025/2029 EDITAL N.º32/2026",
-    "Espaços de Cowork e Incubação",
-    "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
+    "A Comarca da Sertã nº931 20-10-1953",
     "BiblioAndante",
-    "RESERVA DO PAVILHÃO DESPORTIVO",
+    "EDITAL N.º 79 / 2026",
     "Ficha técnica",
-    "Calendário de Reuniões",
+    "AIGP 2.0: Sertã inicia atendimento aos proprietários para apresentação de candidatura a apoios para limpeza florestal",
     "Eventos Literários",
-    "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
+    "Vespas",
     "Bolsas de Estudo do Município da Sertã com novas normas",
-    "AIGP 2.0/OIGP 2.0 - TEMPESTADE KRISTIN CANDIDATURA A APOIOS FINANCEIROS RESULTANTES DAS COMUNICAÇÕES DE COMPROMISSO DE EXECUÇ",
-    "Conselho Municipal de Educação",
-    "CERTIDÃO COMPROVATIVA DE DESPESAS ESCOLARES",
-    "Mapa de Pessoal",
+    "Impostos e Taxas Municipais",
+    "Untitled",
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
     "Modalidades Ginásio Municipal",
-    "EDITAL N.º 81/2026",
     "História e Caracterização",
-    "Tarifas",
-    "Ficha técnica",
+    "Freguesias",
+    "Mandato 2025/2029 EDITAL N.º156/2025",
+    "Notícias",
+    "CADERNO DE ENCARGOS",
     "Assembleia Municipal Jovem",
-    "Assembleia Municipal da Sertã",
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
-    "Mandato 2025/2529 EDITAL N.º153/2025",
-    "Visita guiada à Vila de Pedrógão Pequeno",
     "EDITAL N.º10/2026",
+    "Untitled",
     "Academia Sénior",
-    "Caderno de Encargos.odt",
-    "União de Freguesias de Cumeada e Marmeleiro",
-    "DESPACHO",
-    "Ginástica Sénior chega a todas as freguesias do concelho da Sertã",
-    "Festas e Feiras"
+    "Untitled",
+    "Mandato 2025/2029 EDITAL N.º134/2025",
+    "Untitled",
+    "Ginástica Sénior chega a todas as freguesias do concelho da Sertã"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4388,7 +4391,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T21:15:54.728323+00:00",
+   "verificado": "2026-12-28T22:15:55.061320+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4741,8 +4744,8 @@
     "no Facebook: Edital: Edital - Instalação da Nova Assembleia de Freguesia para o Quadriénio 2025/2029",
     "Ver mais →",
     "Edital: Edital - Instalação da Nova Assembleia de Freguesia para o Quadriénio 2025/2029",
-    "Siga-nos no facebook",
-    "Siga-nos no instagram",
+    "Siga-nos no Facebook",
+    "Siga-nos no Instagram",
     "Onde votar?",
     "Aceder",
     "Dia da Defesa Nacional",
@@ -4817,61 +4820,25 @@
     "Autarquia",
     "Informações"
    ],
-   "verificado": "2026-12-27T22:16:10.694054+00:00",
+   "verificado": "2026-12-28T22:15:55.061320+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-06T12:16:27.716358+00:00",
    "via": "site",
    "erro_site": "",
-   "mudou": "2026-12-23T22:15:53.971035+00:00",
+   "mudou": "2026-12-28T22:15:55.061320+00:00",
    "mudanca": {
     "mais": [
-     "Saltar para o conteúdo",
-     "*",
-     ", chamada para a rede fixa nacional",
-     "União das Freguesias de Cernache",
-     "do Bonjardim, Nesperal e Palhais",
-     "Início",
-     "Freguesia",
-     "História",
-     "Heráldica",
-     "Galeria",
-     "Caracterização",
-     "Empresas",
-     "Instituições",
-     "Locais a Visitar",
-     "Onde Comer",
-     "Onde Dormir",
-     "Paróquia",
-     "Autarquia",
-     "Geral",
-     "Geral"
+     "Siga-nos no Facebook",
+     "Siga-nos no Instagram"
     ],
     "menos": [
-     "União das Freguesias de Cernache do Bonjardim, Nesperal e Palhais",
-     "União das Freguesias de Cernache do Bonjardim, Nesperal e Palhais",
-     "Área Reservada",
-     "Ver mais...",
-     "Ver mais...",
-     "Nos dias 25 e 26 de abril, a vila de Cernache do Bonjardim volta a reunir-se para assinalar o 17º aniversário da Canonização de São Nuno de Santa Maria.Na sequência da tempestade que recentemente assolou a região, a celebração deste ano será mais simples e recolhida, privilegiando a vertente religiosa e institucional, num ambiente de fé, oração e respeito pela tradição que honra o Santo Condestável.A Romaria a São Nuno de Santa Maria&nbsp;inicia-se a&nbsp;25 de abril&nbsp;(sábado) pelas&nbsp;21 horas, com a&nbsp;Procissão das Velas e Vigília a S. Nuno de Santa Maria, a partir da&nbsp;Igreja Matriz de Cernache do Bonjardim. No dia seguinte,&nbsp;26 de abril, as celebrações arrancam às&nbsp;9h30&nbsp;com a&nbsp;Romagem das Capelanias&nbsp;do concelho até à&nbsp;rotunda da Estátua de Nuno Álvares Pereira, em&nbsp;Cernache do Bonjardim, local onde, às&nbsp;10h30, decorrerá o&nbsp;Hastear da Bandeira Nacional. Este momento contará com o acompanhamento musical da&nbsp;Filarmónica União Sertaginense&nbsp;e com a participação dos&nbsp;Bombeiros Voluntários de Cernache do Bonjardim&nbsp;e da&nbsp;GNR&nbsp;da Sertã. A procissão com as capelanias procede até à&nbsp;Igreja Matriz de Cernache do Bonjardim&nbsp;para, às&nbsp;11 horas, se celebrar a&nbsp;Eucaristia Dominical de Ação de Graças a S. Nuno de Santa Maria. Segue-se o&nbsp;cortejo até aos Paços do Bonjardim, marcando assim o encerramento simbólico e devoto desta Romaria. Refira-se que alguns momentos da romaria poderão provocar alguns condicionamentos no trânsito.Nascido a 24 de junho de 1360 em Cernache do Bonjardim,&nbsp;D. Nuno Álvares Pereira&nbsp;foi um intrépido cavaleiro e autor de várias façanhas militares. Foi uma figura central no reino português e um dos homens mais poderosos do país. Na última década da sua vida, abdicou de todos os seus títulos e propriedades, entrou para o Convento do Carmo, em Lisboa, e aqui iniciou uma vida dedicada à caridade, onde passou a chamar-se&nbsp;Frei Nuno de Santa Maria. Ainda em vida foi chamado de&nbsp;Santo Condestável&nbsp;pelo povo. Morreu a 1 de novembro de 1431 e, em 1918, foi beatificado pelo Papa Bento XV. A sua canonização como&nbsp;São Nuno de Santa Maria&nbsp;aconteceu em 2009 pelo Papa Bento XVI que lembrou uma \"figura exemplar” destacando a sua “vida de fé e oração em contextos aparentemente pouco favoráveis à mesma, sendo a prova de que em qualquer situação, mesmo de carácter militar e bélico, é possível atuar e realizar os valores e princípios da vida cristã\".A&nbsp;Romaria a São Nuno de Santa Maria&nbsp;é organizada pela Câmara Municipal da Sertã em parceria com a Paróquia de Cernache do Bonjardim e a União de Freguesias de Cernache do Bonjardim, Nesperal e Palhais.",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "Na passada semana foram confirmados 6 novos focos de infeção por vírus da Gripe Aviária de Alta Patogenicidade (GAAP) do subtipo H5N1 em Portugal.Entre estes, destaca-se um foco no concelho vizinho de Ferreira do Zêzere, cujas zonas de restrição abrangem o concelho da Sertã, em particular as Freguesias do Castelo e da União de Freguesias de Cernache do Bonjardim, Nesperal e Palhais.Com o objetivo de proteger a saúde animal e a saúde pública, mantém-se:- Confinamento obrigatório de todas as aves domésticas em território continental, evitando contacto com aves selvagens;- Proibição de eventos, exposições e concursos de aves em cativeiro, incluindo aves ornamentais e exóticas;- Proibição de ajuntamentos de aves domésticas em feiras e mercados, exceto quando cumpridas rigorosamente as condições de biossegurança;- Obrigação de reportar qualquer mortalidade ou morbilidade anormal nas aves domésticas.Estas medidas permanecem em vigor, pelo menos, até 22 de dezembro de 2025.&nbsp;Consulte o Edital n.º 38 da DGAV em: https://www.dgav.pt/.../2025/11/Edital-38-GAAP-22112025.pdfContamos com a colaboração de todos na divulgação desta informação essencial para a proteção das aves e da população.",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "Ver mais...",
-     "01-01-2020",
-     "31 foto(s)",
-     "Ver Mais"
+     "Siga-nos no facebook",
+     "Siga-nos no instagram"
     ],
-    "n_mais": 145,
-    "n_menos": 34
+    "n_mais": 2,
+    "n_menos": 2
    }
   },
   "https://contaspoupanca.pt/": {
@@ -4881,10 +4848,9 @@
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Simulador de Juros compostos",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
-    "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto",
-    "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Bolsa esta semana: Lisboa sobe 3,7% e toca máximos de 2008",
     "PPR",
+    "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (21 a 27 de dezembro)",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
@@ -4911,13 +4877,13 @@
     "Tem eletricidade bi-horária? As horas mais baratas vão mudar a partir de 2027",
     "Euribor sobe em todos os prazos e taxa a seis meses passa os 3%",
     "Evitar erros nas férias e poupar nas mais-valias: os dois podcasts da semana",
-    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Subscrever Newsletter",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
+    "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
     "Simulador de IRS: Quanto devolve o seu município?",
@@ -4975,18 +4941,19 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-28T21:15:54.728323+00:00",
+   "verificado": "2026-12-28T22:15:55.061320+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-28T18:15:57.730446+00:00",
+   "mudou": "2026-12-28T22:15:55.061320+00:00",
    "mudanca": {
     "mais": [
-     "Bolsa esta semana: Lisboa sobe 3,7% e toca máximos de 2008"
+     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
     ],
     "menos": [],
     "n_mais": 1,
