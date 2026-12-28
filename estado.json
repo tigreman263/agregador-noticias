@@ -562,7 +562,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T15:16:11.725557+00:00"
+   "ultima": "2026-12-28T16:16:04.998391+00:00"
   },
   "jornaldeleiria.pt": {
    "nome": "Jornal de Leiria",
@@ -574,20 +574,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-28T15:16:11.725557+00:00"
+   "ultima": "2026-12-28T16:16:04.998391+00:00"
   }
  },
  "ultima_descoberta": "2026-12-28",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T08:16:17.208990+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "resumo",
    "ts": "2026-12-24T08:16:17.208990+00:00",
@@ -1478,50 +1469,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T16:16:04.998391+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T16:15:56.470328+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T17:15:56.611146+00:00",
    "pesquisas": [
@@ -3383,12 +3342,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T16:16:04.998391+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 825,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 925,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T15:16:11.725557+00:00",
-  "centralpress.pt": "2026-12-28T15:16:11.725557+00:00",
-  "cm-serta.pt": "2026-12-28T15:16:11.725557+00:00"
+  "contaspoupanca.pt": "2026-12-28T16:16:04.998391+00:00",
+  "centralpress.pt": "2026-12-28T16:16:04.998391+00:00",
+  "cm-serta.pt": "2026-12-28T16:16:04.998391+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3397,8 +3401,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T15:16:11.725557+00:00",
-  "Apoio fundo ambiental": "2026-12-28T15:16:11.725557+00:00"
+  "Sertã": "2026-12-28T16:16:04.998391+00:00",
+  "Apoio fundo ambiental": "2026-12-28T16:16:04.998391+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4061,7 +4065,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T15:16:11.725557+00:00",
+   "verificado": "2026-12-28T16:16:04.998391+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4287,6 +4291,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+    "Última hora",
     "VILA DE REI: S. Silvestre chegou, viu e venceu",
     "Última hora",
     "PEDRÓGÃO GRANDE: Orçamento de 18,9 milhões de euros para 2027",
@@ -4299,11 +4305,21 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+    "Cernache do Bonjardim",
+    "Sertã",
+    "Proença-a-Nova",
+    "Oleiros",
+    "Vila de Rei",
+    "Vila Velha de Ródão",
+    "Beira Baixa",
+    "28-12-2026",
+    "Última hora",
+    "Em resposta ao deputado Diogo Matias (PSD), o secretário executivo João Carvalhinho detalhou critérios de distribuição",
     "PAMPILHOSA DA SERRA: Dois dias de passeio micológico para descobrir segredos da floresta",
     "Pampilhosa da Serra",
     "Região",
     "28-12-2026",
-    "Dias 16 e 17 de janeiro de 2027. Inscrições para almoço até dia 15",
     "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027",
     "Beira Baixa",
     "Médio Tejo",
@@ -4356,11 +4372,6 @@
     "Beira Baixa",
     "Saúde",
     "24-12-2026",
-    "SERTÃ: Cumeada reativa tradição com objetivo solidário",
-    "Sertã",
-    "Beira Baixa",
-    "24-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4374,30 +4385,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T15:16:11.725557+00:00",
+   "verificado": "2026-12-28T16:16:04.998391+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-28T13:15:53.344513+00:00",
+   "mudou": "2026-12-28T16:16:04.998391+00:00",
    "mudanca": {
     "mais": [
-     "PAMPILHOSA DA SERRA: Dois dias de passeio micológico para descobrir segredos da floresta",
-     "Pampilhosa da Serra",
-     "Região",
-     "Dias 16 e 17 de janeiro de 2027. Inscrições para almoço até dia 15"
+     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+     "Cernache do Bonjardim",
+     "Proença-a-Nova",
+     "Oleiros",
+     "Vila de Rei",
+     "Vila Velha de Ródão",
+     "Em resposta ao deputado Diogo Matias (PSD), o secretário executivo João Carvalhinho detalhou critérios de distribuição"
     ],
     "menos": [
-     "No fim do ano, tempo será condicionado por um anticiclone localizado nos Açores",
-     "SERTÃ: Última Assembleia Municipal do ano",
-     "Sertã",
-     "Cernache do Bonjardim",
-     "Beira Baixa",
-     "Política",
-     "Última hora"
+     "Dias 16 e 17 de janeiro de 2027. Inscrições para almoço até dia 15",
+     "SERTÃ: Cumeada reativa tradição com objetivo solidário"
     ],
-    "n_mais": 4,
-    "n_menos": 7
+    "n_mais": 8,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4967,7 +4977,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-28T15:16:11.725557+00:00",
+   "verificado": "2026-12-28T16:16:04.998391+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
