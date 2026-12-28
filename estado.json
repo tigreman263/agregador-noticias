@@ -73,7 +73,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-27T14:15:55.685115+00:00"
+   "ultima": "2026-12-28T09:15:59.402094+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -199,21 +199,6 @@
    ],
    "exemplo": "Vale Eficiência II: famílias começam a receber e-mails para obter 1.599 euros. Há novos prazos e condições",
    "ultima": "2026-12-01T09:16:14.121053+00:00"
-  },
-  "sicnoticias.pt": {
-   "nome": "SIC Notícias",
-   "site": "https://sicnoticias.pt",
-   "ids": [
-    "b49828abc5664c4e",
-    "eb5fa106f83d6962",
-    "27d383339cd74dfb",
-    "d9a028ebc9b27fd2"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Vale Eficiência: família elegíveis que tinham ficado de fora contactadas para confirmar interesse",
-   "ultima": "2026-11-28T09:15:46.876495+00:00"
   },
   "avozdoalgarve.pt": {
    "nome": "A voz do Algarve",
@@ -520,7 +505,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-27T09:15:58.178619+00:00"
+   "ultima": "2026-12-28T09:15:59.402094+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -544,7 +529,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "COEMA do Amapá aprova novo manual do fundo ambiental FERMA e revoga norma de 2013",
-   "ultima": "2026-12-27T09:15:58.178619+00:00"
+   "ultima": "2026-12-28T09:15:59.402094+00:00"
   },
   "greensavers.sapo.pt": {
    "nome": "SAPO",
@@ -568,20 +553,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T07:15:54.051484+00:00"
+   "ultima": "2026-12-28T09:15:59.402094+00:00"
   }
  },
- "ultima_descoberta": "2026-12-27",
+ "ultima_descoberta": "2026-12-28",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-23T21:16:09.362403+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-23T22:15:53.971035+00:00",
@@ -1472,52 +1448,18 @@
    "fonte": "SAPO",
    "nota": 15.0,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-28T09:15:59.402094+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-26T09:15:55.895193+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-26T10:15:56.693054+00:00",
    "pesquisas": [
@@ -3370,12 +3312,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-28T09:15:59.402094+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-28T08:15:58.481782+00:00",
-  "centralpress.pt": "2026-12-28T08:15:58.481782+00:00",
-  "cm-serta.pt": "2026-12-28T08:15:58.481782+00:00"
+  "contaspoupanca.pt": "2026-12-28T09:15:59.402094+00:00",
+  "centralpress.pt": "2026-12-28T09:15:59.402094+00:00",
+  "cm-serta.pt": "2026-12-28T09:15:59.402094+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3384,8 +3366,8 @@
   "centralpress.pt": "2026-12-28T07:15:53.788668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-28T08:15:58.481782+00:00",
-  "Apoio fundo ambiental": "2026-12-28T08:15:58.481782+00:00"
+  "Sertã": "2026-12-28T09:15:59.402094+00:00",
+  "Apoio fundo ambiental": "2026-12-28T09:15:59.402094+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4048,7 +4030,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-28T08:15:58.481782+00:00",
+   "verificado": "2026-12-28T09:15:59.402094+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4358,7 +4340,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-28T08:15:58.481782+00:00",
+   "verificado": "2026-12-28T09:15:59.402094+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4842,6 +4824,7 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "Pensões devem subir até 3,4% em janeiro de 2027: simule quanto vai receber a mais",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Simulador de apoio para os carros elétricos",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
@@ -4939,23 +4922,21 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-28T08:15:58.481782+00:00",
+   "verificado": "2026-12-28T09:15:59.402094+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-28T07:15:54.051484+00:00",
+   "mudou": "2026-12-28T09:15:59.402094+00:00",
    "mudanca": {
     "mais": [
-     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
-     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança"
+     "Pensões devem subir até 3,4% em janeiro de 2027: simule quanto vai receber a mais"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
