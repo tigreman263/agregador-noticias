@@ -23,7 +23,8 @@
   "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00",
   "226d178c62412490": "2026-12-28T11:15:53.134199+00:00",
   "f294f23817dcc532": "2026-12-28T19:16:17.854436+00:00",
-  "b0d6468119aa619c": "2026-12-29T09:00:58.143974+00:00"
+  "b0d6468119aa619c": "2026-12-29T09:00:58.143974+00:00",
+  "feadf5947189a919": "2026-12-29T12:00:59.547993+00:00"
  },
  "resumo": [
   {
@@ -48,6 +49,29 @@
     "b0d6468119aa619c"
    ],
    "ts": "2026-12-29T09:00:58.143974+00:00"
+  },
+  {
+   "titulo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUkVBdHlFUGt0cEhfSHpwMlI5V3EyRGxnOVptZTJLdUUweDR3TlphTW5SUnZpempXSi1NUnZCT3Jvalk4OG85dVcxSFFfUl9la0Etb2xKV1FrcnVJZGhCdVE4cW95UFJPVXBycjFPa1R6MFpLNDVwQnA2LTBnZmV5ekc2N084VmtzMWZxd1NMOXRHa3BvR19zRGFwNVNsVFNVckFSZ0U0VkY4aWR6Z3d0T2d1aUg1LTMy?oc=5",
+   "dominio": "construir.pt",
+   "fonte": "Jornal CONSTRUIR",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-29T10:30:23+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "feadf5947189a919"
+   ],
+   "ts": "2026-12-29T12:00:59.547993+00:00"
   }
  ],
  "adiados": [],
@@ -564,7 +588,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-29T11:01:01.227547+00:00"
+   "ultima": "2026-12-29T12:00:59.547993+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -576,20 +600,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-29T11:01:01.227547+00:00"
+   "ultima": "2026-12-29T12:00:59.547993+00:00"
+  },
+  "construir.pt": {
+   "nome": "Jornal CONSTRUIR",
+   "site": "https://construir.pt",
+   "ids": [
+    "feadf5947189a919"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
+   "ultima": "2026-12-29T12:00:59.547993+00:00"
   }
  },
  "ultima_descoberta": "2026-12-29",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T21:15:57.334920+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-24T22:15:56.087800+00:00",
@@ -1480,54 +1507,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-29T12:00:59.547993+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-27T12:16:15.131478+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 821,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 921,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-27T13:15:55.181886+00:00",
    "pesquisas": [
@@ -3389,12 +3380,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-29T12:00:59.547993+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 548,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 748,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-29T11:01:01.227547+00:00",
-  "centralpress.pt": "2026-12-29T11:01:01.227547+00:00",
-  "cm-serta.pt": "2026-12-29T11:01:01.227547+00:00"
+  "contaspoupanca.pt": "2026-12-29T12:00:59.547993+00:00",
+  "centralpress.pt": "2026-12-29T12:00:59.547993+00:00",
+  "cm-serta.pt": "2026-12-29T12:00:59.547993+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3403,8 +3438,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-29T11:01:01.227547+00:00",
-  "Apoio fundo ambiental": "2026-12-29T11:01:01.227547+00:00"
+  "Sertã": "2026-12-29T12:00:59.547993+00:00",
+  "Apoio fundo ambiental": "2026-12-29T12:00:59.547993+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4067,7 +4102,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-29T11:01:01.227547+00:00",
+   "verificado": "2026-12-29T12:00:59.547993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4391,7 +4426,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-29T11:01:01.227547+00:00",
+   "verificado": "2026-12-29T12:00:59.547993+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4851,11 +4886,11 @@
     "Pensões devem subir até 3,4% em janeiro de 2027: simule quanto vai receber a mais",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
-    "Bolsa esta semana: Lisboa sobe 3,7% e toca máximos de 2008",
     "PPR",
     "Ganhamos acima da média, mas vivemos sempre a contar tostões (O episódio mais ouvido de 2026)",
     "Ataque à CGD: Governo dá mais três dias para pagar ao Fisco sem multas. Saiba quem é abrangido",
     "Última Hora: Segurança Social dá mais uma semana aos recibos verdes afetados pelo ataque à Caixa",
+    "Podcast",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
@@ -4871,7 +4906,6 @@
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
-    "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Subscrever Newsletter “Contas-poupança”",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
     "VÍDEO - IRS Jovem: O que mudou e como pode ganhar mais dinheiro em 2025",
@@ -4946,21 +4980,23 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-29T11:01:01.227547+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-29T12:00:59.547993+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-29T09:00:58.143974+00:00",
+   "mudou": "2026-12-29T12:00:59.547993+00:00",
    "mudanca": {
     "mais": [
-     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”"
+     "Podcast",
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
