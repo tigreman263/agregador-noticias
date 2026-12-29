@@ -124,7 +124,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-29T15:00:59.152207+00:00"
+   "ultima": "2026-12-29T16:01:21.348155+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -617,15 +617,6 @@
  },
  "ultima_descoberta": "2026-12-29",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-25T08:15:54.137695+00:00",
-   "titulo": "REGIÃO: CIM Viseu Dão Lafões assina protocolo para reforçar recolha seletiva e reciclagem de resíduos orgânicos",
-   "link": "https://sapo.pt/artigo/regiao-cim-viseu-dao-lafoes-assina-protocolo-para-reforcar-recolha-seletiva-e-reciclagem-de-residuos-organicos-6b2d225d425707e5ab935108",
-   "fonte": "SAPO",
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-25T09:15:59.248167+00:00",
@@ -1516,59 +1507,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-29T16:01:21.348155+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-27T16:16:14.759284+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 321,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 321,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertagin",
-    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efi",
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 2
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-27T17:16:12.046893+00:00",
    "pesquisas": [
@@ -3432,12 +3382,58 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-29T16:01:21.348155+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 735,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 635,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-29T15:00:59.152207+00:00",
-  "centralpress.pt": "2026-12-29T15:00:59.152207+00:00",
-  "cm-serta.pt": "2026-12-29T15:00:59.152207+00:00"
+  "contaspoupanca.pt": "2026-12-29T16:01:21.348155+00:00",
+  "centralpress.pt": "2026-12-29T16:01:21.348155+00:00",
+  "cm-serta.pt": "2026-12-29T16:01:21.348155+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3446,8 +3442,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-29T15:00:59.152207+00:00",
-  "Apoio fundo ambiental": "2026-12-29T15:00:59.152207+00:00"
+  "Sertã": "2026-12-29T16:01:21.348155+00:00",
+  "Apoio fundo ambiental": "2026-12-29T16:01:21.348155+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4110,7 +4106,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-29T15:00:59.152207+00:00",
+   "verificado": "2026-12-29T16:01:21.348155+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4125,6 +4121,7 @@
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
@@ -4223,8 +4220,7 @@
     "Untitled",
     "Horários",
     "Impostos e Taxas Municipais",
-    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
-    "Untitled"
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4335,6 +4331,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+    "Última hora",
     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
     "Última hora",
     "SERTÃ: Aldeia de Natal atraiu multidões. Carvalha recebe agora o novo ano",
@@ -4349,13 +4347,28 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Ecomercado regressa em 2027",
+    "Sertã",
+    "Beira Baixa",
+    "29-12-2026",
+    "Primeira edição é a 2 de janeiro",
+    "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+    "Beira Baixa",
+    "Proença-a-Nova",
+    "Castelo Branco",
+    "29-12-2026",
+    "Última hora",
+    "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
+    "Mação",
+    "Médio Tejo",
+    "Educação",
+    "29-12-2026",
     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
     "Cernache do Bonjardim",
     "Sertã",
     "Beira Baixa",
     "29-12-2026",
     "Última hora",
-    "A maior luta será “contra o tempo” mas matematicamente é possível",
     "SERTÃ: Aldeia de Natal atraiu multidões. Carvalha recebe agora o novo ano",
     "Sertã",
     "Beira Baixa",
@@ -4405,20 +4418,6 @@
     "Médio Tejo",
     "Nacional",
     "28-12-2026",
-    "GNR: Registados 15 mortos na primeira fase da campanha de Natal e Ano Novo",
-    "Beira Baixa",
-    "Nacional",
-    "Médio Tejo",
-    "28-12-2026",
-    "VILA DE REI: S. Silvestre chegou, viu e venceu",
-    "Vila de Rei",
-    "Desporto",
-    "Beira Baixa",
-    "28-12-2026",
-    "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
-    "Penamacor",
-    "Beira Baixa",
-    "26-12-2026",
     "1",
     "2",
     "3",
@@ -4432,30 +4431,39 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-29T15:00:59.152207+00:00",
+   "verificado": "2026-12-29T16:01:21.348155+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-29T13:00:54.429319+00:00",
+   "mudou": "2026-12-29T16:01:21.348155+00:00",
    "mudanca": {
     "mais": [
-     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
+     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
      "Última hora",
-     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
-     "Cernache do Bonjardim",
+     "SERTÃ: Ecomercado regressa em 2027",
      "Sertã",
+     "Primeira edição é a 2 de janeiro",
+     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+     "Proença-a-Nova",
+     "Castelo Branco",
      "Última hora",
-     "A maior luta será “contra o tempo” mas matematicamente é possível"
-    ],
-    "menos": [
-     "Eventos de inverno dinamizam economia local",
-     "VILA DE REI: Candidaturas para Bolsas de Estudo abertas até dia 31 de dezembro",
-     "Vila de Rei",
+     "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
+     "Mação",
      "Educação"
     ],
-    "n_mais": 7,
-    "n_menos": 4
+    "menos": [
+     "A maior luta será “contra o tempo” mas matematicamente é possível",
+     "GNR: Registados 15 mortos na primeira fase da campanha de Natal e Ano Novo",
+     "Nacional",
+     "VILA DE REI: S. Silvestre chegou, viu e venceu",
+     "Vila de Rei",
+     "Desporto",
+     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
+     "Penamacor"
+    ],
+    "n_mais": 12,
+    "n_menos": 8
    },
    "via": "site",
    "erro_site": "",
@@ -4899,8 +4907,8 @@
     "Podcast",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Revista de imprensa de 22 de dezembro: Ataque à CGD, inflação nos alimentos e poupança",
-    "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
+    "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4989,7 +4997,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-29T15:00:59.152207+00:00",
+   "verificado": "2026-12-29T16:01:21.348155+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
