@@ -124,7 +124,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-29T16:01:21.348155+00:00"
+   "ultima": "2026-12-29T17:01:00.680817+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -588,7 +588,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-29T15:00:59.152207+00:00"
+   "ultima": "2026-12-29T17:01:00.680817+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -600,7 +600,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-29T15:00:59.152207+00:00"
+   "ultima": "2026-12-29T17:01:00.680817+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -612,7 +612,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-29T15:00:59.152207+00:00"
+   "ultima": "2026-12-29T17:01:00.680817+00:00"
   }
  },
  "ultima_descoberta": "2026-12-29",
@@ -1519,49 +1519,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-27T17:16:12.046893+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 921,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 921,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-27T18:15:56.590617+00:00",
    "pesquisas": [
@@ -3428,12 +3385,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-29T17:01:00.680817+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 355,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 2
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-29T16:01:21.348155+00:00",
-  "centralpress.pt": "2026-12-29T16:01:21.348155+00:00",
-  "cm-serta.pt": "2026-12-29T16:01:21.348155+00:00"
+  "contaspoupanca.pt": "2026-12-29T17:01:00.680817+00:00",
+  "centralpress.pt": "2026-12-29T17:01:00.680817+00:00",
+  "cm-serta.pt": "2026-12-29T17:01:00.680817+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3442,8 +3443,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-29T16:01:21.348155+00:00",
-  "Apoio fundo ambiental": "2026-12-29T16:01:21.348155+00:00"
+  "Sertã": "2026-12-29T17:01:00.680817+00:00",
+  "Apoio fundo ambiental": "2026-12-29T17:01:00.680817+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4106,9 +4107,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-29T16:01:21.348155+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-29T17:01:00.680817+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-29T14:00:57.071899+00:00",
@@ -4431,7 +4432,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-29T16:01:21.348155+00:00",
+   "verificado": "2026-12-29T17:01:00.680817+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4997,9 +4998,9 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-29T16:01:21.348155+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-29T17:01:00.680817+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
