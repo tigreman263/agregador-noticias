@@ -22,9 +22,34 @@
   "6f8912db7c83cce6": "2026-12-27T13:15:55.181886+00:00",
   "c89fe5e21c9910c3": "2026-12-27T14:15:55.685115+00:00",
   "226d178c62412490": "2026-12-28T11:15:53.134199+00:00",
-  "f294f23817dcc532": "2026-12-28T19:16:17.854436+00:00"
+  "f294f23817dcc532": "2026-12-28T19:16:17.854436+00:00",
+  "b0d6468119aa619c": "2026-12-29T09:00:58.143974+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHR1MnRJNjZfVGZCbUsyekk2eUFfNzlwX1d1VE9PRXUxN3VnT04yd3VDeXZWQ0pUMWx4bzNWWk5UdjY4NUtPWXRTaVVOWGhjOERUZ0ZGSHVjbUxUNHVuWVd3cnN2VUZTZW1pWEFWZl85WjUwYXpIQnY2enVtbzlkTkd6MGxlTjE3YUExSW5kejN5UXozTldJ?oc=5",
+   "dominio": "correioalentejo.com",
+   "fonte": "Correio Alentejo",
+   "confiavel": false,
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-29T08:54:32+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "b0d6468119aa619c"
+   ],
+   "ts": "2026-12-29T09:00:58.143974+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-29",
  "sugeridas": {},
@@ -75,7 +100,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-29T08:00:56.608472+00:00"
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -491,7 +516,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-28T09:15:59.402094+00:00"
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
   },
   "t.co": {
    "nome": "Howl.link",
@@ -515,7 +540,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "COEMA do Amapá aprova novo manual do fundo ambiental FERMA e revoga norma de 2013",
-   "ultima": "2026-12-28T09:15:59.402094+00:00"
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
   },
   "greensavers.sapo.pt": {
    "nome": "SAPO",
@@ -539,7 +564,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-29T08:00:56.608472+00:00"
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
   },
   "jornaldeleiria.pt": {
    "nome": "Jornal de Leiria",
@@ -551,20 +576,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-29T08:00:56.608472+00:00"
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
+  },
+  "correioalentejo.com": {
+   "nome": "Correio Alentejo",
+   "site": "https://correioalentejo.com",
+   "ids": [
+    "b0d6468119aa619c"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
+   "ultima": "2026-12-29T09:00:58.143974+00:00"
   }
  },
- "ultima_descoberta": "2026-12-28",
+ "ultima_descoberta": "2026-12-29",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-24T18:15:56.002690+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-24T19:15:54.132004+00:00",
@@ -1455,52 +1483,18 @@
    "fonte": "Jornal de Leiria",
    "nota": 20.0,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-29T09:00:58.143974+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-27T09:15:58.178619+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-27T10:15:55.662719+00:00",
    "pesquisas": [
@@ -3359,12 +3353,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-29T09:00:58.143974+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 645,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 645,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "Médio Tejo",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-29T08:00:56.608472+00:00",
-  "centralpress.pt": "2026-12-29T08:00:56.608472+00:00",
-  "cm-serta.pt": "2026-12-29T08:00:56.608472+00:00"
+  "contaspoupanca.pt": "2026-12-29T09:00:58.143974+00:00",
+  "centralpress.pt": "2026-12-29T09:00:58.143974+00:00",
+  "cm-serta.pt": "2026-12-29T09:00:58.143974+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3373,8 +3410,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-29T08:00:56.608472+00:00",
-  "Apoio fundo ambiental": "2026-12-29T08:00:56.608472+00:00"
+  "Sertã": "2026-12-29T09:00:58.143974+00:00",
+  "Apoio fundo ambiental": "2026-12-29T09:00:58.143974+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4037,7 +4074,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-29T08:00:56.608472+00:00",
+   "verificado": "2026-12-29T09:00:58.143974+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4363,7 +4400,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-29T08:00:56.608472+00:00",
+   "verificado": "2026-12-29T09:00:58.143974+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4871,7 +4908,6 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
-    "O que é a liberdade financeira e como a posso alcançar?",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
@@ -4882,6 +4918,7 @@
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
+    "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4911,23 +4948,19 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro — o que estamos a fazer mal?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-29T08:00:56.608472+00:00",
+   "verificado": "2026-12-29T09:00:58.143974+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-29T07:00:52.990918+00:00",
+   "mudou": "2026-12-29T09:00:58.143974+00:00",
    "mudanca": {
     "mais": [
-     "Ganhamos acima da média, mas vivemos sempre a contar tostões (O episódio mais ouvido de 2026)",
-     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
-     "Poupe até 100€ por ano: reduza as comissões bancárias com este simples truque",
-     "Combustíveis mais baratos hoje | Preços por concelho",
-     "PPR com ou sem capital garantido? A mesma poupança pode render 30 mil ou 430 mil euros na reforma"
+     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
