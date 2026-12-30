@@ -126,7 +126,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T12:01:06.862400+00:00"
+   "ultima": "2026-12-30T13:01:17.360418+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -482,7 +482,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-30T12:01:06.862400+00:00"
+   "ultima": "2026-12-30T13:01:17.360418+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -566,7 +566,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T12:01:06.862400+00:00"
+   "ultima": "2026-12-30T13:01:17.360418+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -578,7 +578,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T12:01:06.862400+00:00"
+   "ultima": "2026-12-30T13:01:17.360418+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -590,20 +590,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-30T12:01:06.862400+00:00"
+   "ultima": "2026-12-30T13:01:17.360418+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T07:15:52.808784+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T07:15:52.808784+00:00",
@@ -1494,49 +1485,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T13:01:17.360418+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T13:15:53.344513+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T14:16:08.518126+00:00",
    "pesquisas": [
@@ -3417,12 +3377,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T13:01:17.360418+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T12:01:06.862400+00:00",
-  "centralpress.pt": "2026-12-30T12:01:06.862400+00:00",
-  "cm-serta.pt": "2026-12-30T12:01:06.862400+00:00"
+  "contaspoupanca.pt": "2026-12-30T13:01:17.360418+00:00",
+  "centralpress.pt": "2026-12-30T13:01:17.360418+00:00",
+  "cm-serta.pt": "2026-12-30T13:01:17.360418+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3431,8 +3433,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T12:01:06.862400+00:00",
-  "Apoio fundo ambiental": "2026-12-30T12:01:06.862400+00:00"
+  "Sertã": "2026-12-30T13:01:17.360418+00:00",
+  "Apoio fundo ambiental": "2026-12-30T13:01:17.360418+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4095,8 +4097,8 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T12:01:06.862400+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-30T13:01:17.360418+00:00",
+   "falhas": 2,
    "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
@@ -4320,7 +4322,9 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
-    "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+    "SERTÃ: EBPALF ainda não abre depois das férias de Natal",
+    "Última hora",
+    "SERTÃ/Saúde: SAP volta a fechar e tem sete horários por preencher em janeiro",
     "Última hora",
     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
     "Última hora",
@@ -4332,11 +4336,31 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: EBPALF ainda não abre depois das férias de Natal",
+    "Sertã",
+    "Beira Baixa",
+    "Educação",
+    "30-12-2026",
+    "Última hora",
+    "Câmara aponta agora para o 3.º período",
+    "SERTÃ/Saúde: SAP volta a fechar e tem sete horários por preencher em janeiro",
+    "Sertã",
+    "Beira Baixa",
+    "Saúde",
+    "30-12-2026",
+    "Última hora",
+    "PAMPILHOSA DA SERRA: Município vai instalar 13 novos postos de carregamento de veículos elétricos",
+    "Pampilhosa da Serra",
+    "Região",
+    "30-12-2026",
+    "CASTELO BRANCO: Orçamentos da câmara e serviços municipalizados estão aprovados",
+    "Castelo Branco",
+    "Beira Baixa",
+    "30-12-2026",
     "VILA DE REI: ‘Viv’Aldeia’ continua a dinamizar gentes locais",
     "Vila de Rei",
     "Beira Baixa",
     "30-12-2026",
-    "Projeto entra em 2027 com Atelier de Estimulação Cognitiva",
     "GNR: Operação “Natal e Ano Novo” conta dois mortos em dois dias",
     "Beira Baixa",
     "Médio Tejo",
@@ -4351,7 +4375,6 @@
     "Proença-a-Nova",
     "Castelo Branco",
     "29-12-2026",
-    "Última hora",
     "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
     "Mação",
     "Médio Tejo",
@@ -4378,29 +4401,6 @@
     "Médio Tejo",
     "Nacional",
     "28-12-2026",
-    "VILA DE REI: ‘Olimpíadas de Natal’ percorreu associações do concelho",
-    "Vila de Rei",
-    "Beira Baixa",
-    "28-12-2026",
-    "SERTÃ: \"Pegada Solidária\" apoiou 185 famílias",
-    "Sertã",
-    "Beira Baixa",
-    "28-12-2026",
-    "CERNACHE DO BONJARDIM: Israel Dionísio é o novo treinador do GDVS",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "Desporto",
-    "28-12-2026",
-    "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Proença-a-Nova",
-    "Oleiros",
-    "Vila de Rei",
-    "Vila Velha de Ródão",
-    "Beira Baixa",
-    "28-12-2026",
     "1",
     "2",
     "3",
@@ -4414,34 +4414,45 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-30T11:01:09.840985+00:00",
+   "verificado": "2026-12-30T13:01:17.360418+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-30T11:01:09.840985+00:00",
+   "mudou": "2026-12-30T13:01:17.360418+00:00",
    "mudanca": {
     "mais": [
-     "VILA DE REI: ‘Viv’Aldeia’ continua a dinamizar gentes locais",
-     "Vila de Rei",
-     "Projeto entra em 2027 com Atelier de Estimulação Cognitiva",
-     "GNR: Operação “Natal e Ano Novo” conta dois mortos em dois dias"
-    ],
-    "menos": [
-     "CERNACHE DO BONJARDIM: Israel Dionísio é o novo treinador do GDVS",
-     "Última hora",
-     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
-     "Última hora",
-     "Primeira edição é a 2 de janeiro",
-     "Última hora",
-     "Última hora",
-     "PAMPILHOSA DA SERRA: Dois dias de passeio micológico para descobrir segredos da floresta",
+     "SERTÃ: EBPALF ainda não abre depois das férias de Natal",
+     "SERTÃ/Saúde: SAP volta a fechar e tem sete horários por preencher em janeiro",
+     "SERTÃ: EBPALF ainda não abre depois das férias de Natal",
+     "Educação",
+     "Câmara aponta agora para o 3.º período",
+     "SERTÃ/Saúde: SAP volta a fechar e tem sete horários por preencher em janeiro",
+     "Saúde",
+     "PAMPILHOSA DA SERRA: Município vai instalar 13 novos postos de carregamento de veículos elétricos",
      "Pampilhosa da Serra",
      "Região",
-     "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027"
+     "CASTELO BRANCO: Orçamentos da câmara e serviços municipalizados estão aprovados",
+     "Castelo Branco"
     ],
-    "n_mais": 4,
-    "n_menos": 11
+    "menos": [
+     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+     "Projeto entra em 2027 com Atelier de Estimulação Cognitiva",
+     "VILA DE REI: ‘Olimpíadas de Natal’ percorreu associações do concelho",
+     "Vila de Rei",
+     "SERTÃ: \"Pegada Solidária\" apoiou 185 famílias",
+     "CERNACHE DO BONJARDIM: Israel Dionísio é o novo treinador do GDVS",
+     "Cernache do Bonjardim",
+     "Desporto",
+     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+     "Cernache do Bonjardim",
+     "Proença-a-Nova",
+     "Oleiros",
+     "Vila de Rei",
+     "Vila Velha de Ródão"
+    ],
+    "n_mais": 12,
+    "n_menos": 14
    },
    "via": "site",
    "erro_site": "",
@@ -4975,7 +4986,7 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-30T12:01:06.862400+00:00",
+   "verificado": "2026-12-30T13:01:17.360418+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
