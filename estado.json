@@ -28,7 +28,8 @@
   "b56325877bf58604": "2026-12-30T12:01:06.862400+00:00",
   "daf97748a8a44d72": "2026-12-30T12:01:06.862400+00:00",
   "9df4a7d678e69a5b": "2026-12-30T17:01:07.441142+00:00",
-  "16f90bceba96b74f": "2026-12-30T18:00:58.331242+00:00"
+  "16f90bceba96b74f": "2026-12-30T18:00:58.331242+00:00",
+  "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00"
  },
  "resumo": [
   {
@@ -123,6 +124,29 @@
     "16f90bceba96b74f"
    ],
    "ts": "2026-12-30T18:00:58.331242+00:00"
+  },
+  {
+   "titulo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcVdYbnhrMlI2aWRnZzdnYm1oZ0pfd01hRUN6MkRGQTM2WHE3bldoSUVJUkpqYkRjdFBkZ09RRFJHdG9ydFVFSEo0WjI2Wmp5NjZkeVNROTBwLU9SMnY4RFpkaFpLNXhfZXRERzNleUE3TGt2eTNQWjdiYVgtUDhqdHJmbnFXVldQYnZXSW0tQ0c3Tm51ZEdTOEE2SWEzX1RqZTlLVlNhZTdNU21KOGt0WEFzbnRpSUhWenY4dk9lSExYQ0lSdG1JZnQ0N3JDMW9kRnVyVU9SamRpNHZKdXZIMmhlWnR0SjdLV0ZsNjFGZUtqNndlMlJENWdtaw?oc=5",
+   "dominio": "diariodistrito.sapo.pt",
+   "fonte": "Diário do Distrito",
+   "confiavel": true,
+   "nota": 30.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-30T04:35:56+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "ee00beea630c12ce"
+   ],
+   "ts": "2026-12-30T20:00:56.884435+00:00"
   }
  ],
  "adiados": [],
@@ -175,7 +199,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T19:00:57.361785+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -532,7 +556,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-30T17:01:07.441142+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -616,7 +640,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T17:01:07.441142+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -628,7 +652,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T17:01:07.441142+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -640,7 +664,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-30T17:01:07.441142+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -652,7 +676,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-30T17:01:07.441142+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -664,20 +688,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Governo prolonga apoio de 25 euros por botija de gás",
-   "ultima": "2026-12-30T19:00:57.361785+00:00"
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
+  },
+  "diariodistrito.sapo.pt": {
+   "nome": "Diário do Distrito",
+   "site": "https://diariodistrito.sapo.pt",
+   "ids": [
+    "ee00beea630c12ce"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
+   "ultima": "2026-12-30T20:00:56.884435+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T10:15:56.693054+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T11:15:55.235153+00:00",
@@ -1568,50 +1595,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T20:00:56.884435+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T20:15:55.440290+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T21:15:54.728323+00:00",
    "pesquisas": [
@@ -3502,22 +3497,66 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T20:00:56.884435+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 739,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 739,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T19:00:57.361785+00:00",
-  "centralpress.pt": "2026-12-30T19:00:57.361785+00:00",
-  "cm-serta.pt": "2026-12-30T19:00:57.361785+00:00"
+  "contaspoupanca.pt": "2026-12-30T20:00:56.884435+00:00",
+  "centralpress.pt": "2026-12-30T20:00:56.884435+00:00",
+  "cm-serta.pt": "2026-12-30T20:00:56.884435+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-29T19:01:08.332850+00:00",
-  "contaspoupanca.pt": "2026-12-29T19:01:08.332850+00:00",
+  "cm-serta.pt": "2026-12-30T20:00:56.601157+00:00",
+  "contaspoupanca.pt": "2026-12-30T20:00:56.601157+00:00",
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T19:00:57.361785+00:00",
-  "Apoio fundo ambiental": "2026-12-30T19:00:57.361785+00:00"
+  "Sertã": "2026-12-30T20:00:56.884435+00:00",
+  "Apoio fundo ambiental": "2026-12-30T20:00:56.884435+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4180,7 +4219,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T19:00:57.361785+00:00",
+   "verificado": "2026-12-30T20:00:56.884435+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4503,7 +4542,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-30T19:00:57.361785+00:00",
+   "verificado": "2026-12-30T20:00:56.884435+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4962,10 +5001,11 @@
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Gastei 1.821 € para instalar um carregador para o carro elétrico na garagem. Porque paguei quase 7 vezes mais do que o meu colega?",
     "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
-    "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
     "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
+    "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
+    "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu",
     "Simuladores",
     "Ganhamos acima da média, mas vivemos sempre a contar tostões (O episódio mais ouvido de 2026)",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
@@ -5057,19 +5097,18 @@
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
+    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?"
    ],
-   "verificado": "2026-12-30T19:00:57.361785+00:00",
+   "verificado": "2026-12-30T20:00:56.884435+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-30T18:00:58.331242+00:00",
+   "mudou": "2026-12-30T20:00:56.884435+00:00",
    "mudanca": {
     "mais": [
-     "Combustíveis mais baratos hoje | Preços por concelho"
+     "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu"
     ],
     "menos": [],
     "n_mais": 1,
