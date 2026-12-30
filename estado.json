@@ -24,9 +24,58 @@
   "f294f23817dcc532": "2026-12-28T19:16:17.854436+00:00",
   "b0d6468119aa619c": "2026-12-29T09:00:58.143974+00:00",
   "feadf5947189a919": "2026-12-29T12:00:59.547993+00:00",
-  "c83408aba727ab17": "2026-12-29T18:00:58.731463+00:00"
+  "c83408aba727ab17": "2026-12-29T18:00:58.731463+00:00",
+  "b56325877bf58604": "2026-12-30T12:01:06.862400+00:00",
+  "daf97748a8a44d72": "2026-12-30T12:01:06.862400+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1VTT2RsRUZMQmY4T2g5VUhuOFcxam5Uc0VFeDY5R2t6ZWxGaDlpRDFqM2YwQmpidmlJdmRndnFxR2tFclBscFFiNFFfelZIWTZLNFF3VTNtSG0ybnpHbFYyQ3F2VF8wWFpJUkZNbS1DY3JtTkdQOGhzWHFXZV9yYmFUSFQ1U0wwYTdxR2tCZHJXSnc4LVcxT0dR?oc=5",
+   "dominio": "reconquista.pt",
+   "fonte": "reconquista.pt",
+   "confiavel": true,
+   "nota": 34.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-30T11:14:00+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "b56325877bf58604"
+   ],
+   "ts": "2026-12-30T12:01:06.862400+00:00"
+  },
+  {
+   "titulo": "Fundo Ambiental apoia municípios de projetos renováveis",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGdGOWNsWm5LeGl4TzVWX2NLU2ttNXpjNHBLdTVVSDdudDgyU19fS0dJbXBySHViR3FDaEMzb2pDQnItUGVHVlNZSVRRbmtQT2doSHhhTWEtdTJpbUFkcktQVHRVNEpKVlNzTUdBY1lyWXREU2tFN1I5T0VVd0Zqa3ItVDVHVjMwVVRhU3RmeFIyTDZqdk5FaGwyLVlLZlFT?oc=5",
+   "dominio": "industriaeambiente.pt",
+   "fonte": "Indústria e Ambiente",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-30T10:33:31+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "daf97748a8a44d72"
+   ],
+   "ts": "2026-12-30T12:01:06.862400+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-30",
  "sugeridas": {},
@@ -77,7 +126,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T11:01:09.840985+00:00"
+   "ultima": "2026-12-30T12:01:06.862400+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -426,13 +475,14 @@
    "nome": "Indústria e Ambiente",
    "site": "https://www.industriaeambiente.pt",
    "ids": [
-    "48d10b71d1aa5682"
+    "48d10b71d1aa5682",
+    "daf97748a8a44d72"
    ],
    "pesquisas": [
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-25T09:15:59.248167+00:00"
+   "ultima": "2026-12-30T12:01:06.862400+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -516,7 +566,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T10:00:55.692239+00:00"
+   "ultima": "2026-12-30T12:01:06.862400+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -528,20 +578,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T10:00:55.692239+00:00"
+   "ultima": "2026-12-30T12:01:06.862400+00:00"
+  },
+  "reconquista.pt": {
+   "nome": "reconquista.pt",
+   "site": "https://www.reconquista.pt",
+   "ids": [
+    "b56325877bf58604"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
+   "ultima": "2026-12-30T12:01:06.862400+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T22:15:55.955793+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T07:15:52.808784+00:00",
@@ -1432,59 +1485,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T12:01:06.862400+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T12:16:05.874036+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 321,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 321,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 2
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T13:15:53.344513+00:00",
    "pesquisas": [
@@ -3361,12 +3373,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T12:01:06.862400+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 2,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [
+    "não consegui avisar da mudança em Radio condestável: falha de rede ao contactar o Telegram"
+   ],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T11:01:09.840985+00:00",
-  "centralpress.pt": "2026-12-30T11:01:09.840985+00:00",
-  "cm-serta.pt": "2026-12-30T11:01:09.840985+00:00"
+  "contaspoupanca.pt": "2026-12-30T12:01:06.862400+00:00",
+  "centralpress.pt": "2026-12-30T12:01:06.862400+00:00",
+  "cm-serta.pt": "2026-12-30T12:01:06.862400+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3375,8 +3431,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T11:01:09.840985+00:00",
-  "Apoio fundo ambiental": "2026-12-30T11:01:09.840985+00:00"
+  "Sertã": "2026-12-30T12:01:06.862400+00:00",
+  "Apoio fundo ambiental": "2026-12-30T12:01:06.862400+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4039,9 +4095,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T11:01:09.840985+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-30T12:01:06.862400+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-30T07:00:54.220628+00:00",
@@ -4842,7 +4898,6 @@
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
-    "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Subscrever Newsletter “Contas-poupança”",
     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
@@ -4894,6 +4949,7 @@
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (19 a 25 de outubro)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (6 a 12 de julho)",
+    "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
     "Simulador de Orçamento Familiar",
@@ -4919,16 +4975,16 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-30T11:01:09.840985+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-30T12:01:06.862400+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-30T09:01:16.292546+00:00",
+   "mudou": "2026-12-30T12:01:06.862400+00:00",
    "mudanca": {
     "mais": [
-     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+     "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?"
     ],
     "menos": [],
     "n_mais": 1,
