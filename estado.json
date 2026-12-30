@@ -26,56 +26,9 @@
   "feadf5947189a919": "2026-12-29T12:00:59.547993+00:00",
   "c83408aba727ab17": "2026-12-29T18:00:58.731463+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHR1MnRJNjZfVGZCbUsyekk2eUFfNzlwX1d1VE9PRXUxN3VnT04yd3VDeXZWQ0pUMWx4bzNWWk5UdjY4NUtPWXRTaVVOWGhjOERUZ0ZGSHVjbUxUNHVuWVd3cnN2VUZTZW1pWEFWZl85WjUwYXpIQnY2enVtbzlkTkd6MGxlTjE3YUExSW5kejN5UXozTldJ?oc=5",
-   "dominio": "correioalentejo.com",
-   "fonte": "Correio Alentejo",
-   "confiavel": false,
-   "nota": 23.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-29T08:54:32+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "b0d6468119aa619c"
-   ],
-   "ts": "2026-12-29T09:00:58.143974+00:00"
-  },
-  {
-   "titulo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUkVBdHlFUGt0cEhfSHpwMlI5V3EyRGxnOVptZTJLdUUweDR3TlphTW5SUnZpempXSi1NUnZCT3Jvalk4OG85dVcxSFFfUl9la0Etb2xKV1FrcnVJZGhCdVE4cW95UFJPVXBycjFPa1R6MFpLNDVwQnA2LTBnZmV5ekc2N084VmtzMWZxd1NMOXRHa3BvR19zRGFwNVNsVFNVckFSZ0U0VkY4aWR6Z3d0T2d1aUg1LTMy?oc=5",
-   "dominio": "construir.pt",
-   "fonte": "Jornal CONSTRUIR",
-   "confiavel": false,
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-29T10:30:23+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "feadf5947189a919"
-   ],
-   "ts": "2026-12-29T12:00:59.547993+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-29",
+ "ultimo_resumo": "2026-12-30",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -124,7 +77,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T07:00:54.220628+00:00"
+   "ultima": "2026-12-30T08:00:54.336634+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -588,7 +541,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T07:00:54.220628+00:00"
+   "ultima": "2026-12-30T08:00:54.336634+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -600,7 +553,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T07:00:54.220628+00:00"
+   "ultima": "2026-12-30T08:00:54.336634+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -612,38 +565,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T07:00:54.220628+00:00"
+   "ultima": "2026-12-30T08:00:54.336634+00:00"
   }
  },
  "ultima_descoberta": "2026-12-29",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T15:15:54.903729+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T15:15:54.903729+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T16:16:06.874137+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-25T17:15:54.910092+00:00",
@@ -1516,52 +1442,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T08:00:54.336634+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-30T08:00:54.336634+00:00",
+   "titulo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHR1MnRJNjZfVGZCbUsyekk2eUFfNzlwX1d1VE9PRXUxN3VnT04yd3VDeXZWQ0pUMWx4bzNWWk5UdjY4NUtPWXRTaVVOWGhjOERUZ0ZGSHVjbUxUNHVuWVd3cnN2VUZTZW1pWEFWZl85WjUwYXpIQnY2enVtbzlkTkd6MGxlTjE3YUExSW5kejN5UXozTldJ?oc=5",
+   "fonte": "Correio Alentejo",
+   "nota": 23.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-30T08:00:54.336634+00:00",
+   "titulo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUkVBdHlFUGt0cEhfSHpwMlI5V3EyRGxnOVptZTJLdUUweDR3TlphTW5SUnZpempXSi1NUnZCT3Jvalk4OG85dVcxSFFfUl9la0Etb2xKV1FrcnVJZGhCdVE4cW95UFJPVXBycjFPa1R6MFpLNDVwQnA2LTBnZmV5ekc2N084VmtzMWZxd1NMOXRHa3BvR19zRGFwNVNsVFNVckFSZ0U0VkY4aWR6Z3d0T2d1aUg1LTMy?oc=5",
+   "fonte": "Jornal CONSTRUIR",
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T08:15:58.481782+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 741,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 2,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T09:15:59.402094+00:00",
    "pesquisas": [
@@ -3435,12 +3345,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T08:00:54.336634+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 651,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 2,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T07:00:54.220628+00:00",
-  "centralpress.pt": "2026-12-30T07:00:54.220628+00:00",
-  "cm-serta.pt": "2026-12-30T07:00:54.220628+00:00"
+  "contaspoupanca.pt": "2026-12-30T08:00:54.336634+00:00",
+  "centralpress.pt": "2026-12-30T08:00:54.336634+00:00",
+  "cm-serta.pt": "2026-12-30T08:00:54.336634+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3449,8 +3400,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T07:00:54.220628+00:00",
-  "Apoio fundo ambiental": "2026-12-30T07:00:54.220628+00:00"
+  "Sertã": "2026-12-30T08:00:54.336634+00:00",
+  "Apoio fundo ambiental": "2026-12-30T08:00:54.336634+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4113,9 +4064,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T07:00:54.220628+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-30T08:00:54.336634+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-30T07:00:54.220628+00:00",
@@ -4438,7 +4389,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-30T07:00:54.220628+00:00",
+   "verificado": "2026-12-30T08:00:54.336634+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4894,6 +4845,7 @@
     "Ganhamos acima da média, mas vivemos sempre a contar tostões (O episódio mais ouvido de 2026)",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Podcast",
+    "Carro",
     "Revista de imprensa de 23 de dezembro: CGD, licença parental e pensões",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
@@ -4983,23 +4935,21 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-30T07:00:54.220628+00:00",
+   "verificado": "2026-12-30T08:00:54.336634+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-30T07:00:54.220628+00:00",
+   "mudou": "2026-12-30T08:00:54.336634+00:00",
    "mudanca": {
     "mais": [
-     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
-     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas"
+     "Carro"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
