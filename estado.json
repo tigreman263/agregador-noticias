@@ -26,7 +26,8 @@
   "feadf5947189a919": "2026-12-29T12:00:59.547993+00:00",
   "c83408aba727ab17": "2026-12-29T18:00:58.731463+00:00",
   "b56325877bf58604": "2026-12-30T12:01:06.862400+00:00",
-  "daf97748a8a44d72": "2026-12-30T12:01:06.862400+00:00"
+  "daf97748a8a44d72": "2026-12-30T12:01:06.862400+00:00",
+  "9df4a7d678e69a5b": "2026-12-30T17:01:07.441142+00:00"
  },
  "resumo": [
   {
@@ -74,6 +75,30 @@
     "daf97748a8a44d72"
    ],
    "ts": "2026-12-30T12:01:06.862400+00:00"
+  },
+  {
+   "titulo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGNDV0czaDF6X3dEajNZX0gwN3RWTjNqTVl1WGUyTVZsbU9kWDhxcUNTa2JjTmJrUjJjNUVvQnRYc2dqVHh3dVdpYXVzcnJEdnhFUDZOUWdfeVl4QnhlbTA4ZWVzTFRoekVPOHpzaXFzc2Y2Vk5malFEMnJXT0tFSGVVNk03OUpQVWVLZlFIX3ZaVlJKZk9hdnBSZ2g3Qi1xLXh6UFJGOVAzSTI0Q25YeURZS2NQN081VlE0Z0RqbzlQbnNIVW4tM1FlcGs?oc=5",
+   "dominio": "24noticias.sapo.pt",
+   "fonte": "24 Notícias",
+   "confiavel": true,
+   "nota": 42.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 2,
+   "data": "2026-12-30T16:30:55+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "9df4a7d678e69a5b",
+    "9df4a7d678e69a5b"
+   ],
+   "ts": "2026-12-30T17:01:07.441142+00:00"
   }
  ],
  "adiados": [],
@@ -100,7 +125,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "7607f0d295b56dbb",
     "f10ce58980c024f7",
     "071fcfe0e69baf73",
     "fa9e3db7f56d8089",
@@ -119,14 +143,15 @@
     "c89fe5e21c9910c3",
     "f294f23817dcc532",
     "feadf5947189a919",
-    "c83408aba727ab17"
+    "c83408aba727ab17",
+    "9df4a7d678e69a5b"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T16:01:15.545182+00:00"
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -483,7 +508,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-30T16:01:15.545182+00:00"
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -567,7 +592,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T16:01:15.545182+00:00"
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -579,7 +604,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T16:01:15.545182+00:00"
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -591,20 +616,23 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-30T16:01:15.545182+00:00"
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
+  },
+  "24noticias.sapo.pt": {
+   "nome": "24 Notícias",
+   "site": "https://24noticias.sapo.pt",
+   "ids": [
+    "9df4a7d678e69a5b"
+   ],
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
+   "ultima": "2026-12-30T17:01:07.441142+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T08:15:56.508522+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T09:15:55.895193+00:00",
@@ -1495,51 +1523,18 @@
    "fonte": "radiocondestavel.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T17:01:07.441142+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T17:15:57.354762+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [
-    "não consegui avisar da mudança em Contas poupanças: falha de rede ao contactar o Telegram"
-   ],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T18:15:57.730446+00:00",
    "pesquisas": [
@@ -3427,12 +3422,57 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T17:01:07.441142+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 739,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 639,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Portal Energia",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T16:01:15.545182+00:00",
-  "centralpress.pt": "2026-12-30T16:01:15.545182+00:00",
-  "cm-serta.pt": "2026-12-30T16:01:15.545182+00:00"
+  "contaspoupanca.pt": "2026-12-30T17:01:07.441142+00:00",
+  "centralpress.pt": "2026-12-30T17:01:07.441142+00:00",
+  "cm-serta.pt": "2026-12-30T17:01:07.441142+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3441,8 +3481,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T16:01:15.545182+00:00",
-  "Apoio fundo ambiental": "2026-12-30T16:01:15.545182+00:00"
+  "Sertã": "2026-12-30T17:01:07.441142+00:00",
+  "Apoio fundo ambiental": "2026-12-30T17:01:07.441142+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4105,7 +4145,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T16:01:15.545182+00:00",
+   "verificado": "2026-12-30T17:01:07.441142+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4346,12 +4386,17 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "REGIÃO: Municípios recebem apoio do Fundo Ambiental",
+    "Oleiros",
+    "Penamacor",
+    "Beira Baixa",
+    "30-12-2026",
+    "Oleiros e Penamacor foram contemplados",
     "SERTÃ: Vereador do PSD acusa Carlos Miranda de ser o \"campeão dos ajustes diretos\"",
     "Sertã",
     "Beira Baixa",
     "30-12-2026",
     "Última hora",
-    "Presidente da Câmara defende que números não refletem o investimento real do município",
     "SERTÃ: EBPALF ainda não abre depois das férias de Natal",
     "Sertã",
     "Beira Baixa",
@@ -4406,11 +4451,6 @@
     "Beira Baixa",
     "29-12-2026",
     "Última hora",
-    "FERREIRA DO ZÊZERE: Dois novos focos de gripe das aves afetam 110 mil animais",
-    "Ferreira do Zêzere",
-    "Médio Tejo",
-    "29-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4424,29 +4464,29 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-30T16:01:15.545182+00:00",
+   "verificado": "2026-12-30T17:01:07.441142+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-30T16:01:15.545182+00:00",
+   "mudou": "2026-12-30T17:01:07.441142+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Vereador do PSD acusa Carlos Miranda de ser o \"campeão dos ajustes diretos\"",
-     "Última hora",
-     "SERTÃ: Vereador do PSD acusa Carlos Miranda de ser o \"campeão dos ajustes diretos\"",
-     "Sertã",
-     "Última hora",
-     "Presidente da Câmara defende que números não refletem o investimento real do município"
+     "REGIÃO: Municípios recebem apoio do Fundo Ambiental",
+     "Oleiros",
+     "Penamacor",
+     "Beira Baixa",
+     "Oleiros e Penamacor foram contemplados"
     ],
     "menos": [
-     "Câmara aponta agora para o 3.º período",
-     "DESFLORESTAÇÃO: Há novas regras europeias contra a desflorestação",
+     "Presidente da Câmara defende que números não refletem o investimento real do município",
+     "FERREIRA DO ZÊZERE: Dois novos focos de gripe das aves afetam 110 mil animais",
+     "Ferreira do Zêzere",
      "Médio Tejo",
-     "Nacional"
+     "Última hora"
     ],
-    "n_mais": 6,
-    "n_menos": 4
+    "n_mais": 5,
+    "n_menos": 5
    },
    "via": "site",
    "erro_site": "",
@@ -4980,8 +5020,8 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2026-12-30T16:01:15.545182+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-30T17:01:07.441142+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
