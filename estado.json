@@ -77,7 +77,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T10:00:55.692239+00:00"
+   "ultima": "2026-12-30T11:01:09.840985+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -533,15 +533,6 @@
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T18:15:55.694632+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-25T22:15:55.955793+00:00",
@@ -1432,52 +1423,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T11:01:09.840985+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T11:15:53.134199+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 641,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 741,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T12:16:05.874036+00:00",
    "pesquisas": [
@@ -3357,12 +3314,59 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T11:01:09.840985+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 639,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 639,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-30T10:00:55.692239+00:00",
-  "centralpress.pt": "2026-12-30T10:00:55.692239+00:00",
-  "cm-serta.pt": "2026-12-30T10:00:55.692239+00:00"
+  "contaspoupanca.pt": "2026-12-30T11:01:09.840985+00:00",
+  "centralpress.pt": "2026-12-30T11:01:09.840985+00:00",
+  "cm-serta.pt": "2026-12-30T11:01:09.840985+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3371,8 +3375,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T10:00:55.692239+00:00",
-  "Apoio fundo ambiental": "2026-12-30T10:00:55.692239+00:00"
+  "Sertã": "2026-12-30T11:01:09.840985+00:00",
+  "Apoio fundo ambiental": "2026-12-30T11:01:09.840985+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4035,7 +4039,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-30T10:00:55.692239+00:00",
+   "verificado": "2026-12-30T11:01:09.840985+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4268,19 +4272,24 @@
     "Última hora",
     "FERREIRA DO ZÊZERE: Dois novos focos de gripe das aves afetam 110 mil animais",
     "Última hora",
-    "CERNACHE DO BONJARDIM: Israel Dionísio é o novo treinador do GDVS",
-    "Última hora",
-    "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
-    "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "VILA DE REI: ‘Viv’Aldeia’ continua a dinamizar gentes locais",
+    "Vila de Rei",
+    "Beira Baixa",
+    "30-12-2026",
+    "Projeto entra em 2027 com Atelier de Estimulação Cognitiva",
+    "GNR: Operação “Natal e Ano Novo” conta dois mortos em dois dias",
+    "Beira Baixa",
+    "Médio Tejo",
+    "Nacional",
+    "30-12-2026",
     "SERTÃ: Ecomercado regressa em 2027",
     "Sertã",
     "Beira Baixa",
     "29-12-2026",
-    "Primeira edição é a 2 de janeiro",
     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
     "Beira Baixa",
     "Proença-a-Nova",
@@ -4327,7 +4336,6 @@
     "Beira Baixa",
     "Desporto",
     "28-12-2026",
-    "Última hora",
     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4336,16 +4344,6 @@
     "Vila de Rei",
     "Vila Velha de Ródão",
     "Beira Baixa",
-    "28-12-2026",
-    "Última hora",
-    "PAMPILHOSA DA SERRA: Dois dias de passeio micológico para descobrir segredos da floresta",
-    "Pampilhosa da Serra",
-    "Região",
-    "28-12-2026",
-    "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027",
-    "Beira Baixa",
-    "Médio Tejo",
-    "Nacional",
     "28-12-2026",
     "1",
     "2",
@@ -4360,21 +4358,34 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-30T10:00:55.692239+00:00",
+   "verificado": "2026-12-30T11:01:09.840985+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-30T07:00:54.220628+00:00",
+   "mudou": "2026-12-30T11:01:09.840985+00:00",
    "mudanca": {
     "mais": [
-     "quarta-feira, 30 dezembro 2026"
+     "VILA DE REI: ‘Viv’Aldeia’ continua a dinamizar gentes locais",
+     "Vila de Rei",
+     "Projeto entra em 2027 com Atelier de Estimulação Cognitiva",
+     "GNR: Operação “Natal e Ano Novo” conta dois mortos em dois dias"
     ],
     "menos": [
-     "terça-feira, 29 dezembro 2026"
+     "CERNACHE DO BONJARDIM: Israel Dionísio é o novo treinador do GDVS",
+     "Última hora",
+     "BEIRA BAIXA: Deputado da Sertã questiona CIMBB sobre distribuição do orçamento de 12,8 milhões",
+     "Última hora",
+     "Primeira edição é a 2 de janeiro",
+     "Última hora",
+     "Última hora",
+     "PAMPILHOSA DA SERRA: Dois dias de passeio micológico para descobrir segredos da floresta",
+     "Pampilhosa da Serra",
+     "Região",
+     "TEMPO: Frio e céu pouco nublado marcam a entrada em 2027"
     ],
-    "n_mais": 1,
-    "n_menos": 1
+    "n_mais": 4,
+    "n_menos": 11
    },
    "via": "site",
    "erro_site": "",
@@ -4908,8 +4919,8 @@
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-30T10:00:55.692239+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-30T11:01:09.840985+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
