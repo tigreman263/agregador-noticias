@@ -124,7 +124,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-30T06:00:54.133695+00:00"
+   "ultima": "2026-12-30T07:00:54.220628+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -588,7 +588,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T06:00:54.133695+00:00"
+   "ultima": "2026-12-30T07:00:54.220628+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -600,7 +600,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T06:00:54.133695+00:00"
+   "ultima": "2026-12-30T07:00:54.220628+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -612,38 +612,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-30T06:00:54.133695+00:00"
+   "ultima": "2026-12-30T07:00:54.220628+00:00"
   }
  },
  "ultima_descoberta": "2026-12-29",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T12:16:14.128764+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T13:16:14.066140+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-25T14:15:53.027087+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-25T15:15:54.903729+00:00",
@@ -1516,51 +1489,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T07:00:54.220628+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T07:00:54.220628+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-30T07:00:54.220628+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-28T07:15:54.051484+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-28T08:15:58.481782+00:00",
    "pesquisas": [
@@ -3435,12 +3393,54 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-30T07:00:54.220628+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 4,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-29T22:00:54.672095+00:00",
-  "centralpress.pt": "2026-12-30T06:00:54.133695+00:00",
-  "cm-serta.pt": "2026-12-30T06:00:54.133695+00:00"
+  "contaspoupanca.pt": "2026-12-30T07:00:54.220628+00:00",
+  "centralpress.pt": "2026-12-30T07:00:54.220628+00:00",
+  "cm-serta.pt": "2026-12-30T07:00:54.220628+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3449,8 +3449,8 @@
   "centralpress.pt": "2026-12-29T08:00:56.330829+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-30T06:00:54.133695+00:00",
-  "Apoio fundo ambiental": "2026-12-30T06:00:54.133695+00:00"
+  "Sertã": "2026-12-30T07:00:54.220628+00:00",
+  "Apoio fundo ambiental": "2026-12-30T07:00:54.220628+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4113,19 +4113,18 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-29T22:00:54.672095+00:00",
+   "verificado": "2026-12-30T07:00:54.220628+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-29T22:00:54.672095+00:00",
+   "mudou": "2026-12-30T07:00:54.220628+00:00",
    "mudanca": {
     "mais": [
-     "Freguesias",
-     "Outros Eventos"
+     "Bem-vindo à Rede de Bibliotecas da Sertã"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4138,6 +4137,7 @@
     "Login",
     "XIV Rali Histórico Vila da Sertã",
     "Atendimento no Município para apoio após a Tempestade Kristin",
+    "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Águas Residuais",
     "Simpósio Internacional - Repensar Portugal a partir da Sertã-Conferências / Seminários",
@@ -4162,7 +4162,6 @@
     "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
-    "Untitled",
     "Untitled",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "Regulamentos",
@@ -4235,7 +4234,7 @@
   },
   "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/": {
    "linhas": [
-    "terça-feira, 29 dezembro 2026",
+    "quarta-feira, 30 dezembro 2026",
     "Informação",
     "Programação",
     "Ficha Técnica",
@@ -4439,39 +4438,21 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-29T22:00:54.672095+00:00",
+   "verificado": "2026-12-30T07:00:54.220628+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-29T16:01:21.348155+00:00",
+   "mudou": "2026-12-30T07:00:54.220628+00:00",
    "mudanca": {
     "mais": [
-     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
-     "Última hora",
-     "SERTÃ: Ecomercado regressa em 2027",
-     "Sertã",
-     "Primeira edição é a 2 de janeiro",
-     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
-     "Proença-a-Nova",
-     "Castelo Branco",
-     "Última hora",
-     "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
-     "Mação",
-     "Educação"
+     "quarta-feira, 30 dezembro 2026"
     ],
     "menos": [
-     "A maior luta será “contra o tempo” mas matematicamente é possível",
-     "GNR: Registados 15 mortos na primeira fase da campanha de Natal e Ano Novo",
-     "Nacional",
-     "VILA DE REI: S. Silvestre chegou, viu e venceu",
-     "Vila de Rei",
-     "Desporto",
-     "PENAMACOR: Música e espetáculo pirotécnico assinalam a passagem de ano",
-     "Penamacor"
+     "terça-feira, 29 dezembro 2026"
     ],
-    "n_mais": 12,
-    "n_menos": 8
+    "n_mais": 1,
+    "n_menos": 1
    },
    "via": "site",
    "erro_site": "",
@@ -4881,7 +4862,7 @@
     "Autarquia",
     "Informações"
    ],
-   "verificado": "2026-12-28T22:15:55.061320+00:00",
+   "verificado": "2026-12-30T07:00:54.220628+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4909,6 +4890,7 @@
     "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
     "Combustíveis | Preço justo desce na semana do Natal: gasóleo está 7,5 cêntimos mais barato do que há duas semanas",
+    "Simuladores",
     "Ganhamos acima da média, mas vivemos sempre a contar tostões (O episódio mais ouvido de 2026)",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Podcast",
@@ -4917,7 +4899,6 @@
     "Ciberataque à CGD: o que pode (e não deve) fazer para proteger o seu dinheiro enquanto a app e o site estão em baixo",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
-    "Simuladores",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "PPR",
     "Pedro Andersson",
@@ -4927,6 +4908,7 @@
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
+    "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
     "Subscrever Newsletter “Contas-poupança”",
     "Quer baixar o seu IMI? Use o simulador do Contas-poupança para saber quanto pode poupar",
     "Como poupar centenas de euros por ano: as despesas que pode negociar, reduzir ou eliminar",
@@ -4940,9 +4922,10 @@
     "Crédito à habitação",
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
-    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Subscrever Newsletter",
     "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
+    "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
+    "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
     "Simulador de IRS: Quanto devolve o seu município?",
     "GÁS - Qual é a empresa mais barata este mês? (Outubro 2026)",
@@ -4962,14 +4945,13 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
-    "O que é a liberdade financeira e como a posso alcançar?",
-    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
     "Combustíveis mais baratos hoje | Preços por concelho",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "PPR com ou sem capital garantido? A mesma poupança pode render 30 mil ou 430 mil euros na reforma",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
+    "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
@@ -5002,22 +4984,22 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-29T22:00:54.672095+00:00",
+   "verificado": "2026-12-30T07:00:54.220628+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-29T22:00:54.672095+00:00",
+   "mudou": "2026-12-30T07:00:54.220628+00:00",
    "mudanca": {
     "mais": [
-     "O que é a liberdade financeira e como a posso alcançar?"
+     "Automatizar poupanças e investimentos: a forma mais simples de garantir resultados",
+     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
