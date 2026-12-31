@@ -435,7 +435,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T17:00:51.535857+00:00"
+   "ultima": "2026-12-31T19:01:07.191636+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -543,7 +543,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T17:00:51.535857+00:00"
+   "ultima": "2026-12-31T19:01:07.191636+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -555,7 +555,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T17:00:51.535857+00:00"
+   "ultima": "2026-12-31T19:01:07.191636+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -579,29 +579,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T17:00:51.535857+00:00"
+   "ultima": "2026-12-31T19:01:07.191636+00:00"
   }
  },
  "ultima_descoberta": "2026-12-31",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T10:15:55.662719+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T10:15:55.662719+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-27T11:15:54.065135+00:00",
@@ -1483,52 +1465,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T19:01:07.191636+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T19:01:07.191636+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T19:01:08.557419+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 551,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 0,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T20:01:08.902164+00:00",
    "pesquisas": [
@@ -3416,12 +3373,59 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T19:01:07.191636+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 435,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 835,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Portal Energia",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T18:01:03.024401+00:00",
-  "centralpress.pt": "2026-12-31T18:01:03.024401+00:00",
-  "cm-serta.pt": "2026-12-31T18:01:03.024401+00:00"
+  "contaspoupanca.pt": "2026-12-31T19:01:07.191636+00:00",
+  "centralpress.pt": "2026-12-31T19:01:07.191636+00:00",
+  "cm-serta.pt": "2026-12-31T19:01:07.191636+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3430,8 +3434,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T18:01:03.024401+00:00",
-  "Apoio fundo ambiental": "2026-12-31T18:01:03.024401+00:00"
+  "Sertã": "2026-12-31T19:01:07.191636+00:00",
+  "Apoio fundo ambiental": "2026-12-31T19:01:07.191636+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4094,21 +4098,22 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T18:01:03.024401+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-31T19:01:07.191636+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-31T14:00:57.095935+00:00",
+   "mudou": "2026-12-31T19:01:07.191636+00:00",
    "mudanca": {
     "mais": [
-     "Sertã celebra o 25 de Abril com música, tradição e memória"
+     "Ficha técnica"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
@@ -4140,7 +4145,6 @@
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
@@ -4184,8 +4188,10 @@
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
     "Tarifas",
+    "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
+    "Untitled",
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Mandato 2025/2529 EDITAL N.º153/2025",
@@ -4206,9 +4212,7 @@
     "Horários",
     "Impostos e Taxas Municipais",
     "Freguesias",
-    "Outros Eventos",
-    "Untitled",
-    "Notícias"
+    "Outros Eventos"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4320,7 +4324,7 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
-    "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+    "SERTÃ: Número “brutal” de atividades com visões diferentes",
     "Última hora",
     "FERREIRA DO ZÊZERE: Novos focos de gripe aviária detetados",
     "Última hora",
@@ -4354,7 +4358,7 @@
     "Vila de Rei",
     "Beira Baixa",
     "31-12-2026",
-    "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+    "SERTÃ: Número “brutal” de atividades com visões diferentes",
     "Sertã",
     "Beira Baixa",
     "31-12-2026",
@@ -4418,34 +4422,23 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T18:01:03.024401+00:00",
+   "verificado": "2026-12-31T19:01:07.191636+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-31T13:00:47.228305+00:00",
+   "mudou": "2026-12-31T19:01:07.191636+00:00",
    "mudanca": {
     "mais": [
-     "NOVOS PREÇOS: Ano de 2027 chega com aumentos diversos",
-     "Nacional",
-     "Luz, rendas, portagens e transportes vai ficar mais caros",
-     "GNR: Aumenta número de mortos nas estradas",
-     "VILA DE REI: Biblioteca recebe ‘A Voz da Mente’ dedicada à saúde mental",
-     "Vila de Rei"
+     "SERTÃ: Número “brutal” de atividades com visões diferentes",
+     "SERTÃ: Número “brutal” de atividades com visões diferentes"
     ],
     "menos": [
-     "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades",
-     "SERTÃ: Ecomercado regressa em 2027",
-     "Sertã",
-     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
-     "Proença-a-Nova",
-     "Castelo Branco",
-     "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
-     "Mação",
-     "Educação"
+     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes"
     ],
-    "n_mais": 6,
-    "n_menos": 9
+    "n_mais": 2,
+    "n_menos": 2
    },
    "via": "site",
    "erro_site": "",
@@ -4979,7 +4972,7 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-31T18:01:03.024401+00:00",
+   "verificado": "2026-12-31T19:01:07.191636+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
