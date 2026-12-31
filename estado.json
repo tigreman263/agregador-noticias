@@ -31,126 +31,9 @@
   "16f90bceba96b74f": "2026-12-30T18:00:58.331242+00:00",
   "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1VTT2RsRUZMQmY4T2g5VUhuOFcxam5Uc0VFeDY5R2t6ZWxGaDlpRDFqM2YwQmpidmlJdmRndnFxR2tFclBscFFiNFFfelZIWTZLNFF3VTNtSG0ybnpHbFYyQ3F2VF8wWFpJUkZNbS1DY3JtTkdQOGhzWHFXZV9yYmFUSFQ1U0wwYTdxR2tCZHJXSnc4LVcxT0dR?oc=5",
-   "dominio": "reconquista.pt",
-   "fonte": "reconquista.pt",
-   "confiavel": true,
-   "nota": 34.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-30T11:14:00+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "b56325877bf58604"
-   ],
-   "ts": "2026-12-30T12:01:06.862400+00:00"
-  },
-  {
-   "titulo": "Fundo Ambiental apoia municípios de projetos renováveis",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGdGOWNsWm5LeGl4TzVWX2NLU2ttNXpjNHBLdTVVSDdudDgyU19fS0dJbXBySHViR3FDaEMzb2pDQnItUGVHVlNZSVRRbmtQT2doSHhhTWEtdTJpbUFkcktQVHRVNEpKVlNzTUdBY1lyWXREU2tFN1I5T0VVd0Zqa3ItVDVHVjMwVVRhU3RmeFIyTDZqdk5FaGwyLVlLZlFT?oc=5",
-   "dominio": "industriaeambiente.pt",
-   "fonte": "Indústria e Ambiente",
-   "confiavel": false,
-   "nota": 20.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-30T10:33:31+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "daf97748a8a44d72"
-   ],
-   "ts": "2026-12-30T12:01:06.862400+00:00"
-  },
-  {
-   "titulo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGNDV0czaDF6X3dEajNZX0gwN3RWTjNqTVl1WGUyTVZsbU9kWDhxcUNTa2JjTmJrUjJjNUVvQnRYc2dqVHh3dVdpYXVzcnJEdnhFUDZOUWdfeVl4QnhlbTA4ZWVzTFRoekVPOHpzaXFzc2Y2Vk5malFEMnJXT0tFSGVVNk03OUpQVWVLZlFIX3ZaVlJKZk9hdnBSZ2g3Qi1xLXh6UFJGOVAzSTI0Q25YeURZS2NQN081VlE0Z0RqbzlQbnNIVW4tM1FlcGs?oc=5",
-   "dominio": "24noticias.sapo.pt",
-   "fonte": "24 Notícias",
-   "confiavel": true,
-   "nota": 42.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 2,
-   "data": "2026-12-30T16:30:55+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "9df4a7d678e69a5b",
-    "9df4a7d678e69a5b"
-   ],
-   "ts": "2026-12-30T17:01:07.441142+00:00"
-  },
-  {
-   "titulo": "Governo prolonga apoio de 25 euros por botija de gás",
-   "link": "https://eco.sapo.pt/2026/12/30/governo-prolonga-apoio-de-25-euros-por-botija-de-gas-ate-31-de-marco-de-2027/",
-   "dominio": "eco.sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-30T17:13:36+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "16f90bceba96b74f"
-   ],
-   "ts": "2026-12-30T18:00:58.331242+00:00"
-  },
-  {
-   "titulo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcVdYbnhrMlI2aWRnZzdnYm1oZ0pfd01hRUN6MkRGQTM2WHE3bldoSUVJUkpqYkRjdFBkZ09RRFJHdG9ydFVFSEo0WjI2Wmp5NjZkeVNROTBwLU9SMnY4RFpkaFpLNXhfZXRERzNleUE3TGt2eTNQWjdiYVgtUDhqdHJmbnFXVldQYnZXSW0tQ0c3Tm51ZEdTOEE2SWEzX1RqZTlLVlNhZTdNU21KOGt0WEFzbnRpSUhWenY4dk9lSExYQ0lSdG1JZnQ0N3JDMW9kRnVyVU9SamRpNHZKdXZIMmhlWnR0SjdLV0ZsNjFGZUtqNndlMlJENWdtaw?oc=5",
-   "dominio": "diariodistrito.sapo.pt",
-   "fonte": "Diário do Distrito",
-   "confiavel": true,
-   "nota": 30.0,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-30T04:35:56+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "ee00beea630c12ce"
-   ],
-   "ts": "2026-12-30T20:00:56.884435+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-30",
+ "ultimo_resumo": "2026-12-31",
  "sugeridas": {},
  "sugeridas_antigas": [
   "publico.pt",
@@ -199,7 +82,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -556,7 +439,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -640,7 +523,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -652,7 +535,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -664,7 +547,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -676,7 +559,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -700,56 +583,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T07:01:01.931963+00:00"
+   "ultima": "2026-12-31T08:00:50.905757+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T16:15:56.470328+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T16:15:56.470328+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T17:15:56.611146+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T17:15:56.611146+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T18:16:03.182068+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T18:16:03.182068+00:00",
@@ -1604,52 +1442,54 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "titulo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGNDV0czaDF6X3dEajNZX0gwN3RWTjNqTVl1WGUyTVZsbU9kWDhxcUNTa2JjTmJrUjJjNUVvQnRYc2dqVHh3dVdpYXVzcnJEdnhFUDZOUWdfeVl4QnhlbTA4ZWVzTFRoekVPOHpzaXFzc2Y2Vk5malFEMnJXT0tFSGVVNk03OUpQVWVLZlFIX3ZaVlJKZk9hdnBSZ2g3Qi1xLXh6UFJGOVAzSTI0Q25YeURZS2NQN081VlE0Z0RqbzlQbnNIVW4tM1FlcGs?oc=5",
+   "fonte": "24 Notícias",
+   "nota": 42.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "titulo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1VTT2RsRUZMQmY4T2g5VUhuOFcxam5Uc0VFeDY5R2t6ZWxGaDlpRDFqM2YwQmpidmlJdmRndnFxR2tFclBscFFiNFFfelZIWTZLNFF3VTNtSG0ybnpHbFYyQ3F2VF8wWFpJUkZNbS1DY3JtTkdQOGhzWHFXZV9yYmFUSFQ1U0wwYTdxR2tCZHJXSnc4LVcxT0dR?oc=5",
+   "fonte": "reconquista.pt",
+   "nota": 34.5,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "titulo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcVdYbnhrMlI2aWRnZzdnYm1oZ0pfd01hRUN6MkRGQTM2WHE3bldoSUVJUkpqYkRjdFBkZ09RRFJHdG9ydFVFSEo0WjI2Wmp5NjZkeVNROTBwLU9SMnY4RFpkaFpLNXhfZXRERzNleUE3TGt2eTNQWjdiYVgtUDhqdHJmbnFXVldQYnZXSW0tQ0c3Tm51ZEdTOEE2SWEzX1RqZTlLVlNhZTdNU21KOGt0WEFzbnRpSUhWenY4dk9lSExYQ0lSdG1JZnQ0N3JDMW9kRnVyVU9SamRpNHZKdXZIMmhlWnR0SjdLV0ZsNjFGZUtqNndlMlJENWdtaw?oc=5",
+   "fonte": "Diário do Distrito",
+   "nota": 30.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "titulo": "Fundo Ambiental apoia municípios de projetos renováveis",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGdGOWNsWm5LeGl4TzVWX2NLU2ttNXpjNHBLdTVVSDdudDgyU19fS0dJbXBySHViR3FDaEMzb2pDQnItUGVHVlNZSVRRbmtQT2doSHhhTWEtdTJpbUFkcktQVHRVNEpKVlNzTUdBY1lyWXREU2tFN1I5T0VVd0Zqa3ItVDVHVjMwVVRhU3RmeFIyTDZqdk5FaGwyLVlLZlFT?oc=5",
+   "fonte": "Indústria e Ambiente",
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "titulo": "Governo prolonga apoio de 25 euros por botija de gás",
+   "link": "https://eco.sapo.pt/2026/12/30/governo-prolonga-apoio-de-25-euros-por-botija-de-gas-ate-31-de-marco-de-2027/",
+   "fonte": "SAPO",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T08:00:56.608472+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 1,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T09:00:58.143974+00:00",
    "pesquisas": [
@@ -3547,12 +3387,53 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T08:00:50.905757+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 5,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T07:01:01.931963+00:00",
-  "centralpress.pt": "2026-12-31T07:01:01.931963+00:00",
-  "cm-serta.pt": "2026-12-31T07:01:01.931963+00:00"
+  "contaspoupanca.pt": "2026-12-31T08:00:50.905757+00:00",
+  "centralpress.pt": "2026-12-31T08:00:50.905757+00:00",
+  "cm-serta.pt": "2026-12-31T08:00:50.905757+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3561,8 +3442,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T07:01:01.931963+00:00",
-  "Apoio fundo ambiental": "2026-12-31T07:01:01.931963+00:00"
+  "Sertã": "2026-12-31T08:00:50.905757+00:00",
+  "Apoio fundo ambiental": "2026-12-31T08:00:50.905757+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4225,7 +4106,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T07:01:01.931963+00:00",
+   "verificado": "2026-12-31T08:00:50.905757+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4552,7 +4433,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T07:01:01.931963+00:00",
+   "verificado": "2026-12-31T08:00:50.905757+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5100,9 +4981,9 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-31T07:01:01.931963+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-31T08:00:50.905757+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
