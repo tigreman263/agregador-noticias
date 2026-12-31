@@ -216,21 +216,6 @@
    "exemplo": "O apoio do Governo à compra de elétricos é o caminho certo?",
    "ultima": "2026-12-03T05:31:15.698577+00:00"
   },
-  "contaspoupanca.pt": {
-   "nome": "Contas Poupança",
-   "site": "https://contaspoupanca.pt",
-   "ids": [
-    "24ccbfe16a1d0cdc",
-    "bc0abb0a1dc500c2",
-    "45ac2c2affa56242",
-    "a553c71ed194a65d"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Vale Eficiência II: famílias começam a receber e-mails para obter 1.599 euros. Há novos prazos e condições",
-   "ultima": "2026-12-01T09:16:14.121053+00:00"
-  },
   "avozdoalgarve.pt": {
    "nome": "A voz do Algarve",
    "site": "https://www.avozdoalgarve.pt",
@@ -270,30 +255,6 @@
    ],
    "exemplo": "Fundo Ambiental investiu mais de 78,2 ME na descarbonização e mobilidade em outubro",
    "ultima": "2026-12-25T09:15:59.248167+00:00"
-  },
-  "e-konomista.pt": {
-   "nome": "Ekonomista",
-   "site": "https://www.e-konomista.pt",
-   "ids": [
-    "0f29548579d2c7a8"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Vale Eficiência II reabre candidaturas: famílias podem receber até 1.599 euros",
-   "ultima": "2026-12-01T09:16:14.121053+00:00"
-  },
-  "rfm.pt": {
-   "nome": "RFM",
-   "site": "https://rfm.pt",
-   "ids": [
-    "1f8a2010913e3d73"
-   ],
-   "pesquisas": [
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "Vale Eficiência II está de volta: podes receber até 1.599 euros para melhorar a tua casa",
-   "ultima": "2026-12-01T09:16:14.121053+00:00"
   },
   "rtp.pt": {
    "nome": "RTP",
@@ -626,33 +587,6 @@
  },
  "ultima_descoberta": "2026-12-31",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T18:16:03.182068+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T19:15:56.283415+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T20:16:15.026042+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-26T21:15:53.575318+00:00",
@@ -1525,53 +1459,36 @@
    "fonte": "SAPO",
    "nota": 19.5,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T10:00:54.648723+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T10:00:54.648723+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T10:00:54.648723+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T10:00:57.207574+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 745,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 545,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 2,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T11:01:01.227547+00:00",
    "pesquisas": [
@@ -3466,22 +3383,68 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T10:00:54.648723+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 639,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 639,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "Rádio Hertz",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T09:00:58.417880+00:00",
-  "centralpress.pt": "2026-12-31T09:00:58.417880+00:00",
-  "cm-serta.pt": "2026-12-31T09:00:58.417880+00:00"
+  "contaspoupanca.pt": "2026-12-31T10:00:54.648723+00:00",
+  "centralpress.pt": "2026-12-31T10:00:54.648723+00:00",
+  "cm-serta.pt": "2026-12-31T10:00:54.648723+00:00"
  },
  "lentos": {},
  "testes_diretos": {
   "cm-serta.pt": "2026-12-30T20:00:56.601157+00:00",
   "contaspoupanca.pt": "2026-12-30T20:00:56.601157+00:00",
-  "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
+  "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T09:00:58.417880+00:00",
-  "Apoio fundo ambiental": "2026-12-31T09:00:58.417880+00:00"
+  "Sertã": "2026-12-31T10:00:54.648723+00:00",
+  "Apoio fundo ambiental": "2026-12-31T10:00:54.648723+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4144,28 +4107,25 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T09:00:58.417880+00:00",
+   "verificado": "2026-12-31T10:00:54.648723+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-31T07:01:01.931963+00:00",
+   "mudou": "2026-12-31T10:00:54.648723+00:00",
    "mudanca": {
     "mais": [
-     "CLDS 5G – Somos o abraço que conforta, a equipa que acolhe.",
-     "Sertã celebra o 25 de Abril com música, tradição e memória",
-     "Notícias",
-     "EDITAL N",
-     "Mais de 2 milhões de euros já pagos para recuperação de habitações na Sertã"
+     "Teleassistência"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
+    "Teleassistência",
     "Abastecimento de água",
     "Hemeroteca Digital da Sertã - A Biblioteca digital no Portal",
     "Programa “Férias Ativas” anima verão até final de agosto",
@@ -4193,6 +4153,7 @@
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
+    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
@@ -4212,7 +4173,6 @@
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
     "Requerimentos",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º134/2025",
@@ -4261,8 +4221,7 @@
     "Outros Eventos",
     "Untitled",
     "Notícias",
-    "EDITAL N",
-    "Mais de 2 milhões de euros já pagos para recuperação de habitações na Sertã"
+    "EDITAL N"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4355,6 +4314,7 @@
     "FIGUEIRÓ DOS VINHOS: Das estradas de terra ao futuro em meio século de democracia",
     "SERTÃ/Troviscal: Uma freguesia com desafios, onde as oportunidades estão à espreita",
     "OLEIROS: Entre memórias e elogios ao passado ainda há desafios a vencer",
+    "PROENÇA-A-NOVA: A memória de quem fez e os desafios do futuro",
     "Debates Autárquicos 2025",
     "Vila de Rei - Debate Autárquico 2025",
     "Oleiros - Debate Autárquico 2025",
@@ -4471,21 +4431,19 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T09:00:58.417880+00:00",
+   "verificado": "2026-12-31T10:00:54.648723+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-31T07:01:01.931963+00:00",
+   "mudou": "2026-12-31T10:00:54.648723+00:00",
    "mudanca": {
     "mais": [
-     "quinta-feira, 31 dezembro 2026"
+     "PROENÇA-A-NOVA: A memória de quem fez e os desafios do futuro"
     ],
-    "menos": [
-     "quarta-feira, 30 dezembro 2026"
-    ],
+    "menos": [],
     "n_mais": 1,
-    "n_menos": 1
+    "n_menos": 0
    },
    "via": "site",
    "erro_site": "",
@@ -4926,6 +4884,7 @@
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "Simuladores",
+    "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Carro",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
@@ -4994,6 +4953,7 @@
     "Já experimentou fazer o \"Orçamento do Estado\" da sua família? Seria aprovado ou chumbado?",
     "Ministério das Finanças esclarece polémica sobre limites impostos pela AT para a isenção de mais-valias",
     "Vamos a contas: “Vou regressar a Portugal. Invisto ou guardo as poupanças para a entrada da casa?”",
+    "Simulador de Orçamento Familiar",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (13 a 19 de julho)",
     "Combustíveis | Preço justo dos combustíveis baixa entre 8 e 10 cêntimos esta semana",
     "Investir em PPR: Quanto estou a ganhar (ou a perder) em fevereiro de 2026",
@@ -5015,27 +4975,22 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-    "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-    "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
    ],
-   "verificado": "2026-12-31T09:00:58.417880+00:00",
-   "falhas": 2,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2026-12-31T10:00:54.648723+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-31T07:01:01.931963+00:00",
+   "mudou": "2026-12-31T10:00:54.648723+00:00",
    "mudanca": {
     "mais": [
-     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
-     "Quanto vai receber de subsídio de Natal? Calcule o valor líquido com o simulador do Contas-poupança",
-     "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024",
-     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
-     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
+     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
+     "Simulador de Orçamento Familiar"
     ],
     "menos": [],
-    "n_mais": 5,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
