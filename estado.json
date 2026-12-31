@@ -29,12 +29,50 @@
   "daf97748a8a44d72": "2026-12-30T12:01:06.862400+00:00",
   "9df4a7d678e69a5b": "2026-12-30T17:01:07.441142+00:00",
   "16f90bceba96b74f": "2026-12-30T18:00:58.331242+00:00",
-  "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00"
+  "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00",
+  "3d5d099a7ffe65be": "2026-12-31T09:00:58.417880+00:00"
  },
- "resumo": [],
+ "resumo": [
+  {
+   "titulo": "Vive em Lisboa e sofre com o barulho dos aviões? Tem até hoje para pedir um apoio de até 1.250 euros",
+   "link": "https://sapo.pt/artigo/vive-em-lisboa-e-sofre-com-o-barulho-dos-avioes-tem-ate-hoje-para-pedir-um-apoio-de-ate-1-250-euros-6b360fb64ecad1b7e50ed45c",
+   "dominio": "sapo.pt",
+   "fonte": "SAPO",
+   "confiavel": true,
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Fundo Ambiental"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2026-12-31T08:15:19+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "3d5d099a7ffe65be"
+   ],
+   "ts": "2026-12-31T09:00:58.417880+00:00"
+  }
+ ],
  "adiados": [],
  "ultimo_resumo": "2026-12-31",
- "sugeridas": {},
+ "sugeridas": {
+  "industriaeambiente.pt": {
+   "dominio": "industriaeambiente.pt",
+   "nome": "Indústria e Ambiente",
+   "n": 2,
+   "pesquisas": [
+    "Apoio fundo ambiental"
+   ],
+   "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
+   "site": "https://www.industriaeambiente.pt",
+   "feed": "http://feeds.feedburner.com/industriaeambiente",
+   "em": "2026-12-31T09:00:58.417880+00:00"
+  }
+ },
  "sugeridas_antigas": [
   "publico.pt",
   "noticiasaominuto.com",
@@ -56,7 +94,6 @@
    "nome": "SAPO",
    "site": "https://sapo.pt",
    "ids": [
-    "f10ce58980c024f7",
     "071fcfe0e69baf73",
     "fa9e3db7f56d8089",
     "1c596c04950f5a4c",
@@ -75,14 +112,15 @@
     "f294f23817dcc532",
     "feadf5947189a919",
     "c83408aba727ab17",
-    "9df4a7d678e69a5b"
+    "9df4a7d678e69a5b",
+    "3d5d099a7ffe65be"
    ],
    "pesquisas": [
     "Sertã",
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -439,7 +477,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -499,7 +537,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental reforça apoios para recuperação dos territórios, tratamento de resíduos e compensações a municípios por centros eletroprodutores",
-   "ultima": "2026-12-30T09:01:16.292546+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "jornaldeleiria.pt": {
    "nome": "Jornal de Leiria",
@@ -511,7 +549,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-30T09:01:16.292546+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -523,7 +561,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -535,7 +573,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -547,7 +585,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -559,7 +597,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -583,10 +621,10 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T08:00:50.905757+00:00"
+   "ultima": "2026-12-31T09:00:58.417880+00:00"
   }
  },
- "ultima_descoberta": "2026-12-30",
+ "ultima_descoberta": "2026-12-31",
  "enviados": [
   {
    "tipo": "pagina",
@@ -1490,49 +1528,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T09:00:58.143974+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 645,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 645,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T10:00:57.207574+00:00",
    "pesquisas": [
@@ -3428,12 +3423,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T09:00:58.417880+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 559,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 1,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T08:00:50.905757+00:00",
-  "centralpress.pt": "2026-12-31T08:00:50.905757+00:00",
-  "cm-serta.pt": "2026-12-31T08:00:50.905757+00:00"
+  "contaspoupanca.pt": "2026-12-31T09:00:58.417880+00:00",
+  "centralpress.pt": "2026-12-31T09:00:58.417880+00:00",
+  "cm-serta.pt": "2026-12-31T09:00:58.417880+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3442,8 +3480,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T08:00:50.905757+00:00",
-  "Apoio fundo ambiental": "2026-12-31T08:00:50.905757+00:00"
+  "Sertã": "2026-12-31T09:00:58.417880+00:00",
+  "Apoio fundo ambiental": "2026-12-31T09:00:58.417880+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4106,7 +4144,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T08:00:50.905757+00:00",
+   "verificado": "2026-12-31T09:00:58.417880+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4433,7 +4471,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T08:00:50.905757+00:00",
+   "verificado": "2026-12-31T09:00:58.417880+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4981,8 +5019,8 @@
     "Vamos a contas: Tenho 32.500 € no banco. Faz sentido investir agora 100 € por mês no S&P 500 e em ouro?",
     "Use esta MINUTA para saber quanto está a render (ou não) o seu PPR"
    ],
-   "verificado": "2026-12-31T08:00:50.905757+00:00",
-   "falhas": 1,
+   "verificado": "2026-12-31T09:00:58.417880+00:00",
+   "falhas": 2,
    "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
