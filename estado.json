@@ -437,7 +437,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T12:01:07.469354+00:00"
+   "ultima": "2026-12-31T13:00:47.228305+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -545,7 +545,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T12:01:07.469354+00:00"
+   "ultima": "2026-12-31T13:00:47.228305+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -557,7 +557,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T12:01:07.469354+00:00"
+   "ultima": "2026-12-31T13:00:47.228305+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -581,20 +581,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T12:01:07.469354+00:00"
+   "ultima": "2026-12-31T13:00:47.228305+00:00"
   }
  },
  "ultima_descoberta": "2026-12-31",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T07:16:22.325148+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-27T07:16:22.325148+00:00",
@@ -1485,51 +1476,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T13:00:47.228305+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T13:00:54.429319+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 658,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 558,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T14:00:57.071899+00:00",
    "pesquisas": [
@@ -3425,12 +3383,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T13:00:47.228305+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T12:01:07.469354+00:00",
-  "centralpress.pt": "2026-12-31T12:01:07.469354+00:00",
-  "cm-serta.pt": "2026-12-31T12:01:07.469354+00:00"
+  "contaspoupanca.pt": "2026-12-31T13:00:47.228305+00:00",
+  "centralpress.pt": "2026-12-31T13:00:47.228305+00:00",
+  "cm-serta.pt": "2026-12-31T13:00:47.228305+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3439,8 +3439,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T12:01:07.469354+00:00",
-  "Apoio fundo ambiental": "2026-12-31T12:01:07.469354+00:00"
+  "Sertã": "2026-12-31T13:00:47.228305+00:00",
+  "Apoio fundo ambiental": "2026-12-31T13:00:47.228305+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4103,9 +4103,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T12:01:07.469354+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-31T13:00:47.228305+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-31T12:01:07.469354+00:00",
@@ -4350,12 +4350,25 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "NOVOS PREÇOS: Ano de 2027 chega com aumentos diversos",
+    "Beira Baixa",
+    "Médio Tejo",
+    "Nacional",
+    "31-12-2026",
+    "Luz, rendas, portagens e transportes vai ficar mais caros",
+    "GNR: Aumenta número de mortos nas estradas",
+    "Beira Baixa",
+    "Médio Tejo",
+    "31-12-2026",
+    "VILA DE REI: Biblioteca recebe ‘A Voz da Mente’ dedicada à saúde mental",
+    "Vila de Rei",
+    "Beira Baixa",
+    "31-12-2026",
     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
     "Sertã",
     "Beira Baixa",
     "31-12-2026",
     "Última hora",
-    "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades",
     "FERREIRA DO ZÊZERE: Novos focos de gripe aviária detetados",
     "Ferreira do Zêzere",
     "Região",
@@ -4402,20 +4415,6 @@
     "Médio Tejo",
     "Nacional",
     "30-12-2026",
-    "SERTÃ: Ecomercado regressa em 2027",
-    "Sertã",
-    "Beira Baixa",
-    "29-12-2026",
-    "PROENÇA-A-NOVA: FlixBus chega ao concelho",
-    "Beira Baixa",
-    "Proença-a-Nova",
-    "Castelo Branco",
-    "29-12-2026",
-    "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
-    "Mação",
-    "Médio Tejo",
-    "Educação",
-    "29-12-2026",
     "1",
     "2",
     "3",
@@ -4429,25 +4428,34 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T12:01:07.469354+00:00",
+   "verificado": "2026-12-31T13:00:47.228305+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-31T12:01:07.469354+00:00",
+   "mudou": "2026-12-31T13:00:47.228305+00:00",
    "mudanca": {
     "mais": [
-     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
-     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
-     "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades"
+     "NOVOS PREÇOS: Ano de 2027 chega com aumentos diversos",
+     "Nacional",
+     "Luz, rendas, portagens e transportes vai ficar mais caros",
+     "GNR: Aumenta número de mortos nas estradas",
+     "VILA DE REI: Biblioteca recebe ‘A Voz da Mente’ dedicada à saúde mental",
+     "Vila de Rei"
     ],
     "menos": [
-     "Na União de Freguesias de Areias e Pias e na freguesia de Nossa Senhora do Pranto",
-     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
-     "Cernache do Bonjardim"
+     "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades",
+     "SERTÃ: Ecomercado regressa em 2027",
+     "Sertã",
+     "PROENÇA-A-NOVA: FlixBus chega ao concelho",
+     "Proença-a-Nova",
+     "Castelo Branco",
+     "MAÇÃO: Município distingue mérito escolar e entrega 25 bolsas de estudo",
+     "Mação",
+     "Educação"
     ],
-    "n_mais": 3,
-    "n_menos": 3
+    "n_mais": 6,
+    "n_menos": 9
    },
    "via": "site",
    "erro_site": "",
@@ -4880,9 +4888,9 @@
   },
   "https://contaspoupanca.pt/": {
    "linhas_google": [
+    "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
-    "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
     "Gastei 1.821 € para instalar um carregador para o carro elétrico na garagem. Porque paguei quase 7 vezes mais do que o meu colega?",
     "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
@@ -4981,7 +4989,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-31T12:01:07.469354+00:00",
+   "verificado": "2026-12-31T13:00:47.228305+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
