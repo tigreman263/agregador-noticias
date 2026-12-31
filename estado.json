@@ -199,7 +199,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -556,7 +556,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -640,7 +640,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -652,7 +652,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -664,7 +664,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -676,7 +676,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -700,7 +700,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T04:00:59.967924+00:00"
+   "ultima": "2026-12-31T05:00:56.307789+00:00"
   }
  },
  "ultima_descoberta": "2026-12-30",
@@ -1607,45 +1607,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T05:01:10.181009+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 725,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 825,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Médio Tejo",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T06:00:49.340888+00:00",
    "pesquisas": [
@@ -3550,12 +3511,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T05:00:56.307789+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 659,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 559,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-30T22:01:13.493415+00:00",
-  "centralpress.pt": "2026-12-31T04:00:59.967924+00:00",
-  "cm-serta.pt": "2026-12-31T04:00:59.967924+00:00"
+  "centralpress.pt": "2026-12-31T05:00:56.307789+00:00",
+  "cm-serta.pt": "2026-12-31T05:00:56.307789+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3564,8 +3559,8 @@
   "centralpress.pt": "2026-12-30T09:01:16.097285+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T04:00:59.967924+00:00",
-  "Apoio fundo ambiental": "2026-12-31T04:00:59.967924+00:00"
+  "Sertã": "2026-12-31T05:00:56.307789+00:00",
+  "Apoio fundo ambiental": "2026-12-31T05:00:56.307789+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
