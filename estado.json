@@ -586,24 +586,6 @@
  "enviados": [
   {
    "tipo": "pagina",
-   "ts": "2026-12-27T11:15:54.065135+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T11:15:54.065135+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
    "ts": "2026-12-27T14:15:55.685115+00:00",
    "titulo": "Mudou: cm-serta",
    "link": "https://cm-serta.pt/comunicacao/noticias",
@@ -1483,52 +1465,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T21:00:53.154701+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T21:00:53.154701+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T21:00:53.481926+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T22:00:54.672095+00:00",
    "pesquisas": [
@@ -3421,22 +3378,65 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T21:00:53.154701+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 455,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T20:00:49.693644+00:00",
-  "centralpress.pt": "2026-12-31T20:00:49.693644+00:00",
-  "cm-serta.pt": "2026-12-31T20:00:49.693644+00:00"
+  "contaspoupanca.pt": "2026-12-31T21:00:53.154701+00:00",
+  "centralpress.pt": "2026-12-31T21:00:53.154701+00:00",
+  "cm-serta.pt": "2026-12-31T21:00:53.154701+00:00"
  },
  "lentos": {},
  "testes_diretos": {
-  "cm-serta.pt": "2026-12-30T20:00:56.601157+00:00",
-  "contaspoupanca.pt": "2026-12-30T20:00:56.601157+00:00",
+  "cm-serta.pt": "2026-12-31T21:00:52.925361+00:00",
+  "contaspoupanca.pt": "2026-12-31T21:00:52.925361+00:00",
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T20:00:49.693644+00:00",
-  "Apoio fundo ambiental": "2026-12-31T20:00:49.693644+00:00"
+  "Sertã": "2026-12-31T21:00:53.154701+00:00",
+  "Apoio fundo ambiental": "2026-12-31T21:00:53.154701+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4099,22 +4099,21 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T20:00:49.693644+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-31T21:00:53.154701+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-31T19:01:07.191636+00:00",
+   "mudou": "2026-12-31T21:00:53.154701+00:00",
    "mudanca": {
     "mais": [
-     "Ficha técnica"
+     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR"
     ],
     "menos": [],
     "n_mais": 1,
     "n_menos": 0
    },
    "linhas_google": [
-    "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
     "Serviços Online",
@@ -4150,6 +4149,7 @@
     "Espaços Museológicos",
     "Untitled",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "Untitled",
     "Regulamentos",
     "BUPi",
@@ -4189,7 +4189,6 @@
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
     "Tarifas",
-    "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
     "Untitled",
@@ -4213,7 +4212,8 @@
     "Horários",
     "Impostos e Taxas Municipais",
     "Freguesias",
-    "Outros Eventos"
+    "Outros Eventos",
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4423,7 +4423,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T20:00:49.693644+00:00",
+   "verificado": "2026-12-31T21:00:53.154701+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4883,7 +4883,6 @@
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Carro",
-    "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas Poupança | Dê um aumento a si próprio!",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
@@ -4971,18 +4970,19 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-31T20:00:49.693644+00:00",
+   "verificado": "2026-12-31T21:00:53.154701+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-31T20:00:49.693644+00:00",
+   "mudou": "2026-12-31T21:00:53.154701+00:00",
    "mudanca": {
     "mais": [
-     "Contas Poupança | Dê um aumento a si próprio!"
+     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
     ],
     "menos": [],
     "n_mais": 1,
