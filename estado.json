@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "de971222c109e038": "2026-12-17T11:45:43.656844+00:00",
   "7b3f315ea67583a0": "2026-12-17T13:45:51.116924+00:00",
   "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00",
   "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
@@ -438,7 +437,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2026-12-31T12:01:07.469354+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -546,7 +545,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2026-12-31T12:01:07.469354+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -558,7 +557,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2026-12-31T12:01:07.469354+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -582,38 +581,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2026-12-31T12:01:07.469354+00:00"
   }
  },
  "ultima_descoberta": "2026-12-31",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T21:15:53.575318+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-26T22:16:12.733594+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T07:16:22.325148+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-27T07:16:22.325148+00:00",
@@ -1486,53 +1458,36 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T12:01:07.469354+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T12:01:07.469354+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2026-12-31T12:01:07.469354+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T12:00:59.547993+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 548,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 748,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
-    "Sertã · Médio Tejo: HTTPError: 500 Server Error: Internal Server Error for url: https://mediotejo.net/feed/"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Médio Tejo",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T13:00:54.429319+00:00",
    "pesquisas": [
@@ -3430,12 +3385,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T12:01:07.469354+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 3,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T11:00:53.809588+00:00",
-  "centralpress.pt": "2026-12-31T11:00:53.809588+00:00",
-  "cm-serta.pt": "2026-12-31T11:00:53.809588+00:00"
+  "contaspoupanca.pt": "2026-12-31T12:01:07.469354+00:00",
+  "centralpress.pt": "2026-12-31T12:01:07.469354+00:00",
+  "cm-serta.pt": "2026-12-31T12:01:07.469354+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3444,8 +3439,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T11:00:53.809588+00:00",
-  "Apoio fundo ambiental": "2026-12-31T11:00:53.809588+00:00"
+  "Sertã": "2026-12-31T12:01:07.469354+00:00",
+  "Apoio fundo ambiental": "2026-12-31T12:01:07.469354+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4108,18 +4103,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T11:00:53.809588+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2026-12-31T12:01:07.469354+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-31T10:00:54.648723+00:00",
+   "mudou": "2026-12-31T12:01:07.469354+00:00",
    "mudanca": {
     "mais": [
-     "Teleassistência"
+     "Atendimento no Município para apoio após a Tempestade Kristin",
+     "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4132,6 +4128,7 @@
     "Programa “Férias Ativas” anima verão até final de agosto",
     "Login",
     "XIV Rali Histórico Vila da Sertã",
+    "Atendimento no Município para apoio após a Tempestade Kristin",
     "Bem-vindo à Rede de Bibliotecas da Sertã",
     "Eventos Futuros",
     "Águas Residuais",
@@ -4154,7 +4151,6 @@
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
-    "Untitled",
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
@@ -4199,6 +4195,7 @@
     "Tarifas",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
+    "Untitled",
     "Mandato 2025/2029 EDITAL N.º137/2025",
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Mandato 2025/2529 EDITAL N.º153/2025",
@@ -4214,15 +4211,14 @@
     "Desporto",
     "Untitled",
     "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória",
     "EDITAL N",
     "Horários",
     "Impostos e Taxas Municipais",
+    "BUPI - Proprietários recebem notificações para registar terrenos gratuitamente até final de 2025",
     "Freguesias",
     "Outros Eventos",
     "Untitled",
-    "Notícias",
-    "EDITAL N"
+    "Notícias"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4334,6 +4330,8 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+    "Última hora",
     "FERREIRA DO ZÊZERE: Novos focos de gripe aviária detetados",
     "Última hora",
     "SERTÃ: Vereador do PSD acusa Carlos Miranda de ser o \"campeão dos ajustes diretos\"",
@@ -4352,6 +4350,12 @@
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+    "Sertã",
+    "Beira Baixa",
+    "31-12-2026",
+    "Última hora",
+    "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades",
     "FERREIRA DO ZÊZERE: Novos focos de gripe aviária detetados",
     "Ferreira do Zêzere",
     "Região",
@@ -4359,7 +4363,6 @@
     "Saúde",
     "30-12-2026",
     "Última hora",
-    "Na União de Freguesias de Areias e Pias e na freguesia de Nossa Senhora do Pranto",
     "REGIÃO: Municípios recebem apoio do Fundo Ambiental",
     "Oleiros",
     "Penamacor",
@@ -4413,12 +4416,6 @@
     "Médio Tejo",
     "Educação",
     "29-12-2026",
-    "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
-    "Cernache do Bonjardim",
-    "Sertã",
-    "Beira Baixa",
-    "29-12-2026",
-    "Última hora",
     "1",
     "2",
     "3",
@@ -4432,19 +4429,25 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T11:00:53.809588+00:00",
+   "verificado": "2026-12-31T12:01:07.469354+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2026-12-31T10:00:54.648723+00:00",
+   "mudou": "2026-12-31T12:01:07.469354+00:00",
    "mudanca": {
     "mais": [
-     "PROENÇA-A-NOVA: A memória de quem fez e os desafios do futuro"
+     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+     "SERTÃ: Número “brutal” de atividades das associações com visões diferentes",
+     "Vereadores do PSD com análises distintas e presidente da câmara a destacar o apoio municipal dado às coletividades"
     ],
-    "menos": [],
-    "n_mais": 1,
-    "n_menos": 0
+    "menos": [
+     "Na União de Freguesias de Areias e Pias e na freguesia de Nossa Senhora do Pranto",
+     "CERNACHE DO BONJARDIM: Israel Dionísio quer ajudar o Sernache a manter-se na Liga 3",
+     "Cernache do Bonjardim"
+    ],
+    "n_mais": 3,
+    "n_menos": 3
    },
    "via": "site",
    "erro_site": "",
@@ -4915,6 +4918,7 @@
     "Apoio até 17 mil euros para comprar um carro elétrico: quem tem direito, quanto recebe e como pedir?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (17 a 23 de agosto)",
     "Subscrever Newsletter",
+    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "Amortizar o crédito à habitação: quanto baixa a prestação e quanto poupa em juros? Use o simulador do Contas-poupança",
     "Esta semana no podcast Contas-poupança: três decisões financeiras que podem fazer muita diferença nas suas contas",
     "Como vou poupar 400 euros por ano nas telecomunicações (e o filme que foi mudar de operadora)",
@@ -4926,22 +4930,22 @@
     "Ganhamos bem e mesmo assim não sobra dinheiro: o que estamos a fazer mal? (Reposição)",
     "Carros elétricos: Governo vai dar até 16.000 euros às famílias mais carenciadas. Saiba o que já se sabe",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "Política de Privacidade",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "Combustíveis mais baratos hoje | Preços por concelho",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "PPR com ou sem capital garantido? A mesma poupança pode render 30 mil ou 430 mil euros na reforma",
     "Supermercado mais caro? As minhas formas de poupar sem comprar menos",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
-    "Simulador de prestação do crédito à habitação: descubra quanto vai pagar na próxima revisão da Euribor",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
     "Termos e Condições",
@@ -4975,23 +4979,21 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)",
-    "IRS: Doentes oncológicos (e não só) podem recuperar benefícios fiscais perdidos até 2024"
+    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-31T11:00:53.809588+00:00",
+   "verificado": "2026-12-31T12:01:07.469354+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-31T10:00:54.648723+00:00",
+   "mudou": "2026-12-31T12:01:07.469354+00:00",
    "mudanca": {
     "mais": [
-     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
-     "Simulador de Orçamento Familiar"
+     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026"
     ],
     "menos": [],
-    "n_mais": 2,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
