@@ -1487,49 +1487,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-29T18:00:58.731463+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 451,
-     "relevantes": 1,
-     "alertas": 1
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 1,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-29T19:01:08.557419+00:00",
    "pesquisas": [
     {
@@ -3416,12 +3373,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T18:01:03.024401+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T17:00:51.535857+00:00",
-  "centralpress.pt": "2026-12-31T17:00:51.535857+00:00",
-  "cm-serta.pt": "2026-12-31T17:00:51.535857+00:00"
+  "contaspoupanca.pt": "2026-12-31T18:01:03.024401+00:00",
+  "centralpress.pt": "2026-12-31T18:01:03.024401+00:00",
+  "cm-serta.pt": "2026-12-31T18:01:03.024401+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3430,8 +3430,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T17:00:51.535857+00:00",
-  "Apoio fundo ambiental": "2026-12-31T17:00:51.535857+00:00"
+  "Sertã": "2026-12-31T18:01:03.024401+00:00",
+  "Apoio fundo ambiental": "2026-12-31T18:01:03.024401+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4094,9 +4094,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T17:00:51.535857+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2026-12-31T18:01:03.024401+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2026-12-31T14:00:57.095935+00:00",
@@ -4418,7 +4418,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T17:00:51.535857+00:00",
+   "verificado": "2026-12-31T18:01:03.024401+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4879,20 +4879,20 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
-    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
     "Imposto dos combustíveis dispara só hoje: mais 17,5 cêntimos por litro na gasolina e 11,6 no gasóleo",
     "Gastei 1.821 € para instalar um carregador para o carro elétrico na garagem. Porque paguei quase 7 vezes mais do que o meu colega?",
     "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
-    "Simuladores",
+    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Carro",
     "Onde estão os melhores juros com capital garantido: Dezembro 2026 - já pagam 3,75% (e um estrangeiro 4,25%)",
     "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
+    "Simuladores",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
     "PPR",
     "Pedro Andersson",
@@ -4936,10 +4936,10 @@
     "Política de Privacidade",
     "NOVA ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (20 a 26 de julho)",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em maio de 2026",
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Outubro 2026)",
     "OE2027: IRS, salário mínimo, pensões e casa. O que prevê a proposta do Governo",
     "Os 10 fundos de investimento nacionais que mais renderam esta semana (7 agosto de 2026)",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em março de 2026",
     "Combustíveis mais baratos hoje | Preços por concelho",
     "Vendeu a sua casa e está reformado ou tem mais de 65 anos? Pode poupar dezenas de milhares de euros em mais-valias",
     "PPR com ou sem capital garantido? A mesma poupança pode render 30 mil ou 430 mil euros na reforma",
@@ -4979,7 +4979,7 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2026-12-31T17:00:51.535857+00:00",
+   "verificado": "2026-12-31T18:01:03.024401+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
