@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "7d8ea148f8274df8": "2026-12-17T15:45:54.051998+00:00",
   "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
   "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00",
   "6d62f3e87d230e6e": "2026-12-18T16:45:53.763492+00:00",
@@ -436,7 +435,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T13:00:47.228305+00:00"
+   "ultima": "2026-12-31T16:00:53.644669+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -544,7 +543,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T13:00:47.228305+00:00"
+   "ultima": "2026-12-31T16:00:53.644669+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -556,7 +555,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T13:00:47.228305+00:00"
+   "ultima": "2026-12-31T16:00:53.644669+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -580,7 +579,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T13:00:47.228305+00:00"
+   "ultima": "2026-12-31T16:00:53.644669+00:00"
   }
  },
  "ultima_descoberta": "2026-12-31",
@@ -1487,52 +1486,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-29T16:01:21.348155+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 735,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 635,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-29T17:01:00.680817+00:00",
    "pesquisas": [
@@ -3424,12 +3377,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2026-12-31T16:00:53.644669+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2026-12-31T15:00:59.444552+00:00",
-  "centralpress.pt": "2026-12-31T15:00:59.444552+00:00",
-  "cm-serta.pt": "2026-12-31T15:00:59.444552+00:00"
+  "contaspoupanca.pt": "2026-12-31T16:00:53.644669+00:00",
+  "centralpress.pt": "2026-12-31T16:00:53.644669+00:00",
+  "cm-serta.pt": "2026-12-31T16:00:53.644669+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3438,8 +3431,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T15:00:59.444552+00:00",
-  "Apoio fundo ambiental": "2026-12-31T15:00:59.444552+00:00"
+  "Sertã": "2026-12-31T16:00:53.644669+00:00",
+  "Apoio fundo ambiental": "2026-12-31T16:00:53.644669+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4102,7 +4095,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2026-12-31T15:00:59.444552+00:00",
+   "verificado": "2026-12-31T16:00:53.644669+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4426,7 +4419,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2026-12-31T15:00:59.444552+00:00",
+   "verificado": "2026-12-31T16:00:53.644669+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4987,7 +4980,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
    ],
-   "verificado": "2026-12-31T15:00:59.444552+00:00",
+   "verificado": "2026-12-31T16:00:53.644669+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
