@@ -1487,41 +1487,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-30T03:00:55.271568+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
-  {
    "ts": "2026-12-30T04:00:57.110423+00:00",
    "pesquisas": [
     {
@@ -3427,12 +3392,52 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T02:59:25.613238+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 335,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 335,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertagin",
+    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efi",
+    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-31T22:01:08.241285+00:00",
-  "centralpress.pt": "2027-01-01T02:00:49.138010+00:00",
-  "cm-serta.pt": "2027-01-01T02:00:49.138010+00:00"
+  "centralpress.pt": "2027-01-01T02:59:25.613238+00:00",
+  "cm-serta.pt": "2027-01-01T02:59:25.613238+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3441,8 +3446,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T02:00:49.138010+00:00",
-  "Apoio fundo ambiental": "2027-01-01T02:00:49.138010+00:00"
+  "Sertã": "2027-01-01T02:59:25.613238+00:00",
+  "Apoio fundo ambiental": "2027-01-01T02:59:25.613238+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
