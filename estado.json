@@ -1,7 +1,5 @@
 {
  "vistos": {
-  "c67f3ad0f58e05b8": "2026-12-18T15:46:17.421735+00:00",
-  "0e54bd9f0d028a36": "2026-12-18T15:46:17.421735+00:00",
   "6d62f3e87d230e6e": "2026-12-18T16:45:53.763492+00:00",
   "845c56bc20d44b22": "2026-12-18T16:45:53.763492+00:00",
   "b364877c2fd644cc": "2026-12-18T20:45:54.796614+00:00",
@@ -1524,52 +1522,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T16:01:15.545182+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 639,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 639,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Rádio Hertz: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Portal Energia",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T17:01:07.441142+00:00",
    "pesquisas": [
@@ -3460,12 +3412,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T16:00:46.335284+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-01T15:01:26.793726+00:00",
-  "centralpress.pt": "2027-01-01T15:01:26.793726+00:00",
-  "cm-serta.pt": "2027-01-01T15:01:26.793726+00:00"
+  "contaspoupanca.pt": "2027-01-01T16:00:46.335284+00:00",
+  "centralpress.pt": "2027-01-01T16:00:46.335284+00:00",
+  "cm-serta.pt": "2027-01-01T16:00:46.335284+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3474,8 +3469,8 @@
   "centralpress.pt": "2027-01-01T11:00:43.629668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T15:01:26.793726+00:00",
-  "Apoio fundo ambiental": "2027-01-01T15:01:26.793726+00:00"
+  "Sertã": "2027-01-01T16:00:46.335284+00:00",
+  "Apoio fundo ambiental": "2027-01-01T16:00:46.335284+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4138,9 +4133,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-01T15:01:26.793726+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2027-01-01T16:00:46.335284+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2027-01-01T15:01:26.793726+00:00",
@@ -4463,7 +4458,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-01T15:01:26.793726+00:00",
+   "verificado": "2027-01-01T16:00:46.335284+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -5011,7 +5006,7 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2027-01-01T15:01:26.793726+00:00",
+   "verificado": "2027-01-01T16:00:46.335284+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
