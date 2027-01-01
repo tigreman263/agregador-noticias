@@ -93,7 +93,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Feira da Saúde de Penafiel reúne 27 participantes e debate o impacto da inteligência artificial",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "mediotejo.net": {
    "nome": "Médio Tejo",
@@ -411,7 +411,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2027-01-01T07:00:49.264958+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -483,7 +483,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Quatro municípios da região recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "correioalentejo.com": {
    "nome": "Correio Alentejo",
@@ -495,7 +495,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Concelhos de Aljustrel e Moura recebem apoio do Fundo Ambiental",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "construir.pt": {
    "nome": "Jornal CONSTRUIR",
@@ -507,7 +507,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6M€ a municípios que acolhem projectos de energia renovável",
-   "ultima": "2026-12-31T09:00:58.417880+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "reconquista.pt": {
    "nome": "reconquista.pt",
@@ -519,7 +519,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2027-01-01T07:00:49.264958+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -531,7 +531,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2027-01-01T07:00:49.264958+00:00"
+   "ultima": "2027-01-01T09:01:08.642298+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -558,17 +558,8 @@
    "ultima": "2027-01-01T02:00:49.138010+00:00"
   }
  },
- "ultima_descoberta": "2026-12-31",
+ "ultima_descoberta": "2027-01-01",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T19:15:57.209059+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-27T20:16:00.287941+00:00",
@@ -1459,55 +1450,18 @@
    "fonte": "SAPO",
    "nota": 19.5,
    "pesquisa": "Apoio fundo ambiental"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-01T09:01:08.642298+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T09:01:16.292546+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 735,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 635,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T10:00:55.692239+00:00",
    "pesquisas": [
@@ -3408,12 +3362,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T09:01:08.642298+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 1
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-01T08:00:45.863070+00:00",
-  "centralpress.pt": "2027-01-01T08:00:45.863070+00:00",
-  "cm-serta.pt": "2027-01-01T08:00:45.863070+00:00"
+  "contaspoupanca.pt": "2027-01-01T09:01:08.642298+00:00",
+  "centralpress.pt": "2027-01-01T09:01:08.642298+00:00",
+  "cm-serta.pt": "2027-01-01T09:01:08.642298+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3422,8 +3419,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T08:00:45.863070+00:00",
-  "Apoio fundo ambiental": "2027-01-01T08:00:45.863070+00:00"
+  "Sertã": "2027-01-01T09:01:08.642298+00:00",
+  "Apoio fundo ambiental": "2027-01-01T09:01:08.642298+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4086,17 +4083,17 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-01T08:00:45.863070+00:00",
+   "verificado": "2027-01-01T09:01:08.642298+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2027-01-01T08:00:45.863070+00:00",
+   "mudou": "2027-01-01T09:01:08.642298+00:00",
    "mudanca": {
     "mais": [
-     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
-     "Informação Geográfica Urbanismo",
-     "Ficha técnica"
+     "EDITAL N.º 15 / 2026",
+     "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
+     "Mandato 2025/2029 EDITAL N.º32/2026"
     ],
     "menos": [],
     "n_mais": 3,
@@ -4139,6 +4136,7 @@
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
+    "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "Untitled",
@@ -4162,7 +4160,9 @@
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º134/2025",
     "Contratação Pública",
+    "Maranho da Sertã reconhecido com Prémio Cinco Estrelas Regiões",
     "Contactos Úteis",
+    "Mandato 2025/2029 EDITAL N.º32/2026",
     "Espaços de Cowork e Incubação",
     "BOLSAS DE ESTUDO: CANDIDATURA RENOVAÇÃO",
     "BiblioAndante",
@@ -4189,7 +4189,6 @@
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "EDITAL N.º10/2026",
-    "Untitled",
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
@@ -4200,9 +4199,7 @@
     "ASA (Área de Serviço para Autocaravanas)",
     "Untitled",
     "Desporto",
-    "Untitled",
-    "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4412,7 +4409,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-01T08:00:45.863070+00:00",
+   "verificado": "2027-01-01T09:01:08.642298+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4960,9 +4957,9 @@
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2027-01-01T08:00:45.863070+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2027-01-01T09:01:08.642298+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
