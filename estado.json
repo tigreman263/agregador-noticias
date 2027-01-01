@@ -28,7 +28,8 @@
   "16f90bceba96b74f": "2026-12-30T18:00:58.331242+00:00",
   "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00",
   "3d5d099a7ffe65be": "2026-12-31T09:00:58.417880+00:00",
-  "ee63a5a7f4b944ff": "2027-01-01T14:00:44.730422+00:00"
+  "ee63a5a7f4b944ff": "2027-01-01T14:00:44.730422+00:00",
+  "565de895ba60275c": "2027-01-01T15:01:26.793726+00:00"
  },
  "resumo": [
   {
@@ -53,6 +54,29 @@
     "ee63a5a7f4b944ff"
    ],
    "ts": "2027-01-01T14:00:44.730422+00:00"
+  },
+  {
+   "titulo": "Vale Eficiência II: confirme até 25 de janeiro ou perde os 1.599 €",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdmFRUUJUU2FuUGFUc1BSbVZ4dWZoejhHU2ZHZ0lsRzk1NDhhQ0NEa0ttZVFlc1ZEd0NoY2lVZDBpelRrdVdHWFhTSWVVOUEtWDJPTVlQd2NXV0k4RHJST3R1cWF4TWI5UkxDX1V2VHo?oc=5",
+   "dominio": "canoticias.pt",
+   "fonte": "CA Notícias",
+   "confiavel": false,
+   "nota": 20.0,
+   "pesquisa": "Apoio fundo ambiental",
+   "achadas": {
+    "alta": [
+     "Vale Eficiência"
+    ],
+    "media": [],
+    "baixa": []
+   },
+   "n_fontes": 1,
+   "data": "2027-01-01T13:58:11+00:00",
+   "nivel": "resumo",
+   "ids": [
+    "565de895ba60275c"
+   ],
+   "ts": "2027-01-01T15:01:26.793726+00:00"
   }
  ],
  "adiados": [],
@@ -556,7 +580,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2027-01-01T14:00:44.730422+00:00"
+   "ultima": "2027-01-01T15:01:26.793726+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -586,26 +610,18 @@
    "nome": "CA Notícias",
    "site": "https://canoticias.pt",
    "ids": [
-    "ee63a5a7f4b944ff"
+    "ee63a5a7f4b944ff",
+    "565de895ba60275c"
    ],
    "pesquisas": [
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: até 25 de janeiro para não perder 1.599 €",
-   "ultima": "2027-01-01T14:00:44.730422+00:00"
+   "ultima": "2027-01-01T15:01:26.793726+00:00"
   }
  },
  "ultima_descoberta": "2027-01-01",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-28T07:15:54.051484+00:00",
-   "titulo": "Mudou: Radio condestável",
-   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
-   "fonte": "radiocondestavel.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-28T07:15:54.051484+00:00",
@@ -1496,55 +1512,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-01T15:01:26.793726+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T15:01:23.387880+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 639,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 739,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T16:01:15.545182+00:00",
    "pesquisas": [
@@ -3441,12 +3420,52 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T15:01:26.793726+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 1,
+     "alertas": 0
+    }
+   ],
+   "falhas": [],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-01T14:00:44.730422+00:00",
-  "centralpress.pt": "2027-01-01T14:00:44.730422+00:00",
-  "cm-serta.pt": "2027-01-01T14:00:44.730422+00:00"
+  "contaspoupanca.pt": "2027-01-01T15:01:26.793726+00:00",
+  "centralpress.pt": "2027-01-01T15:01:26.793726+00:00",
+  "cm-serta.pt": "2027-01-01T15:01:26.793726+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3455,8 +3474,8 @@
   "centralpress.pt": "2027-01-01T11:00:43.629668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T14:00:44.730422+00:00",
-  "Apoio fundo ambiental": "2027-01-01T14:00:44.730422+00:00"
+  "Sertã": "2027-01-01T15:01:26.793726+00:00",
+  "Apoio fundo ambiental": "2027-01-01T15:01:26.793726+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4119,20 +4138,19 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-01T14:00:44.730422+00:00",
-   "falhas": 2,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2027-01-01T15:01:26.793726+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2027-01-01T12:00:48.098749+00:00",
+   "mudou": "2027-01-01T15:01:26.793726+00:00",
    "mudanca": {
     "mais": [
-     "EDITAL N.º 15 / 2026",
-     "Ficha técnica",
-     "Desporto"
+     "Untitled",
+     "Passagem de Ano-Festas e Feiras"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4172,6 +4190,7 @@
     "Revisão do PDM da Sertã mais perto da conclusão",
     "Espaços Museológicos",
     "Untitled",
+    "Untitled",
     "EDITAL N.º 15 / 2026",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
@@ -4179,12 +4198,12 @@
     "Regulamentos",
     "BUPi",
     "Estrutura Orgânica",
+    "Passagem de Ano-Festas e Feiras",
     "INSCRIÇÃO NO PROGRAMA DE APOIO À FAMÍLIA – TEMPO DE ACOLHER",
     "Planos",
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
-    "Informação Geográfica Urbanismo",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Editais / Avisos",
     "Login",
@@ -4234,8 +4253,7 @@
     "clds 5g",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
-    "Untitled",
-    "Desporto"
+    "Untitled"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4445,7 +4463,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-01T14:00:44.730422+00:00",
+   "verificado": "2027-01-01T15:01:26.793726+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4993,7 +5011,7 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2027-01-01T14:00:44.730422+00:00",
+   "verificado": "2027-01-01T15:01:26.793726+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
