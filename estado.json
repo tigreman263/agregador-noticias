@@ -613,20 +613,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: até 25 de janeiro para não perder 1.599 €",
-   "ultima": "2027-01-01T15:01:26.793726+00:00"
+   "ultima": "2027-01-01T20:00:50.241048+00:00"
   }
  },
  "ultima_descoberta": "2027-01-01",
  "enviados": [
-  {
-   "tipo": "resumo",
-   "ts": "2026-12-28T08:15:58.481782+00:00",
-   "titulo": "Nove municípios do Alentejo vão receber compensações pela instalação de energias renováveis",
-   "link": "https://sapo.pt/artigo/nove-municipios-do-alentejo-vao-receber-compensacoes-pela-instalacao-de-energias-renovaveis-6b310f4d4ecad1b7e5a0644d",
-   "fonte": "SAPO",
-   "nota": 15.0,
-   "pesquisa": "Apoio fundo ambiental"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-28T09:15:59.402094+00:00",
@@ -1517,53 +1508,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-01T20:00:50.241048+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T20:00:56.884435+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 739,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 739,
-     "relevantes": 1,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Portal Energia",
-    "Rádio Hertz",
-    "cm-serta"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T21:01:19.123163+00:00",
    "pesquisas": [
@@ -3451,12 +3407,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T20:00:50.241048+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-01T19:00:45.078877+00:00",
-  "centralpress.pt": "2027-01-01T19:00:45.078877+00:00",
-  "cm-serta.pt": "2027-01-01T19:00:45.078877+00:00"
+  "contaspoupanca.pt": "2027-01-01T20:00:50.241048+00:00",
+  "centralpress.pt": "2027-01-01T20:00:50.241048+00:00",
+  "cm-serta.pt": "2027-01-01T20:00:50.241048+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3465,8 +3463,8 @@
   "centralpress.pt": "2027-01-01T11:00:43.629668+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T19:00:45.078877+00:00",
-  "Apoio fundo ambiental": "2027-01-01T19:00:45.078877+00:00"
+  "Sertã": "2027-01-01T20:00:50.241048+00:00",
+  "Apoio fundo ambiental": "2027-01-01T20:00:50.241048+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4129,7 +4127,7 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-01T19:00:45.078877+00:00",
+   "verificado": "2027-01-01T20:00:50.241048+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4455,7 +4453,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-01T19:00:45.078877+00:00",
+   "verificado": "2027-01-01T20:00:50.241048+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4909,8 +4907,9 @@
     "Gastei 1.821 € para instalar um carregador para o carro elétrico na garagem. Porque paguei quase 7 vezes mais do que o meu colega?",
     "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
-    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "Segurança Social: pensões chegam a 8 de janeiro, mas há apoios que só são pagos a 28. Veja todas as datas",
     "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu",
+    "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
     "A sua reforma vai chegar para viver bem? O que pode fazer já para não depender só da Segurança Social",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Carro",
@@ -4923,6 +4922,7 @@
     "Pedro Andersson",
     "Contas Poupança 16 Setembro",
     "Entrevista: O que deve saber antes de comprar um carro elétrico? Henrique Sánchez (UVE)",
+    "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana",
     "Simulador de amortização crédito à habitação",
     "GPL em 2026: Ainda compensa converter o carro para gás?",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (5 a 11 de outubro)",
@@ -4970,9 +4970,9 @@
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
-    "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
+    "Termos e Condições",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4999,25 +4999,22 @@
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
-    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
-    "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+    "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro"
    ],
-   "verificado": "2027-01-01T19:00:45.078877+00:00",
+   "verificado": "2027-01-01T20:00:50.241048+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2027-01-01T18:00:46.833748+00:00",
+   "mudou": "2027-01-01T20:00:50.241048+00:00",
    "mudanca": {
     "mais": [
-     "A sua reforma vai chegar para viver bem? O que pode fazer já para não depender só da Segurança Social",
-     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
+     "Segurança Social: pensões chegam a 8 de janeiro, mas há apoios que só são pagos a 28. Veja todas as datas",
+     "Erros no IRS, mercados em queda e juros dos Certificados de Aforro: os 3 episódios desta semana"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 2,
     "n_menos": 0
    }
   }
