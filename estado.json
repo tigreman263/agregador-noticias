@@ -29,33 +29,9 @@
   "ee00beea630c12ce": "2026-12-30T20:00:56.884435+00:00",
   "3d5d099a7ffe65be": "2026-12-31T09:00:58.417880+00:00"
  },
- "resumo": [
-  {
-   "titulo": "Vive em Lisboa e sofre com o barulho dos aviões? Tem até hoje para pedir um apoio de até 1.250 euros",
-   "link": "https://sapo.pt/artigo/vive-em-lisboa-e-sofre-com-o-barulho-dos-avioes-tem-ate-hoje-para-pedir-um-apoio-de-ate-1-250-euros-6b360fb64ecad1b7e50ed45c",
-   "dominio": "sapo.pt",
-   "fonte": "SAPO",
-   "confiavel": true,
-   "nota": 19.5,
-   "pesquisa": "Apoio fundo ambiental",
-   "achadas": {
-    "alta": [
-     "Fundo Ambiental"
-    ],
-    "media": [],
-    "baixa": []
-   },
-   "n_fontes": 1,
-   "data": "2026-12-31T08:15:19+00:00",
-   "nivel": "resumo",
-   "ids": [
-    "3d5d099a7ffe65be"
-   ],
-   "ts": "2026-12-31T09:00:58.417880+00:00"
-  }
- ],
+ "resumo": [],
  "adiados": [],
- "ultimo_resumo": "2026-12-31",
+ "ultimo_resumo": "2027-01-01",
  "sugeridas": {
   "industriaeambiente.pt": {
    "dominio": "industriaeambiente.pt",
@@ -584,33 +560,6 @@
  },
  "ultima_descoberta": "2026-12-31",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T17:16:12.046893+00:00",
-   "titulo": "Mudou: Contas poupanças",
-   "link": "https://contaspoupanca.pt/",
-   "fonte": "contaspoupanca.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T18:15:56.590617+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-27T19:15:57.209059+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-27T19:15:57.209059+00:00",
@@ -1483,50 +1432,36 @@
    "fonte": "jf-cernachebonjardim.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-01T08:00:45.863070+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-01T08:00:45.863070+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "resumo",
+   "ts": "2027-01-01T08:00:45.863070+00:00",
+   "titulo": "Vive em Lisboa e sofre com o barulho dos aviões? Tem até hoje para pedir um apoio de até 1.250 euros",
+   "link": "https://sapo.pt/artigo/vive-em-lisboa-e-sofre-com-o-barulho-dos-avioes-tem-ate-hoje-para-pedir-um-apoio-de-ate-1-250-euros-6b360fb64ecad1b7e50ed45c",
+   "fonte": "SAPO",
+   "nota": 19.5,
+   "pesquisa": "Apoio fundo ambiental"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T08:00:54.336634+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 651,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 2,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T09:01:16.292546+00:00",
    "pesquisas": [
@@ -3430,12 +3365,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T08:00:45.863070+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 455,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 1,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-01T07:00:49.264958+00:00",
-  "centralpress.pt": "2027-01-01T07:00:49.264958+00:00",
-  "cm-serta.pt": "2027-01-01T07:00:49.264958+00:00"
+  "contaspoupanca.pt": "2027-01-01T08:00:45.863070+00:00",
+  "centralpress.pt": "2027-01-01T08:00:45.863070+00:00",
+  "cm-serta.pt": "2027-01-01T08:00:45.863070+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3444,8 +3422,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-01T07:00:49.264958+00:00",
-  "Apoio fundo ambiental": "2027-01-01T07:00:49.264958+00:00"
+  "Sertã": "2027-01-01T08:00:45.863070+00:00",
+  "Apoio fundo ambiental": "2027-01-01T08:00:45.863070+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4108,21 +4086,24 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-01T07:00:49.264958+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2027-01-01T08:00:45.863070+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2026-12-31T21:00:53.154701+00:00",
+   "mudou": "2027-01-01T08:00:45.863070+00:00",
    "mudanca": {
     "mais": [
-     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR"
+     "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
+     "Informação Geográfica Urbanismo",
+     "Ficha técnica"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
+    "Untitled",
     "Untitled",
     "Município da Sertã aprovou projeto de regulamento para atrair médicos para o concelho",
     "Câmara Municipal da Sertã — Início",
@@ -4159,6 +4140,7 @@
     "Espaços Museológicos",
     "Untitled",
     "PEDIDO DE CONSULTA E REPRODUÇÃO DE DOCUMENTOS E INFORMAÇÃO",
+    "INSCRIÇÃO EM TRANSPORTE ESCOLAR – PRÉ-ESCOLAR",
     "Untitled",
     "Regulamentos",
     "BUPi",
@@ -4168,6 +4150,7 @@
     "Mandato 2025/2029 EDITAL N.º156/2025",
     "CADERNO DE ENCARGOS",
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
+    "Informação Geográfica Urbanismo",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Editais / Avisos",
     "Login",
@@ -4198,6 +4181,7 @@
     "Modalidades Ginásio Municipal",
     "História e Caracterização",
     "Tarifas",
+    "Ficha técnica",
     "Assembleia Municipal Jovem",
     "Assembleia Municipal da Sertã",
     "Untitled",
@@ -4205,6 +4189,7 @@
     "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
     "Mandato 2025/2529 EDITAL N.º153/2025",
     "EDITAL N.º10/2026",
+    "Untitled",
     "Academia Sénior",
     "Caderno de Encargos.odt",
     "União de Freguesias de Cumeada e Marmeleiro",
@@ -4213,16 +4198,11 @@
     "clds 5g",
     "Junta de Freguesia do Troviscal",
     "ASA (Área de Serviço para Autocaravanas)",
+    "Untitled",
     "Desporto",
     "Untitled",
     "Vespas",
-    "Sertã celebra o 25 de Abril com música, tradição e memória",
-    "EDITAL N",
-    "Horários",
-    "Impostos e Taxas Municipais",
-    "Untitled",
-    "Freguesias",
-    "Outros Eventos"
+    "Sertã celebra o 25 de Abril com música, tradição e memória"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4432,7 +4412,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-01T07:00:49.264958+00:00",
+   "verificado": "2027-01-01T08:00:45.863070+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4880,17 +4860,17 @@
   "https://contaspoupanca.pt/": {
    "linhas_google": [
     "Preço dos combustíveis na próxima semana (4 a 10 de janeiro)",
-    "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
     "Imposto dos combustíveis dispara só hoje: mais 17,5 cêntimos por litro na gasolina e 11,6 no gasóleo",
     "Gastei 1.821 € para instalar um carregador para o carro elétrico na garagem. Porque paguei quase 7 vezes mais do que o meu colega?",
-    "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
+    "Feriados e pontes em 2027: 10 dias de férias podem dar 18 dias seguidos de descanso",
     "Diário de dois carros elétricos: paguei 273 euros para carregar o carro na garagem de uma casa arrendada",
     "Simulador de Inflação - Quanto valem hoje o seu salário e as suas poupanças?",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+    "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu",
     "Revista de imprensa de 28 de dezembro: Quem tem crédito à habitação, renda ou contrato de telemóvel vê preços a subir em 2027",
     "Pensões sobem até 3,4% em janeiro: veja quanto vai receber a mais em 2027",
     "Carro",
-    "Contas Poupança | Dê um aumento a si próprio!",
+    "Contas-Poupança | Dê um aumento a si próprio",
     "Simulador de apoio para os carros elétricos",
     "Simuladores",
     "ATESTADO MULTIUSO – Quem pode ter e para que serve?",
@@ -4931,6 +4911,7 @@
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em setembro de 2026",
     "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em outubro de 2026",
     "Dia Mundial da Poupança: 4 atividades grátis para ensinar as crianças a poupar",
+    "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso",
     "Atualização ISP | Preço dos combustíveis na próxima semana (3 a 9 de agosto)",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (10 a 16 de agosto)",
     "Política de Privacidade",
@@ -4977,22 +4958,23 @@
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?",
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?",
-    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026",
-    "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+    "Tenho 15 PPR: Quanto estou a ganhar (ou a perder) em agosto de 2026"
    ],
-   "verificado": "2027-01-01T07:00:49.264958+00:00",
-   "falhas": 1,
-   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
+   "verificado": "2027-01-01T08:00:45.863070+00:00",
+   "falhas": 0,
+   "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2026-12-31T21:00:53.154701+00:00",
+   "mudou": "2027-01-01T08:00:45.863070+00:00",
    "mudanca": {
     "mais": [
-     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (2 a 8 de novembro)"
+     "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu",
+     "Contas-Poupança | Dê um aumento a si próprio",
+     "Prestação da casa sobe até 93 euros em dezembro - Veja qual poderá ser o aumento no seu caso"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    }
   }
