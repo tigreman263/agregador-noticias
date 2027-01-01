@@ -435,7 +435,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo ambiental apoia pescadores açorianos com 10 milhões de euros",
-   "ultima": "2026-12-31T20:00:49.693644+00:00"
+   "ultima": "2027-01-01T00:01:08.221472+00:00"
   },
   "ambientemagazine.com": {
    "nome": "Ambiente Magazine",
@@ -543,7 +543,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Três autarquias do distrito reforçadas com Fundo Ambiental",
-   "ultima": "2026-12-31T20:00:49.693644+00:00"
+   "ultima": "2027-01-01T00:01:08.221472+00:00"
   },
   "24noticias.sapo.pt": {
    "nome": "24 Notícias",
@@ -555,7 +555,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Fundo Ambiental atribui 15,6 milhões de euros a 39 municípios por acolherem renováveis",
-   "ultima": "2026-12-31T20:00:49.693644+00:00"
+   "ultima": "2027-01-01T00:01:08.221472+00:00"
   },
   "eco.sapo.pt": {
    "nome": "SAPO",
@@ -579,7 +579,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Protocolo entre a Área Metropolitana de Lisboa (AML) e o Fundo Ambiental. Foto: AML",
-   "ultima": "2026-12-31T20:00:49.693644+00:00"
+   "ultima": "2027-01-01T00:01:08.221472+00:00"
   }
  },
  "ultima_descoberta": "2026-12-31",
@@ -1486,41 +1486,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-30T00:00:58.981054+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-30T01:01:01.721361+00:00",
    "pesquisas": [
@@ -3421,12 +3386,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2027-01-01T00:01:08.221472+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2026-12-31T22:01:08.241285+00:00",
-  "centralpress.pt": "2026-12-31T23:01:02.298849+00:00",
-  "cm-serta.pt": "2026-12-31T23:01:02.298849+00:00"
+  "centralpress.pt": "2027-01-01T00:01:08.221472+00:00",
+  "cm-serta.pt": "2027-01-01T00:01:08.221472+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3435,8 +3434,8 @@
   "centralpress.pt": "2026-12-31T10:00:54.376824+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2026-12-31T23:01:02.298849+00:00",
-  "Apoio fundo ambiental": "2026-12-31T23:01:02.298849+00:00"
+  "Sertã": "2027-01-01T00:01:08.221472+00:00",
+  "Apoio fundo ambiental": "2027-01-01T00:01:08.221472+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
