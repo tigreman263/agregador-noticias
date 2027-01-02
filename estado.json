@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "ef3055b4336f9223": "2026-12-19T13:46:09.579526+00:00",
   "8bb3dd81217ad136": "2026-12-19T16:45:55.696590+00:00",
   "df208460a174a76e": "2026-12-19T20:45:53.208227+00:00",
   "48d10b71d1aa5682": "2026-12-22T09:15:56.501897+00:00",
@@ -564,24 +563,6 @@
  },
  "ultima_descoberta": "2027-01-02",
  "enviados": [
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-28T21:15:54.728323+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
-  {
-   "tipo": "pagina",
-   "ts": "2026-12-28T22:15:55.061320+00:00",
-   "titulo": "Mudou: cm-serta",
-   "link": "https://cm-serta.pt/comunicacao/noticias",
-   "fonte": "cm-serta.pt",
-   "nota": 0,
-   "pesquisa": "Páginas vigiadas"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-28T22:15:55.061320+00:00",
@@ -1463,53 +1444,27 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-02T14:00:48.477516+00:00",
+   "titulo": "Mudou: cm-serta",
+   "link": "https://cm-serta.pt/comunicacao/noticias",
+   "fonte": "cm-serta.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-02T14:00:48.477516+00:00",
+   "titulo": "Mudou: Radio condestável",
+   "link": "https://radiocondestavel.pt/noticias-categorias/todas-as-noticias/",
+   "fonte": "radiocondestavel.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-31T14:00:57.095935+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 455,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-31T15:00:59.444552+00:00",
    "pesquisas": [
@@ -3393,12 +3348,56 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-02T14:00:48.477516+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 456,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Sert%C3%A3+OR+sertanense+OR+sertaginen",
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 2,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-02T13:00:49.993261+00:00",
-  "centralpress.pt": "2027-01-02T13:00:49.993261+00:00",
-  "cm-serta.pt": "2027-01-02T13:00:49.993261+00:00"
+  "contaspoupanca.pt": "2027-01-02T14:00:48.477516+00:00",
+  "centralpress.pt": "2027-01-02T14:00:48.477516+00:00",
+  "cm-serta.pt": "2027-01-02T14:00:48.477516+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3407,8 +3406,8 @@
   "centralpress.pt": "2027-01-02T11:00:46.326919+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-02T13:00:49.993261+00:00",
-  "Apoio fundo ambiental": "2027-01-02T13:00:49.993261+00:00"
+  "Sertã": "2027-01-02T14:00:48.477516+00:00",
+  "Apoio fundo ambiental": "2027-01-02T14:00:48.477516+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4071,18 +4070,20 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-02T13:00:49.993261+00:00",
+   "verificado": "2027-01-02T14:00:48.477516+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
-   "mudou": "2027-01-02T11:00:46.610453+00:00",
+   "mudou": "2027-01-02T14:00:48.477516+00:00",
    "mudanca": {
     "mais": [
-     "Concerto Natais do Mundo-Música"
+     "Mandato 2025/2529 EDITAL N.º153/2025",
+     "EDITAL N.º10/2026",
+     "Academia Sénior"
     ],
     "menos": [],
-    "n_mais": 1,
+    "n_mais": 3,
     "n_menos": 0
    },
    "linhas_google": [
@@ -4124,7 +4125,6 @@
     "Resíduos Sólidos Urbanos",
     "Contactos",
     "PEDIDO DE APOIO MUNICIPAL HABITACIONAL",
-    "Concerto Natais do Mundo-Música",
     "Comitiva da Turismo Centro de Portugal visitou o concelho da Sertã",
     "LICENÇA ESPECIAL DE RUÍDO PARA ESPETÁCULOS, DIVERSÕES, MANIFESTAÇÕES DESPORTIVAS, FEIRAS E MERCADOS",
     "Revisão do PDM da Sertã mais perto da conclusão",
@@ -4148,12 +4148,10 @@
     "MUNICÍPIO DE SERTÃ Aviso Procedimento concursal comum para a constituição de relação jurídica de emprego público, por te",
     "Férias Ativas de Natal – inscrições já se encontram abertas",
     "Editais / Avisos",
-    "Login",
     "Serviço de Atendimento e Acompanhamento Social (SAAS)",
     "Sugestões e Reclamações",
     "Projetos Cofinanciados",
     "Requerimentos",
-    "Untitled",
     "Untitled",
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º134/2025",
@@ -4169,7 +4167,6 @@
     "Projeto “Territórios 5 Sentidos” apresentado no FOLIO",
     "Calendário de Reuniões",
     "Eventos Literários",
-    "Desporto",
     "Feira do Livro de Verão regressa à Biblioteca Municipal no mês de agosto",
     "Bolsas de Estudo do Município da Sertã com novas normas",
     "CLDS 5G – Somos o abraço que conforta, a equipa que acolhe.",
@@ -4185,7 +4182,11 @@
     "Assembleia Municipal da Sertã",
     "Untitled",
     "Mandato 2025/2029 EDITAL N.º137/2025",
-    "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto"
+    "Serra do Picoto Rainho vai ser palco de um dos 10 concertos mais bonitos de Portugal a 18 de agosto",
+    "Mandato 2025/2529 EDITAL N.º153/2025",
+    "EDITAL N.º10/2026",
+    "Untitled",
+    "Academia Sénior"
    ],
    "via": "google",
    "erro_site": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
@@ -4297,18 +4298,26 @@
     "Agenda Cultural",
     "Ouvir online",
     "Última hora",
+    "SERTÃ: Homem morre no Centro de Saúde",
+    "Última hora",
     "CERNACHE DO BONJARDIM: V. Sernache joga em casa",
     "Última hora",
     "Todas as notícias",
     "Início",
     "Notícias",
     "Todas as notícias",
+    "SERTÃ: Homem morre no Centro de Saúde",
+    "Sertã",
+    "Beira Baixa",
+    "Saúde",
+    "02-01-2027",
+    "Última hora",
+    "Estava a ser assistido por enfermeiros",
     "GNR: Cinco mortos e 445 detidos nas estradas",
     "Beira Baixa",
     "Médio Tejo",
     "Nacional",
     "02-01-2027",
-    "Entre 28 de dezembro e 1 de janeiro, a Guarda Nacional Republicana fiscalizou mais de 47 mil condutores e registou 885 acidentes rodoviários",
     "CERNACHE DO BONJARDIM: V. Sernache joga em casa",
     "Cernache do Bonjardim",
     "Sertã",
@@ -4361,10 +4370,6 @@
     "Pampilhosa da Serra",
     "Região",
     "30-12-2026",
-    "CASTELO BRANCO: Orçamentos da câmara e serviços municipalizados estão aprovados",
-    "Castelo Branco",
-    "Beira Baixa",
-    "30-12-2026",
     "1",
     "2",
     "3",
@@ -4378,25 +4383,28 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-02T13:00:49.993261+00:00",
+   "verificado": "2027-01-02T14:00:48.477516+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
    "desde": "2026-11-05T09:31:02.437387+00:00",
-   "mudou": "2027-01-02T12:01:24.814503+00:00",
+   "mudou": "2027-01-02T14:00:48.477516+00:00",
    "mudanca": {
     "mais": [
-     "GNR: Cinco mortos e 445 detidos nas estradas",
-     "Médio Tejo",
-     "Nacional",
-     "Entre 28 de dezembro e 1 de janeiro, a Guarda Nacional Republicana fiscalizou mais de 47 mil condutores e registou 885 acidentes rodoviários"
+     "SERTÃ: Homem morre no Centro de Saúde",
+     "Última hora",
+     "SERTÃ: Homem morre no Centro de Saúde",
+     "Sertã",
+     "Saúde",
+     "Última hora",
+     "Estava a ser assistido por enfermeiros"
     ],
     "menos": [
-     "Amanhã, dia 3 de janeiro",
-     "VILA DE REI: ‘Viv’Aldeia’ continua a dinamizar gentes locais",
-     "Vila de Rei"
+     "Entre 28 de dezembro e 1 de janeiro, a Guarda Nacional Republicana fiscalizou mais de 47 mil condutores e registou 885 acidentes rodoviários",
+     "CASTELO BRANCO: Orçamentos da câmara e serviços municipalizados estão aprovados",
+     "Castelo Branco"
     ],
-    "n_mais": 4,
+    "n_mais": 7,
     "n_menos": 3
    },
    "via": "site",
@@ -4901,9 +4909,9 @@
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
-    "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
+    "Termos e Condições",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4929,7 +4937,7 @@
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
     "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2027-01-02T13:00:49.993261+00:00",
+   "verificado": "2027-01-02T14:00:48.477516+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
