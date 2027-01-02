@@ -1467,52 +1467,6 @@
  ],
  "execucoes": [
   {
-   "ts": "2026-12-31T10:00:54.648723+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 639,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 639,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Sertã · Portal Energia: ParseError: mismatched tag: line 93, column 2",
-    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
-    "Apoio fundo ambiental · Portal Energia: ParseError: mismatched tag: line 93, column 2"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 3,
-    "falharam": 0
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "Rádio Hertz",
-    "cm-serta",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
-  {
    "ts": "2026-12-31T11:00:53.809588+00:00",
    "pesquisas": [
     {
@@ -3392,12 +3346,55 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-02T10:00:46.877110+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 647,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 447,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · Google Notícias: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Fundo+Ambiental%22+OR+%22Vale+Efici",
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+    "Página vigiada · Contas poupanças: o site recusou o acesso (erro 403); pode estar a bloquear o GitHub"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 0,
+    "falharam": 2
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-02T09:00:45.222885+00:00",
-  "centralpress.pt": "2027-01-02T09:00:45.222885+00:00",
-  "cm-serta.pt": "2027-01-02T09:00:45.222885+00:00"
+  "contaspoupanca.pt": "2027-01-02T10:00:46.877110+00:00",
+  "centralpress.pt": "2027-01-02T10:00:46.877110+00:00",
+  "cm-serta.pt": "2027-01-02T10:00:46.877110+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3407,8 +3404,8 @@
   "radiohertz.pt": "2027-01-02T01:00:45.190526+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-02T09:00:45.222885+00:00",
-  "Apoio fundo ambiental": "2027-01-02T09:00:45.222885+00:00"
+  "Sertã": "2027-01-02T10:00:46.877110+00:00",
+  "Apoio fundo ambiental": "2027-01-02T10:00:46.877110+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4071,9 +4068,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-02T09:00:45.222885+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2027-01-02T10:00:46.877110+00:00",
+   "falhas": 1,
+   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2027-01-02T07:01:14.983083+00:00",
@@ -4398,7 +4395,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-02T09:00:45.222885+00:00",
+   "verificado": "2027-01-02T10:00:46.877110+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4944,9 +4941,9 @@
     "Concurso do Banco de Portugal dá 1.000 euros a estudantes que saibam gerir o dinheiro: inscrições até 25 de outubro",
     "Vamos a contas: Já tenho PPR e ETFs - Onde invisto a seguir?"
    ],
-   "verificado": "2027-01-02T09:00:45.222885+00:00",
-   "falhas": 0,
-   "erro": "",
+   "verificado": "2027-01-02T10:00:46.877110+00:00",
+   "falhas": 1,
+   "erro": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
