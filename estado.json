@@ -612,7 +612,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: até 25 de janeiro para não perder 1.599 €",
-   "ultima": "2027-01-02T04:00:41.768135+00:00"
+   "ultima": "2027-01-02T05:01:08.143294+00:00"
   }
  },
  "ultima_descoberta": "2027-01-01",
@@ -1519,40 +1519,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-31T05:00:56.307789+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 659,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-31T06:00:53.929981+00:00",
    "pesquisas": [
@@ -3443,12 +3409,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2027-01-02T05:01:08.143294+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2027-01-01T22:00:46.417123+00:00",
-  "centralpress.pt": "2027-01-02T04:00:41.768135+00:00",
-  "cm-serta.pt": "2027-01-02T04:00:41.768135+00:00"
+  "centralpress.pt": "2027-01-02T05:01:08.143294+00:00",
+  "cm-serta.pt": "2027-01-02T05:01:08.143294+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3458,8 +3458,8 @@
   "radiohertz.pt": "2027-01-02T01:00:45.190526+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-02T04:00:41.768135+00:00",
-  "Apoio fundo ambiental": "2027-01-02T04:00:41.768135+00:00"
+  "Sertã": "2027-01-02T05:01:08.143294+00:00",
+  "Apoio fundo ambiental": "2027-01-02T05:01:08.143294+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
