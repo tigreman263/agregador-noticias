@@ -559,20 +559,11 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: até 25 de janeiro para não perder 1.599 €",
-   "ultima": "2027-01-02T11:00:46.610453+00:00"
+   "ultima": "2027-01-02T13:00:49.993261+00:00"
   }
  },
  "ultima_descoberta": "2027-01-02",
  "enviados": [
-  {
-   "tipo": "alerta",
-   "ts": "2026-12-28T19:16:17.854436+00:00",
-   "titulo": "SERTÃ: Campanha “Pegada Solidária” apoiou 185 famílias na quadra natalícia",
-   "link": "https://sapo.pt/artigo/serta-campanha-pegada-solidaria-apoiou-185-familias-na-quadra-natalicia-6b32add0a27590ca0e1edd6d",
-   "fonte": "SAPO",
-   "nota": 34.5,
-   "pesquisa": "Sertã"
-  },
   {
    "tipo": "pagina",
    "ts": "2026-12-28T21:15:54.728323+00:00",
@@ -1463,51 +1454,18 @@
    "fonte": "contaspoupanca.pt",
    "nota": 0,
    "pesquisa": "Páginas vigiadas"
+  },
+  {
+   "tipo": "pagina",
+   "ts": "2027-01-02T13:00:49.993261+00:00",
+   "titulo": "Mudou: Contas poupanças",
+   "link": "https://contaspoupanca.pt/",
+   "fonte": "contaspoupanca.pt",
+   "nota": 0,
+   "pesquisa": "Páginas vigiadas"
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-31T13:00:47.228305+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 655,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 555,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
-    "Página vigiada · cm-serta: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": false,
-   "erros": [],
-   "paginas": {
-    "verificadas": 3,
-    "mudaram": 1,
-    "falharam": 1
-   },
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "Contas poupanças",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt",
-    "contaspoupanca.pt"
-   ]
-  },
   {
    "ts": "2026-12-31T14:00:57.095935+00:00",
    "pesquisas": [
@@ -3393,12 +3351,54 @@
     "cm-serta.pt",
     "contaspoupanca.pt"
    ]
+  },
+  {
+   "ts": "2027-01-02T13:00:49.993261+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 556,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Sertã · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution",
+    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": false,
+   "erros": [],
+   "paginas": {
+    "verificadas": 3,
+    "mudaram": 1,
+    "falharam": 0
+   },
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Contas poupanças",
+    "cm-serta",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt",
+    "contaspoupanca.pt"
+   ]
   }
  ],
  "bloqueados": {
-  "contaspoupanca.pt": "2027-01-02T12:01:24.814503+00:00",
-  "centralpress.pt": "2027-01-02T12:01:24.814503+00:00",
-  "cm-serta.pt": "2027-01-02T12:01:24.814503+00:00"
+  "contaspoupanca.pt": "2027-01-02T13:00:49.993261+00:00",
+  "centralpress.pt": "2027-01-02T13:00:49.993261+00:00",
+  "cm-serta.pt": "2027-01-02T13:00:49.993261+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3407,8 +3407,8 @@
   "centralpress.pt": "2027-01-02T11:00:46.326919+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-02T12:01:24.814503+00:00",
-  "Apoio fundo ambiental": "2027-01-02T12:01:24.814503+00:00"
+  "Sertã": "2027-01-02T13:00:49.993261+00:00",
+  "Apoio fundo ambiental": "2027-01-02T13:00:49.993261+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
@@ -4071,9 +4071,9 @@
     "Publicações",
     "Contactos"
    ],
-   "verificado": "2027-01-02T12:01:24.814503+00:00",
-   "falhas": 1,
-   "erro": "não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
+   "verificado": "2027-01-02T13:00:49.993261+00:00",
+   "falhas": 0,
+   "erro": "",
    "parte": "",
    "desde": "2026-11-03T09:46:28.704027+00:00",
    "mudou": "2027-01-02T11:00:46.610453+00:00",
@@ -4378,7 +4378,7 @@
     "Contactos",
     "Política de Privacidade"
    ],
-   "verificado": "2027-01-02T12:01:24.814503+00:00",
+   "verificado": "2027-01-02T13:00:49.993261+00:00",
    "falhas": 0,
    "erro": "",
    "parte": "",
@@ -4841,6 +4841,7 @@
     "Segurança Social: pensões chegam a 8 de janeiro, mas há apoios que só são pagos a 28. Veja todas as datas",
     "IAS sobe para 555,39 euros em 2027: o que muda no subsídio de desemprego, no abono e no IRS",
     "Simuladores",
+    "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu",
     "PPR ou Fundo de Pensões: Descubra quanto pode valer investir 100 euros por mês até à reforma",
     "A sua reforma vai chegar para viver bem? O que pode fazer já para não depender só da Segurança Social",
     "COM ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
@@ -4900,9 +4901,9 @@
     "PPR ou ETF: Qual o melhor investimento a longo prazo? (Análise mensal - Junho 2026)",
     "VÍDEO - Conheça os preços da DIGI e da concorrência nas telecomunicações",
     "Entrevista: Está a poupar para a reforma? E sabe quanto está a render o seu dinheiro? (Gabriel Bernardino, Presidente da ASF)",
+    "Termos e Condições",
     "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em outubro?",
     "Vamos a contas: “Tenho 25 anos e ganho 1500 euros por mês. Qual é o melhor caminho para mim?”",
-    "Termos e Condições",
     "Revista de imprensa de 17 de novembro: Fundo de Resolução e Investimentos",
     "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (24 a 30 de agosto)",
     "Os bancos, as seguradoras e o Estado enganam-nos ou somos nós que não fazemos as perguntas certas?",
@@ -4926,24 +4927,21 @@
     "Vamos a contas: \"Sou emigrante e poupo 1.000 euros por mês - Porquê investir se consigo poupar tanto?\"",
     "Retenção na fonte cai para metade em novembro. Atenção ao acerto do próximo ano",
     "Vale Eficiência II já reabriu: saiba como receber até 1.599 euros para melhorar a sua casa e evite perder o apoio",
-    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)",
-    "A corrida dos 1.000 euros: SP 500, ouro, PPR ou certificados — quem vai à frente em novembro?"
+    "P2P vs. Certificados de Aforro: investi o mesmo valor - quem está a ganhar? (Agosto 2026)"
    ],
-   "verificado": "2027-01-02T12:01:24.814503+00:00",
+   "verificado": "2027-01-02T13:00:49.993261+00:00",
    "falhas": 0,
    "erro": "",
    "via": "google",
    "erro_site": "o site recusou o acesso (erro 403); pode estar a bloquear o GitHub",
    "desde": "2026-11-07T21:44:53.744250+00:00",
-   "mudou": "2027-01-02T12:01:24.814503+00:00",
+   "mudou": "2027-01-02T13:00:49.993261+00:00",
    "mudanca": {
     "mais": [
-     "Certificados de Aforro em janeiro de 2027: taxa fica nos 2,5%, mas sem o limite chegaria aos 2,94%",
-     "Vai receber o mesmo salário bruto em 2027? O líquido pode mudar e ainda não se sabe quanto",
-     "Poupe até 100€ por ano: reduza as comissões bancárias com este simples truque"
+     "Inflação em Portugal foi de 3,1% em 2026, a mais alta desde 2023: simule quanto dinheiro perdeu"
     ],
     "menos": [],
-    "n_mais": 3,
+    "n_mais": 1,
     "n_menos": 0
    }
   }
