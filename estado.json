@@ -215,24 +215,6 @@
    "exemplo": "Município da Sertã distinguido com Prémios de Excelência Autárquica",
    "ultima": "2026-12-17T15:45:54.051998+00:00"
   },
-  "observador.pt": {
-   "nome": "Observador",
-   "site": "https://observador.pt",
-   "ids": [
-    "b72879cdb7c92c7f",
-    "5f6f6095337e1510",
-    "5b9cd746e50a2a89",
-    "7733f899db4a3803",
-    "1c596c04950f5a4c",
-    "2adf5602eda8e79b"
-   ],
-   "pesquisas": [
-    "Sertã",
-    "Apoio fundo ambiental"
-   ],
-   "exemplo": "O apoio do Governo à compra de elétricos é o caminho certo?",
-   "ultima": "2026-12-03T05:31:15.698577+00:00"
-  },
   "avozdoalgarve.pt": {
    "nome": "A voz do Algarve",
    "site": "https://www.avozdoalgarve.pt",
@@ -612,7 +594,7 @@
     "Apoio fundo ambiental"
    ],
    "exemplo": "Vale Eficiência II: até 25 de janeiro para não perder 1.599 €",
-   "ultima": "2027-01-02T05:01:08.143294+00:00"
+   "ultima": "2027-01-02T06:00:50.831335+00:00"
   }
  },
  "ultima_descoberta": "2027-01-01",
@@ -1519,41 +1501,6 @@
   }
  ],
  "execucoes": [
-  {
-   "ts": "2026-12-31T06:00:53.929981+00:00",
-   "pesquisas": [
-    {
-     "nome": "Sertã",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    },
-    {
-     "nome": "Apoio fundo ambiental",
-     "recolhidas": 559,
-     "relevantes": 0,
-     "alertas": 0
-    }
-   ],
-   "falhas": [
-    "Sertã · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)",
-    "Apoio fundo ambiental · Central Press: ConnectionError: HTTPSConnectionPool(host='centralpress.pt', port=443): Max retries exceeded with url: /api/rss (Caused by NameResolution"
-   ],
-   "alertas": 0,
-   "resumo": 0,
-   "sugestoes": 0,
-   "silencio": true,
-   "erros": [],
-   "pelo_telemovel": [],
-   "pelo_google": [
-    "Central Press",
-    "cm-serta.pt"
-   ],
-   "bloqueados": [
-    "centralpress.pt",
-    "cm-serta.pt"
-   ]
-  },
   {
    "ts": "2026-12-31T07:01:01.931963+00:00",
    "pesquisas": [
@@ -3443,12 +3390,46 @@
     "centralpress.pt",
     "cm-serta.pt"
    ]
+  },
+  {
+   "ts": "2027-01-02T06:00:50.831335+00:00",
+   "pesquisas": [
+    {
+     "nome": "Sertã",
+     "recolhidas": 655,
+     "relevantes": 0,
+     "alertas": 0
+    },
+    {
+     "nome": "Apoio fundo ambiental",
+     "recolhidas": 555,
+     "relevantes": 0,
+     "alertas": 0
+    }
+   ],
+   "falhas": [
+    "Apoio fundo ambiental · cm-serta.pt: SiteInacessivel: não consegui ligar ao site (endereço errado, site em baixo ou a bloquear o GitHub)"
+   ],
+   "alertas": 0,
+   "resumo": 0,
+   "sugestoes": 0,
+   "silencio": true,
+   "erros": [],
+   "pelo_telemovel": [],
+   "pelo_google": [
+    "Central Press",
+    "cm-serta.pt"
+   ],
+   "bloqueados": [
+    "centralpress.pt",
+    "cm-serta.pt"
+   ]
   }
  ],
  "bloqueados": {
   "contaspoupanca.pt": "2027-01-01T22:00:46.417123+00:00",
-  "centralpress.pt": "2027-01-02T05:01:08.143294+00:00",
-  "cm-serta.pt": "2027-01-02T05:01:08.143294+00:00"
+  "centralpress.pt": "2027-01-02T06:00:50.831335+00:00",
+  "cm-serta.pt": "2027-01-02T06:00:50.831335+00:00"
  },
  "lentos": {},
  "testes_diretos": {
@@ -3458,8 +3439,8 @@
   "radiohertz.pt": "2027-01-02T01:00:45.190526+00:00"
  },
  "ultima_pesquisa": {
-  "Sertã": "2027-01-02T05:01:08.143294+00:00",
-  "Apoio fundo ambiental": "2027-01-02T05:01:08.143294+00:00"
+  "Sertã": "2027-01-02T06:00:50.831335+00:00",
+  "Apoio fundo ambiental": "2027-01-02T06:00:50.831335+00:00"
  },
  "vigiadas": {
   "https://cm-serta.pt/comunicacao/noticias": {
